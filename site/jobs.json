@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:30:07.781Z",
+ "generated": "2026-12-08T21:31:43.247Z",
  "sample": false,
  "sources": [
   {
@@ -24,14 +24,14 @@
    "count": 62
   },
   {
-   "name": "Discord careers",
-   "ok": true,
-   "count": 31
-  },
-  {
    "name": "Figma careers",
    "ok": true,
    "count": 140
+  },
+  {
+   "name": "Discord careers",
+   "ok": true,
+   "count": 31
   },
   {
    "name": "Stripe careers",
@@ -45,9 +45,9 @@
    "error": "HTTP 404"
   },
   {
-   "name": "Spotify careers",
+   "name": "himalayas",
    "ok": true,
-   "count": 104
+   "count": 100
   },
   {
    "name": "jobicy",
@@ -60,9 +60,9 @@
    "count": 68
   },
   {
-   "name": "himalayas",
+   "name": "Spotify careers",
    "ok": true,
-   "count": 100
+   "count": 104
   }
  ],
  "watchlist": [
@@ -152,26 +152,6 @@
    "firstSeen": "2026-12-06"
   },
   {
-   "id": "remoteok-1138569",
-   "title": "Product Designer - Remote",
-   "company": "TermGrid",
-   "location": "US Only",
-   "remote": true,
-   "type": "",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 80,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-04"
-  },
-  {
    "id": "himalayas-https://himalayas.app/companies/inmarket/jobs/brand-designer",
    "title": "Brand Designer",
    "company": "InMarket",
@@ -190,6 +170,26 @@
    "score": 80,
    "why": "Motion & visual · remote",
    "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "remoteok-1138569",
+   "title": "Product Designer - Remote",
+   "company": "TermGrid",
+   "location": "US Only",
+   "remote": true,
+   "type": "",
+   "posted": "2026-12-04",
+   "salary": "",
+   "url": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 80,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
@@ -899,26 +899,6 @@
    "firstSeen": "2026-12-05"
   },
   {
-   "id": "jobicy-167511",
-   "title": "Staff Product Designer, Design Systems",
-   "company": "Luxury Presence",
-   "location": "USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-05",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/167511-staff-product-designer-design-systems",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-05"
-  },
-  {
    "id": "jobicy-159016",
    "title": "Senior Product Designer",
    "company": "NetBox Labs",
@@ -979,6 +959,26 @@
    "firstSeen": "2026-12-04"
   },
   {
+   "id": "himalayas-https://himalayas.app/companies/dotyeti-design/jobs/senior-web-designer-755968446",
+   "title": "Senior Web Designer",
+   "company": "DotYeti Design",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-04",
+   "salary": "",
+   "url": "https://himalayas.app/companies/dotyeti-design/jobs/senior-web-designer-755968446?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-04"
+  },
+  {
    "id": "jobicy-166927",
    "title": "Sr. Product Designer",
    "company": "hims &#038; hers",
@@ -1019,15 +1019,15 @@
    "firstSeen": "2026-12-04"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/dotyeti-design/jobs/senior-web-designer-755968446",
-   "title": "Senior Web Designer",
-   "company": "DotYeti Design",
+   "id": "himalayas-https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems",
+   "title": "Staff Product Designer, Design Systems",
+   "company": "Luxury Presence",
    "location": "United States",
    "remote": true,
    "type": "Full Time",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://himalayas.app/companies/dotyeti-design/jobs/senior-web-designer-755968446?utm_source=api",
+   "posted": "2026-12-03",
+   "salary": "$210k–225k",
+   "url": "https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems?utm_source=api",
    "tracks": [
     "uiux"
    ],
@@ -1036,7 +1036,7 @@
    "watchlist": false,
    "score": 45,
    "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-04"
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
