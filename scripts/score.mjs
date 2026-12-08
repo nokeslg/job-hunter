@@ -10,7 +10,7 @@ export function classify(job, profile, watch) {
   const type = (job.type || '').toLowerCase();
   const w = profile.weights;
 
-  if (has(title, profile.exclude_title) || /part|intern|temporary/.test(type)) return null;
+  if (has(title, profile.exclude_title) || /part|intern|temporary|freelance|contract/.test(type)) return null;
 
   const tracks = [];
   for (const [key, t] of Object.entries(profile.tracks)) {
@@ -25,11 +25,11 @@ export function classify(job, profile, watch) {
   const level = has(title, profile.senior_words) ? 'senior' : has(title, profile.junior_words) ? 'junior' : 'mid';
 
   const L = profile.locations;
+  const usNamed = /(^|[^a-z])(us|usa|u\.s\.|united states)([^a-z]|$)/.test(loc);
+  const blocked = has(loc, L.remote_block) && !usNamed;
   let where = null;
   if (hasLoose(loc, L.local)) where = 'local';
-  else if (job.remote || hasLoose(loc, L.remote_ok) || loc === '') {
-    where = hasLoose(loc, L.remote_block) && !hasLoose(loc, ['united states', 'usa', 'us only']) ? null : 'remote';
-  }
+  else if (!blocked && (loc === '' || hasLoose(loc, L.remote_ok))) where = 'remote';
   if (!where && hasLoose(loc, L.relocate)) where = 'relocate';
   if (!where) return null; // outside US / not a place you'd go
 

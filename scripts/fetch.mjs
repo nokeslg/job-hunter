@@ -28,10 +28,14 @@ const SOURCES = {
     return d.filter(j => j.id && j.position).map(j => ({ id: 'remoteok-' + j.id, title: j.position, company: j.company, location: j.location || 'Remote', remote: true, type: '', posted: day(j.date), salary: money(j.salary_min, j.salary_max), url: j.url }));
   },
   async himalayas() {
-    let d;
-    try { d = await get('https://himalayas.app/jobs/api/search?q=designer&limit=100'); }
-    catch { d = await get('https://himalayas.app/jobs/api?limit=100'); }
-    return (d.jobs || []).map(j => ({ id: 'himalayas-' + (j.guid || j.applicationLink), title: j.title, company: j.companyName, location: (j.locationRestrictions || []).join(', ') || 'Remote', remote: true, type: j.employmentType, posted: day(j.pubDate), salary: money(j.minSalary, j.maxSalary, j.currency), url: j.applicationLink }));
+    const jobs = [];
+    for (let page = 1; page <= 5; page++) {
+      const d = await get(`https://himalayas.app/jobs/api/search?q=designer&page=${page}`);
+      const got = (d.jobs || []).filter(j => !jobs.some(k => k.guid === j.guid));
+      if (!got.length) break;
+      jobs.push(...got);
+    }
+    return jobs.map(j => ({ id: 'himalayas-' + (j.guid || j.applicationLink), title: j.title, company: j.companyName, location: (j.locationRestrictions || []).join(', ') || 'Remote', remote: true, type: j.employmentType, posted: day(j.pubDate), salary: money(j.minSalary, j.maxSalary, j.currency), url: j.applicationLink }));
   },
   async jobicy() {
     const d = await get('https://jobicy.com/api/v2/remote-jobs?count=100&tag=designer');
@@ -48,7 +52,7 @@ const SOURCES = {
   async themuse() {
     const out = [];
     for (let page = 0; page < 5; page++) {
-      const d = await get(`https://www.themuse.com/api/public/jobs?category=Design%20and%20UX&category=Design%20%26%20UX&page=${page}`);
+      const d = await get(`https://www.themuse.com/api/public/jobs?category=Design%20and%20UX&page=${page}`);
       for (const j of d.results || []) {
         const level = (j.levels || []).map(l => l.name).join(' ');
         out.push({ id: 'muse-' + j.id, title: j.name + (/entry/i.test(level) ? ' (entry level)' : ''), company: j.company?.name, location: (j.locations || []).map(l => l.name).join(' • '), remote: /flexible|remote/i.test(JSON.stringify(j.locations)), type: j.type || '', posted: day(j.publication_date), salary: '', url: j.refs?.landing_page });
