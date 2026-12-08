@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:28:29.875Z",
+ "generated": "2026-12-08T21:30:07.781Z",
  "sample": false,
  "sources": [
   {
@@ -7,11 +7,6 @@
    "ok": false,
    "count": 0,
    "error": "skipped: no ADZUNA keys set"
-  },
-  {
-   "name": "himalayas",
-   "ok": true,
-   "count": 20
   },
   {
    "name": "remotive",
@@ -24,6 +19,11 @@
    "count": 52
   },
   {
+   "name": "Duolingo careers",
+   "ok": true,
+   "count": 62
+  },
+  {
    "name": "Discord careers",
    "ok": true,
    "count": 31
@@ -32,11 +32,6 @@
    "name": "Figma careers",
    "ok": true,
    "count": 140
-  },
-  {
-   "name": "Duolingo careers",
-   "ok": true,
-   "count": 62
   },
   {
    "name": "Stripe careers",
@@ -50,6 +45,11 @@
    "error": "HTTP 404"
   },
   {
+   "name": "Spotify careers",
+   "ok": true,
+   "count": 104
+  },
+  {
    "name": "jobicy",
    "ok": true,
    "count": 100
@@ -60,9 +60,9 @@
    "count": 68
   },
   {
-   "name": "Spotify careers",
+   "name": "himalayas",
    "ok": true,
-   "count": 104
+   "count": 100
   }
  ],
  "watchlist": [
@@ -132,66 +132,6 @@
    "firstSeen": "2026-11-16"
   },
   {
-   "id": "jobicy-154800",
-   "title": "Freelance Brand Designer",
-   "company": "TripActions",
-   "location": "USA",
-   "remote": true,
-   "type": "Contract",
-   "posted": "2026-12-08",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/154800-freelance-brand-designer-2",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 80,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "jobicy-167955",
-   "title": "Intermediate Graphic Designer",
-   "company": "Kaseya",
-   "location": "Canada",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-07",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/167955-intermediate-graphic-designer-2",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 80,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/dotyeti-design/jobs/web-designer-webflow-web-motion-8727178713",
-   "title": "Web Designer (Webflow & Web Motion)",
-   "company": "DotYeti Design",
-   "location": "Brazil",
-   "remote": true,
-   "type": "Contractor",
-   "posted": "2026-12-06",
-   "salary": "",
-   "url": "https://himalayas.app/companies/dotyeti-design/jobs/web-designer-webflow-web-motion-8727178713?utm_source=api",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 80,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-06"
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1",
    "title": "Product Designer, Docs & Learning",
    "company": "Tailscale",
@@ -230,6 +170,26 @@
    "score": 80,
    "why": "UI/UX & product · remote",
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/inmarket/jobs/brand-designer",
+   "title": "Brand Designer",
+   "company": "InMarket",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-04",
+   "salary": "$80k–90k",
+   "url": "https://himalayas.app/companies/inmarket/jobs/brand-designer?utm_source=api",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 80,
+   "why": "Motion & visual · remote",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
@@ -310,6 +270,66 @@
    "score": 80,
    "why": "UI/UX & product · remote",
    "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/praxent/jobs/product-designer-s-ux-ui",
+   "title": "Product Designer(s) (UX/UI)",
+   "company": "Praxent",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-01",
+   "salary": "",
+   "url": "https://himalayas.app/companies/praxent/jobs/product-designer-s-ux-ui?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 80,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/fuelerate/jobs/email-marketing-designer-cro-designer",
+   "title": "Email Marketing Designer → CRO Designer",
+   "company": "Fuelerate",
+   "location": "Remote",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-01",
+   "salary": "$2k–2k",
+   "url": "https://himalayas.app/companies/fuelerate/jobs/email-marketing-designer-cro-designer?utm_source=api",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 80,
+   "why": "Motion & visual · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/autopilot-is/jobs/product-designer",
+   "title": "Product Designer",
+   "company": "Autopilot",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-01",
+   "salary": "$60k–100k",
+   "url": "https://himalayas.app/companies/autopilot-is/jobs/product-designer?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 80,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "gh-figma-6231027004",
@@ -417,26 +437,6 @@
    "firstSeen": "2025-11-21"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/dotyeti-design/jobs/project-based-multimedia-designer",
-   "title": "Project-Based Multimedia Designer",
-   "company": "DotYeti Design",
-   "location": "Indonesia",
-   "remote": true,
-   "type": "Contractor",
-   "posted": "2026-11-30",
-   "salary": "",
-   "url": "https://himalayas.app/companies/dotyeti-design/jobs/project-based-multimedia-designer?utm_source=api",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 75,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-11-30"
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/affirm-content-designer-ii",
    "title": "Content Designer II",
    "company": "Affirm",
@@ -455,6 +455,47 @@
    "score": 75,
    "why": "Motion & visual · remote",
    "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/dealeron/jobs/ux-designer",
+   "title": "UX Designer",
+   "company": "DealerOn",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-26",
+   "salary": "$70k–103k",
+   "url": "https://himalayas.app/companies/dealeron/jobs/ux-designer?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 75,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/beyondlabs/jobs/product-designer-visual-designer",
+   "title": "Product Designer | Visual Designer",
+   "company": "Beyondlabs",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-25",
+   "salary": "",
+   "url": "https://himalayas.app/companies/beyondlabs/jobs/product-designer-visual-designer?utm_source=api",
+   "tracks": [
+    "uiux",
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 75,
+   "why": "UI/UX & product + Motion & visual · remote",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/tebra-product-designer",
@@ -477,24 +518,104 @@
    "firstSeen": "2026-11-19"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/dotyeti-design/jobs/multimedia-designer",
-   "title": "Multimedia Designer",
-   "company": "DotYeti Design",
-   "location": "Indonesia",
+   "id": "himalayas-https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562",
+   "title": "Graphic Designer",
+   "company": "Pavago",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
    "remote": true,
    "type": "Full Time",
-   "posted": "2026-11-04",
+   "posted": "2026-11-19",
    "salary": "",
-   "url": "https://himalayas.app/companies/dotyeti-design/jobs/multimedia-designer?utm_source=api",
+   "url": "https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562?utm_source=api",
    "tracks": [
     "visual"
    ],
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 70,
+   "score": 75,
    "why": "Motion & visual · remote",
-   "firstSeen": "2026-11-04"
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/infilla/jobs/ux-ui-designer",
+   "title": "UX/UI Designer",
+   "company": "Infilla",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-19",
+   "salary": "",
+   "url": "https://himalayas.app/companies/infilla/jobs/ux-ui-designer?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 75,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/authorclimb/jobs/product-designer",
+   "title": "Product Designer",
+   "company": "AuthorClimb",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-19",
+   "salary": "$115k–145k",
+   "url": "https://himalayas.app/companies/authorclimb/jobs/product-designer?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 75,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/virtualitics/jobs/product-designer",
+   "title": "Product Designer",
+   "company": "Virtualitics",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-19",
+   "salary": "",
+   "url": "https://himalayas.app/companies/virtualitics/jobs/product-designer?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 75,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
+   "title": "Product Designer",
+   "company": "Silicon Valley Insight",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-10-24",
+   "salary": "",
+   "url": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 70,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer",
@@ -598,26 +719,6 @@
    "firstSeen": "2026-12-08"
   },
   {
-   "id": "jobicy-154762",
-   "title": "Senior Marketing Designer",
-   "company": "TrustedHousesitters",
-   "location": "UK",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-08",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/154762-senior-marketing-designer",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
    "id": "jobicy-154773",
    "title": "Senior Product Designer, Design Systems",
    "company": "DuckDuckGo",
@@ -655,26 +756,6 @@
    "watchlist": false,
    "score": 45,
    "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "jobicy-167826",
-   "title": "Product Design Lead (Canada)",
-   "company": "Proof",
-   "location": "Canada",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-07",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/167826-product-design-lead-canada",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
    "firstSeen": "2026-12-07"
   },
   {
@@ -747,46 +828,6 @@
    "posted": "2026-12-06",
    "salary": "",
    "url": "https://weworkremotely.com/remote-jobs/samsara-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "jobicy-167631",
-   "title": "Senior Freelance Product Designer",
-   "company": "Beyond Sports",
-   "location": "UK",
-   "remote": true,
-   "type": "Contract",
-   "posted": "2026-12-06",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/167631-senior-freelance-product-designer",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "jobicy-167605",
-   "title": "Senior Product Designer",
-   "company": "Fluxon",
-   "location": "Lithuania",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-06",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/167605-senior-product-designer-22",
    "tracks": [
     "uiux"
    ],
@@ -918,26 +959,6 @@
    "firstSeen": "2026-12-05"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/dotyeti-design/jobs/senior-web-designer-755968446",
-   "title": "Senior Web Designer",
-   "company": "DotYeti Design",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://himalayas.app/companies/dotyeti-design/jobs/senior-web-designer-755968446?utm_source=api",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-04"
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
    "title": "Senior Product Designer - Cards & Credit",
    "company": "Mercury",
@@ -955,26 +976,6 @@
    "watchlist": false,
    "score": 45,
    "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "jobicy-167420",
-   "title": "Senior Brand Designer, Systems & AI",
-   "company": "Paddle",
-   "location": "Canada",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/167420-senior-brand-designer-systems-ai",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "Motion & visual · senior title · remote",
    "firstSeen": "2026-12-04"
   },
   {
@@ -998,46 +999,6 @@
    "firstSeen": "2026-12-04"
   },
   {
-   "id": "jobicy-158603",
-   "title": "Lead Product Designer (100% Remote within Poland)",
-   "company": "Docplanner",
-   "location": "Poland",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/158603-lead-product-designer-100-remote-within-poland",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "jobicy-154455",
-   "title": "Staff Design Engineer - Canada",
-   "company": "Ashby",
-   "location": "Canada",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/154455-staff-design-engineer-canada",
-   "tracks": [
-    "eng"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "Design engineering & AI · senior title · remote",
-   "firstSeen": "2026-12-04"
-  },
-  {
    "id": "jobicy-154443",
    "title": "Creative Director",
    "company": "Instrument",
@@ -1055,6 +1016,26 @@
    "watchlist": false,
    "score": 45,
    "why": "Motion & visual · senior title · remote",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/dotyeti-design/jobs/senior-web-designer-755968446",
+   "title": "Senior Web Designer",
+   "company": "DotYeti Design",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-04",
+   "salary": "",
+   "url": "https://himalayas.app/companies/dotyeti-design/jobs/senior-web-designer-755968446?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
    "firstSeen": "2026-12-04"
   },
   {
@@ -1203,6 +1184,27 @@
    "firstSeen": "2026-11-27"
   },
   {
+   "id": "himalayas-https://himalayas.app/companies/logistics-management-institute/jobs/senior-product-designer-multimedia-designer",
+   "title": "Senior Product Designer/Multimedia Designer",
+   "company": "Logistics Management Institute",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-25",
+   "salary": "$120k–135k",
+   "url": "https://himalayas.app/companies/logistics-management-institute/jobs/senior-product-designer-multimedia-designer?utm_source=api",
+   "tracks": [
+    "uiux",
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 40,
+   "why": "UI/UX & product + Motion & visual · senior title · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/elation-health-senior-or-staff-product-designer",
    "title": "Senior OR Staff Product Designer",
    "company": "Elation Health",
@@ -1263,6 +1265,66 @@
    "firstSeen": "2026-11-21"
   },
   {
+   "id": "himalayas-https://himalayas.app/companies/nitrogen/jobs/senior-product-designer-design-systems",
+   "title": "Senior Product Designer, Design Systems",
+   "company": "Nitrogen",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-19",
+   "salary": "$140k–150k",
+   "url": "https://himalayas.app/companies/nitrogen/jobs/senior-product-designer-design-systems?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 40,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/ondo-finance/jobs/senior-product-designer-design-systems",
+   "title": "Senior Product Designer, Design Systems",
+   "company": "Ondo Finance",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-19",
+   "salary": "",
+   "url": "https://himalayas.app/companies/ondo-finance/jobs/senior-product-designer-design-systems?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 40,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/highlevel/jobs/lead-product-designer",
+   "title": "Lead Product Designer",
+   "company": "HighLevel",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-19",
+   "salary": "",
+   "url": "https://himalayas.app/companies/highlevel/jobs/lead-product-designer?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 40,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
    "id": "gh-duolingo-8943317002",
    "title": "Associate Creative Director",
    "company": "Duolingo",
@@ -1284,46 +1346,6 @@
    "firstSeen": "2026-11-13"
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/koru-ux-design-llp-sr-ux-researcher-uxr-2-112026",
-   "title": "Sr. UX Researcher (UXR-2-112026)",
-   "company": "Koru UX Design LLP",
-   "location": "Asia Only",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-11-11",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/koru-ux-design-llp-sr-ux-researcher-uxr-2-112026?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-11-11"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/dotyeti-design/jobs/senior-multimedia-designer-5998890278",
-   "title": "Senior Multimedia Designer",
-   "company": "DotYeti Design",
-   "location": "Brazil",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-11-09",
-   "salary": "",
-   "url": "https://himalayas.app/companies/dotyeti-design/jobs/senior-multimedia-designer-5998890278?utm_source=api",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-11-09"
-  },
-  {
    "id": "gh-discord-8933480002",
    "title": "Senior Staff Brand Designer",
    "company": "Discord",
@@ -1343,6 +1365,46 @@
    "score": 35,
    "why": "Motion & visual · senior title · relocation city · on your watchlist",
    "firstSeen": "2026-11-06"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/abridge/jobs/member-of-design-staff-product-design",
+   "title": "Member of Design Staff, Product Design",
+   "company": "abridge",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-05",
+   "salary": "$218k–299k",
+   "url": "https://himalayas.app/companies/abridge/jobs/member-of-design-staff-product-design?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 35,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/multiplica-talent/jobs/ui-designer-lead",
+   "title": "UI Designer Lead",
+   "company": "Multiplica Talent",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-01",
+   "salary": "",
+   "url": "https://himalayas.app/companies/multiplica-talent/jobs/ui-designer-lead?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 35,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "himalayas-https://himalayas.app/companies/workiva/jobs/principal-experience-designer-visual-design-design-systems",
@@ -1465,26 +1527,6 @@
    "score": 35,
    "why": "Motion & visual · senior title · remote",
    "firstSeen": "2026-07-17"
-  },
-  {
-   "id": "remoteok-1134700",
-   "title": "Senior Creative Designer Design Strategist",
-   "company": "Digital",
-   "location": "London, London, England, United Kingdom",
-   "remote": true,
-   "type": "",
-   "posted": "2026-07-09",
-   "salary": "",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-creative-designer-design-strategist-digital-1134700",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 35,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-07-09"
   },
   {
    "id": "gh-duolingo-8489189002",
