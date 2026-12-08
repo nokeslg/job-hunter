@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:31:43.247Z",
+ "generated": "2026-12-08T21:37:15.511Z",
  "sample": false,
  "sources": [
   {
@@ -14,19 +14,14 @@
    "count": 15
   },
   {
+   "name": "Spotify careers",
+   "ok": true,
+   "count": 104
+  },
+  {
    "name": "weworkremotely",
    "ok": true,
    "count": 52
-  },
-  {
-   "name": "Duolingo careers",
-   "ok": true,
-   "count": 62
-  },
-  {
-   "name": "Figma careers",
-   "ok": true,
-   "count": 140
   },
   {
    "name": "Discord careers",
@@ -34,9 +29,19 @@
    "count": 31
   },
   {
+   "name": "Figma careers",
+   "ok": true,
+   "count": 140
+  },
+  {
+   "name": "Duolingo careers",
+   "ok": true,
+   "count": 62
+  },
+  {
    "name": "Stripe careers",
    "ok": true,
-   "count": 739
+   "count": 740
   },
   {
    "name": "themuse",
@@ -50,19 +55,14 @@
    "count": 100
   },
   {
-   "name": "jobicy",
-   "ok": true,
-   "count": 100
-  },
-  {
    "name": "remoteok",
    "ok": true,
    "count": 68
   },
   {
-   "name": "Spotify careers",
+   "name": "jobicy",
    "ok": true,
-   "count": 104
+   "count": 100
   }
  ],
  "watchlist": [
@@ -839,26 +839,6 @@
    "firstSeen": "2026-12-06"
   },
   {
-   "id": "jobicy-159201",
-   "title": "Senior Brand Designer",
-   "company": "Customer.io",
-   "location": "LATAM,  Canada,  USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-06",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/159201-senior-brand-designer-2",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-12-06"
-  },
-  {
    "id": "remoteok-1138678",
    "title": "Sr. Product Designer",
    "company": "Tithely",
@@ -876,6 +856,26 @@
    "watchlist": false,
    "score": 45,
    "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "jobicy-159201",
+   "title": "Senior Brand Designer",
+   "company": "Customer.io",
+   "location": "LATAM,  Canada,  USA",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-06",
+   "salary": "",
+   "url": "https://jobicy.com/jobs/159201-senior-brand-designer-2",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "Motion & visual · senior title · remote",
    "firstSeen": "2026-12-06"
   },
   {
