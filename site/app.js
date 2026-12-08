@@ -18,6 +18,7 @@ const daysAgo = d => { if (!d) return null; const [y, m, dd] = d.split('-').map(
 const ago = d => { const n = daysAgo(d); if (n === null) return ''; if (n <= 0) return 'today'; if (n < 7) return `${n}d ago`; if (n < 60) return `${Math.round(n / 7)}w ago`; return `${Math.round(n / 30)}mo ago`; };
 const isNew = j => Math.min(daysAgo(j.firstSeen) ?? 99, daysAgo(j.posted) ?? 99) <= 3;
 const st = j => store.status[j.id] || '';
+const short = l => !l ? '' : l.length > 60 ? (/united states|u\.s\./i.test(l) ? 'Americas, incl. United States' : l.slice(0, 57) + '…') : l;
 
 function pick() {
   const q = $('#q').value.trim().toLowerCase(), tr = $('#track').value, wh = $('#where').value, age = +$('#age').value || 0, senior = $('#senior').checked;
@@ -59,7 +60,7 @@ function row(j) {
     <div class="fit${j.score >= 70 ? ' hi' : ''}" title="Fit score out of 100">${esc(j.score)}</div>
     <div>
       <a class="t" href="${esc(j.url)}" target="_blank" rel="noopener" data-act="open" data-id="${esc(j.id)}">${esc(j.title)}</a>
-      <div class="meta">${esc(j.company)} · ${esc(j.location || 'Location not listed')}${j.salary ? ' · ' + esc(j.salary) : ''} · ${esc(ago(j.posted) || 'date unknown')}</div>
+      <div class="meta">${esc(j.company)} · ${esc(short(j.location) || 'Location not listed')}${j.salary ? ' · ' + esc(j.salary) : ''} · ${esc(ago(j.posted) || 'date unknown')}</div>
       <div class="tags">${tags}</div>
       <p class="why">Why: ${esc(j.why)}</p>
     </div>
