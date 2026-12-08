@@ -1,0 +1,24 @@
+/* Design tokens: the only file to change when your new branding is ready.
+   Every colour, font, radius and spacing value in the dashboard comes from here. */
+:root{
+  color-scheme:light dark;
+  --font-ui:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-display:"Inter",system-ui,sans-serif;
+  --bg:light-dark(#f7f7f5,#111113);
+  --surface:light-dark(#ffffff,#18181b);
+  --surface-2:light-dark(#f0f0ed,#222226);
+  --ink:light-dark(#16161a,#ededef);
+  --muted:light-dark(#6b6b73,#9a9aa3);
+  --line:light-dark(#e4e4e0,#2a2a2f);
+  --accent:light-dark(#2f5bea,#7c9bff);
+  --accent-ink:light-dark(#ffffff,#0d1020);
+  --good:light-dark(#1d7a46,#5ed394);
+  --warn:light-dark(#9a6200,#f2b85b);
+  --radius:10px;
+  --radius-sm:6px;
+  --gap:16px;
+  --row-pad:16px 18px;
+  --shadow:0 1px 2px rgb(0 0 0 / .04);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}

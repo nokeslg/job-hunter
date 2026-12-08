@@ -1,0 +1,403 @@
+{
+ "generated": "2026-12-07T19:40:04.235Z",
+ "sample": true,
+ "sources": [
+  {
+   "name": "weworkremotely",
+   "ok": true,
+   "count": 7
+  },
+  {
+   "name": "Figma careers",
+   "ok": true,
+   "count": 9
+  },
+  {
+   "name": "Duolingo careers",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "name": "Discord careers",
+   "ok": true,
+   "count": 3
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Figma",
+   "ats": "greenhouse",
+   "token": "figma",
+   "tags": [
+    "design tools"
+   ]
+  },
+  {
+   "name": "Duolingo",
+   "ats": "greenhouse",
+   "token": "duolingo",
+   "tags": [
+    "consumer",
+    "brand"
+   ]
+  },
+  {
+   "name": "Discord",
+   "ats": "greenhouse",
+   "token": "discord",
+   "tags": [
+    "gaming",
+    "community"
+   ]
+  },
+  {
+   "name": "Stripe",
+   "ats": "greenhouse",
+   "token": "stripe",
+   "tags": [
+    "fintech"
+   ]
+  },
+  {
+   "name": "Spotify",
+   "ats": "lever",
+   "token": "spotify",
+   "tags": [
+    "music"
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "id": "wwr-3",
+   "title": "Product Designer, Docs & Learning",
+   "company": "Tailscale",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-06",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 80,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "gh-figma-6216211004",
+   "title": "Brand Designer, Web",
+   "company": "Figma",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-03",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6216211004?gh_jid=6216211004",
+   "watch": "Figma",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 80,
+   "why": "Motion & visual · remote · on your watchlist",
+   "firstSeen": "2026-11-03"
+  },
+  {
+   "id": "gh-figma-6231027004",
+   "title": "Product Designer, Core Experience",
+   "company": "Figma",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-29",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6231027004?gh_jid=6231027004",
+   "watch": "Figma",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 80,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-10-29"
+  },
+  {
+   "id": "gh-figma-5711913004",
+   "title": "Product Designer, AI Models",
+   "company": "Figma",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-27",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/5711913004?gh_jid=5711913004",
+   "watch": "Figma",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 80,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "gh-figma-6126976004",
+   "title": "Product Designer, CMS",
+   "company": "Figma",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-27",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6126976004?gh_jid=6126976004",
+   "watch": "Figma",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 80,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-10-27"
+  },
+  {
+   "id": "gh-figma-6232528004",
+   "title": "Creative Director, Brand Experience",
+   "company": "Figma",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-13",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6232528004?gh_jid=6232528004",
+   "watch": "Figma",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-11-13"
+  },
+  {
+   "id": "wwr-0",
+   "title": "Senior Product Designer, Growth",
+   "company": "Upstart",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-06",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "wwr-2",
+   "title": "Sr. UX Engineer",
+   "company": "Pinterest",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-06",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer",
+   "tracks": [
+    "eng"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "Design engineering & AI · senior title · remote",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "wwr-4",
+   "title": "Director, Product Design",
+   "company": "Samsara",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-06",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/samsara-director-product-design",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "wwr-6",
+   "title": "Senior Product Design Manager - Business Banking & Investments",
+   "company": "Mercury",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-05",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "gh-duolingo-8943317002",
+   "title": "Associate Creative Director",
+   "company": "Duolingo",
+   "location": "New York, NY",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-13",
+   "salary": "",
+   "url": "https://careers.duolingo.com/jobs/8943317002?gh_jid=8943317002",
+   "watch": "Duolingo",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 40,
+   "why": "Motion & visual · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-11-13"
+  },
+  {
+   "id": "gh-discord-8933480002",
+   "title": "Senior Staff Brand Designer",
+   "company": "Discord",
+   "location": "San Francisco Bay Area",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-06",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8933480002",
+   "watch": "Discord",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-11-06"
+  },
+  {
+   "id": "gh-duolingo-8489189002",
+   "title": "Senior Product Designer",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-02",
+   "salary": "",
+   "url": "https://careers.duolingo.com/jobs/8489189002?gh_jid=8489189002",
+   "watch": "Duolingo",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 35,
+   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-11-02"
+  },
+  {
+   "id": "gh-duolingo-8729596002",
+   "title": "Staff Product Designer, Monetization",
+   "company": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-02",
+   "salary": "",
+   "url": "https://careers.duolingo.com/jobs/8729596002?gh_jid=8729596002",
+   "watch": "Duolingo",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 35,
+   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-11-02"
+  },
+  {
+   "id": "gh-discord-8731898002",
+   "title": "Senior Product Designer, Consumer Revenue",
+   "company": "Discord",
+   "location": "San Francisco Bay Area",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-21",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8731898002",
+   "watch": "Discord",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 35,
+   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-10-21"
+  },
+  {
+   "id": "gh-discord-8846330002",
+   "title": "Senior Product Designer, Design Systems",
+   "company": "Discord",
+   "location": "San Francisco Bay Area",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-20",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8846330002",
+   "watch": "Discord",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 35,
+   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-10-20"
+  }
+ ]
+}

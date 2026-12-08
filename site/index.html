@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Hunter</title>
+<meta name="claude:search" content="A personal job-finding dashboard that lists full-time design jobs pulled from job boards and company career pages, ranked by fit. You filter by track, location and date, open a posting to apply, and track each job as saved, applied or interviewing. Plain, minimal list layout like a job tracker or applicant pipeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div>
+      <h1>Job Hunter</h1>
+      <p class="sub" id="updated">Loading jobs…</p>
+    </div>
+    <dl class="stats" id="stats"></dl>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="tabs" id="tabs" aria-label="Views">
+    <button data-tab="all" class="on">For you</button>
+    <button data-tab="new">New</button>
+    <button data-tab="saved">Saved</button>
+    <button data-tab="applied">Applied</button>
+    <button data-tab="watch">Watchlist</button>
+    <button data-tab="hidden">Hidden</button>
+  </nav>
+
+  <section class="bar" aria-label="Filters">
+    <label class="search"><span class="sr">Search</span>
+      <input id="q" type="search" placeholder="Search title or company">
+    </label>
+    <label><span class="sr">Track</span>
+      <select id="track"><option value="">All tracks</option></select>
+    </label>
+    <label><span class="sr">Where</span>
+      <select id="where">
+        <option value="">Anywhere that fits</option>
+        <option value="remote">Remote</option>
+        <option value="local">KC / Lawrence</option>
+        <option value="relocate">Relocation cities</option>
+      </select>
+    </label>
+    <label><span class="sr">Posted</span>
+      <select id="age">
+        <option value="">Any date</option>
+        <option value="7">Past week</option>
+        <option value="30">Past 30 days</option>
+      </select>
+    </label>
+    <label><span class="sr">Sort</span>
+      <select id="sort">
+        <option value="fit">Best fit</option>
+        <option value="new">Newest</option>
+        <option value="company">Company A–Z</option>
+      </select>
+    </label>
+    <label class="check"><input id="senior" type="checkbox"> Show senior roles</label>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <ol class="list" id="list"></ol>
+  <section class="watch" id="watch" hidden></section>
+
+  <footer class="foot">
+    <details>
+      <summary>Sources and last run</summary>
+      <ul class="sources" id="sources"></ul>
+    </details>
+    <details>
+      <summary>Back up or move your progress</summary>
+      <p class="muted">Your saved, applied and hidden jobs and notes live in this browser. Copy them to keep a backup, or paste a backup here to restore it.</p>
+      <div class="io">
+        <button id="copy" class="btn">Copy my progress</button>
+        <textarea id="paste" rows="3" placeholder="Paste a backup here"></textarea>
+        <button id="restore" class="btn">Restore</button>
+      </div>
+      <p class="muted" id="ioMsg" aria-live="polite"></p>
+    </details>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

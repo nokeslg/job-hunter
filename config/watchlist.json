@@ -1,0 +1,10 @@
+{
+  "_note": "Companies you want to watch. Their career pages are read directly every day. ats is greenhouse, lever or ashby; token is the last part of the careers URL (boards.greenhouse.io/figma -> figma). Add as many as you like.",
+  "companies": [
+    { "name": "Figma", "ats": "greenhouse", "token": "figma", "tags": ["design tools"] },
+    { "name": "Duolingo", "ats": "greenhouse", "token": "duolingo", "tags": ["consumer", "brand"] },
+    { "name": "Discord", "ats": "greenhouse", "token": "discord", "tags": ["gaming", "community"] },
+    { "name": "Stripe", "ats": "greenhouse", "token": "stripe", "tags": ["fintech"] },
+    { "name": "Spotify", "ats": "lever", "token": "spotify", "tags": ["music"] }
+  ]
+}

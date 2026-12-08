@@ -1,0 +1,197 @@
+{
+  "_note": "Everything you tune lives here. Edit, commit, and the daily run picks it up.",
+  "tracks": {
+    "uiux": {
+      "label": "UI/UX & product",
+      "title": [
+        "product designer",
+        "ux designer",
+        "ui designer",
+        "ui/ux",
+        "ux/ui",
+        "interaction designer",
+        "experience designer",
+        "design systems",
+        "web designer",
+        "app designer",
+        "ux researcher",
+        "product design"
+      ]
+    },
+    "visual": {
+      "label": "Motion & visual",
+      "title": [
+        "motion designer",
+        "motion graphics",
+        "animator",
+        "visual designer",
+        "graphic designer",
+        "brand designer",
+        "creative designer",
+        "illustrator",
+        "multimedia designer",
+        "video designer",
+        "art director",
+        "digital designer",
+        "marketing designer",
+        "content designer",
+        "creative director"
+      ]
+    },
+    "eng": {
+      "label": "Design engineering & AI",
+      "title": [
+        "design engineer",
+        "ux engineer",
+        "creative technologist",
+        "prototyper",
+        "front-end designer",
+        "frontend designer",
+        "ai designer",
+        "automation designer",
+        "conversation designer"
+      ]
+    },
+    "music": {
+      "label": "Music industry",
+      "title": [
+        "music",
+        "audio",
+        "record label",
+        "artist relations"
+      ],
+      "companies": [
+        "spotify",
+        "splice",
+        "ableton",
+        "native instruments",
+        "reverb",
+        "soundcloud",
+        "bandcamp",
+        "fender",
+        "guitar center",
+        "sweetwater",
+        "universal music",
+        "sony music",
+        "warner music",
+        "live nation",
+        "ticketmaster",
+        "songkick",
+        "distrokid",
+        "landr",
+        "tidal",
+        "pandora",
+        "siriusxm",
+        "roland",
+        "neural dsp",
+        "fractal audio",
+        "bandsintown",
+        "kobalt",
+        "unitedmasters",
+        "epidemic sound",
+        "audiomack"
+      ]
+    }
+  },
+  "exclude_title": [
+    "intern",
+    "internship",
+    "co-op",
+    "part-time",
+    "part time",
+    "contract to hire",
+    "unpaid",
+    "volunteer",
+    "phd"
+  ],
+  "senior_words": [
+    "senior",
+    "sr",
+    "staff",
+    "principal",
+    "lead",
+    "director",
+    "head of",
+    "manager",
+    "vp",
+    "vice president",
+    "chief"
+  ],
+  "junior_words": [
+    "junior",
+    "jr",
+    "associate",
+    "entry level",
+    "entry-level",
+    "new grad",
+    "early career",
+    "apprentice",
+    "designer i",
+    "level 1"
+  ],
+  "locations": {
+    "local": [
+      "kansas city",
+      "lawrence, ks",
+      "lawrence, kansas",
+      "overland park",
+      "olathe",
+      "lenexa",
+      "topeka",
+      ", ks",
+      "kansas"
+    ],
+    "relocate": [
+      "nashville",
+      "los angeles",
+      "new york",
+      "brooklyn",
+      "chicago",
+      "austin",
+      "denver",
+      "seattle",
+      "san francisco",
+      "portland",
+      "atlanta",
+      "minneapolis",
+      "st. louis",
+      "saint louis"
+    ],
+    "remote_ok": [
+      "remote",
+      "anywhere",
+      "worldwide",
+      "united states",
+      "usa",
+      "us only",
+      "u.s.",
+      "north america",
+      "americas"
+    ],
+    "remote_block": [
+      "europe",
+      "emea",
+      "uk only",
+      "germany",
+      "india",
+      "philippines",
+      "latam only",
+      "canada only",
+      "australia",
+      "apac"
+    ]
+  },
+  "weights": {
+    "track": 45,
+    "junior": 20,
+    "midlevel": 10,
+    "senior": -25,
+    "local": 20,
+    "remote": 15,
+    "relocate": 5,
+    "watchlist": 10,
+    "music": 10,
+    "fresh7": 10,
+    "fresh30": 5
+  }
+}
