@@ -23,15 +23,15 @@
 
 <main class="wrap">
   <nav class="tabs" id="tabs" aria-label="Views">
-    <button data-tab="all" class="on">For you</button>
-    <button data-tab="new">New</button>
-    <button data-tab="saved">Saved</button>
-    <button data-tab="applied">Applied</button>
-    <button data-tab="watch">Watchlist</button>
-    <button data-tab="hidden">Hidden</button>
+    <button data-tab="all" data-label="For you" class="on">For you</button>
+    <button data-tab="new" data-label="New">New</button>
+    <button data-tab="tracker" data-label="Tracker">Tracker</button>
+    <button data-tab="reach" data-label="Reach out">Reach out</button>
+    <button data-tab="watch" data-label="Watchlist">Watchlist</button>
+    <button data-tab="hidden" data-label="Hidden">Hidden</button>
   </nav>
 
-  <section class="bar" aria-label="Filters">
+  <section class="bar" id="bar" aria-label="Filters">
     <label class="search"><span class="sr">Search</span>
       <input id="q" type="search" placeholder="Search title or company">
     </label>
@@ -67,6 +67,46 @@
   <ol class="list" id="list"></ol>
   <section class="watch" id="watch" hidden></section>
 
+  <section class="tracker" id="tracker" hidden aria-label="Application tracker">
+    <div class="t-head">
+      <p class="muted">Every job you star or give a stage lands here and stays, even after it leaves the feed. Marking a job Applied sets a follow-up date a week out.</p>
+      <button id="csv" class="btn">Export CSV</button>
+    </div>
+    <p class="due-box" id="dueBox" hidden></p>
+    <details class="add">
+      <summary>Add an application from somewhere else</summary>
+      <form id="addApp" class="form">
+        <label class="f"><span>Role</span><input name="title" required placeholder="Product Designer"></label>
+        <label class="f"><span>Company</span><input name="company" required placeholder="Company name"></label>
+        <label class="f grow"><span>Link to posting</span><input name="url" type="url" placeholder="https://"></label>
+        <label class="f"><span>Stage</span><select name="stage"><option value="saved">Saved</option><option value="applied" selected>Applied</option><option value="interviewing">Interviewing</option><option value="offer">Offer</option><option value="rejected">Rejected</option></select></label>
+        <label class="f"><span>Date applied</span><input name="applied" type="date"></label>
+        <button class="btn primary">Add</button>
+      </form>
+    </details>
+    <div class="board" id="board"></div>
+  </section>
+
+  <section class="reach" id="reach" hidden aria-label="People to reach out to">
+    <p class="muted">These links run LinkedIn's own people search while you're signed in, so the results are current. Nothing is scraped and nothing costs money. A search matches profiles that mention both words, so check each person's experience before you reach out.</p>
+    <div class="quick">
+      <a class="btn" href="https://www.linkedin.com/search/results/people/?keywords=%22University%20of%20Kansas%22%20designer" target="_blank" rel="noopener">KU alumni in design ↗</a>
+      <a class="btn" href="https://www.linkedin.com/search/results/people/?keywords=Propaganda3" target="_blank" rel="noopener">Everyone from Propaganda3 ↗</a>
+      <a class="btn" href="https://kualumni.org/jayhawk-career-network/ku_mentoring/" target="_blank" rel="noopener">KU Mentoring+ ↗</a>
+    </div>
+    <h2>By company</h2>
+    <ul class="co-list" id="coList"></ul>
+    <h2>My contacts</h2>
+    <form id="addContact" class="form">
+      <label class="f"><span>Name</span><input name="name" required></label>
+      <label class="f"><span>Company</span><input name="company"></label>
+      <label class="f"><span>How you know them</span><select name="how"><option>KU</option><option>Propaganda3</option><option>Other</option></select></label>
+      <label class="f grow"><span>LinkedIn link</span><input name="url" type="url" placeholder="https://www.linkedin.com/in/…"></label>
+      <button class="btn primary">Add</button>
+    </form>
+    <ul class="contacts" id="contacts"></ul>
+  </section>
+
   <footer class="foot">
     <details>
       <summary>Sources and last run</summary>
@@ -74,7 +114,7 @@
     </details>
     <details>
       <summary>Back up or move your progress</summary>
-      <p class="muted">Your saved, applied and hidden jobs and notes live in this browser. Copy them to keep a backup, or paste a backup here to restore it.</p>
+      <p class="muted">Your tracker, contacts, hidden jobs and notes live in this browser. Copy them to keep a backup, or paste a backup here to restore it.</p>
       <div class="io">
         <button id="copy" class="btn">Copy my progress</button>
         <textarea id="paste" rows="3" placeholder="Paste a backup here"></textarea>

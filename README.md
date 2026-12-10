@@ -22,7 +22,7 @@ Optional: Adzuna, which adds Kansas City and Lawrence listings from many local b
 2. Settings → Pages → Build and deployment → Source: **GitHub Actions**.
 3. Actions → Refresh jobs → Run workflow. The dashboard is then at `https://<you>.github.io/<repo>/`.
 
-Free GitHub Pages needs a public repo (or GitHub Pro, which the GitHub Student Developer Pack includes). Nothing personal is in these files; your saved jobs and notes stay in your browser.
+Free GitHub Pages needs a public repo (or GitHub Pro, which the GitHub Student Developer Pack includes). Nothing personal is in these files; your tracker, contacts and notes stay in your browser. The Reach out tab only links to LinkedIn searches; nothing is scraped.
 
 ## How fit is scored (0 to 100)
 
