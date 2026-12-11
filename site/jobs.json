@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:18:26.942Z",
+ "generated": "2026-12-11T06:17:07.386Z",
  "sample": false,
  "sources": [
   {
@@ -16,27 +16,7 @@
   {
    "name": "weworkremotely",
    "ok": true,
-   "count": 53
-  },
-  {
-   "name": "Figma careers",
-   "ok": true,
-   "count": 148
-  },
-  {
-   "name": "Duolingo careers",
-   "ok": true,
-   "count": 62
-  },
-  {
-   "name": "Discord careers",
-   "ok": true,
-   "count": 29
-  },
-  {
-   "name": "Stripe careers",
-   "ok": true,
-   "count": 735
+   "count": 54
   },
   {
    "name": "themuse",
@@ -45,24 +25,44 @@
    "error": "HTTP 404"
   },
   {
+   "name": "Duolingo careers",
+   "ok": true,
+   "count": 64
+  },
+  {
+   "name": "Figma careers",
+   "ok": true,
+   "count": 149
+  },
+  {
    "name": "himalayas",
    "ok": true,
    "count": 100
   },
   {
-   "name": "Spotify careers",
+   "name": "Discord careers",
    "ok": true,
-   "count": 0
+   "count": 31
+  },
+  {
+   "name": "Stripe careers",
+   "ok": true,
+   "count": 726
   },
   {
    "name": "jobicy",
    "ok": true,
-   "count": 100
+   "count": 91
   },
   {
    "name": "remoteok",
    "ok": true,
    "count": 66
+  },
+  {
+   "name": "Spotify careers",
+   "ok": true,
+   "count": 0
   }
  ],
  "watchlist": [
@@ -111,6 +111,27 @@
  ],
  "jobs": [
   {
+   "id": "gh-figma-6282422004",
+   "title": "Product Designer, FigJam",
+   "company": "Figma",
+   "watch": "Figma",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-10",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 90,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-12-11"
+  },
+  {
    "id": "gh-figma-6251104004",
    "title": "Product Designer, Growth",
    "company": "Figma",
@@ -130,6 +151,26 @@
    "score": 85,
    "why": "UI/UX & product · remote · on your watchlist",
    "firstSeen": "2026-11-16"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562",
+   "title": "Graphic Designer",
+   "company": "Pavago",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-10",
+   "salary": "",
+   "url": "https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562?utm_source=api",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 80,
+   "why": "Motion & visual · remote",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1",
@@ -190,26 +231,6 @@
    "score": 80,
    "why": "UI/UX & product · remote",
    "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
-   "title": "Social & Motion Brand Designer",
-   "company": "OKX",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-03",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 80,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-12-03"
   },
   {
    "id": "gh-figma-6231027004",
@@ -315,6 +336,26 @@
    "score": 80,
    "why": "UI/UX & product · remote · on your watchlist",
    "firstSeen": "2025-11-21"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
+   "title": "Social & Motion Brand Designer",
+   "company": "OKX",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-03",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 75,
+   "why": "Motion & visual · remote",
+   "firstSeen": "2026-12-03"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
@@ -498,26 +539,6 @@
    "firstSeen": "2026-11-19"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562",
-   "title": "Graphic Designer",
-   "company": "Pavago",
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-11-19",
-   "salary": "",
-   "url": "https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562?utm_source=api",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 75,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
    "id": "himalayas-https://himalayas.app/companies/infilla/jobs/ux-ui-designer",
    "title": "UX/UI Designer",
    "company": "Infilla",
@@ -658,6 +679,26 @@
    "score": 50,
    "why": "UI/UX & product · senior title · remote · on your watchlist",
    "firstSeen": "2026-11-16"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer",
+   "title": "Senior Product Designer",
+   "company": "Greenlight",
+   "location": "USA Only",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-10",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-11"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing",
@@ -1021,6 +1062,26 @@
    "firstSeen": "2026-12-05"
   },
   {
+   "id": "jobicy-167511",
+   "title": "Staff Product Designer, Design Systems",
+   "company": "Luxury Presence",
+   "location": "USA",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-05",
+   "salary": "",
+   "url": "https://jobicy.com/jobs/167511-staff-product-designer-design-systems",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-11"
+  },
+  {
    "id": "jobicy-159016",
    "title": "Senior Product Designer",
    "company": "NetBox Labs",
@@ -1099,46 +1160,6 @@
    "score": 45,
    "why": "UI/UX & product · senior title · remote",
    "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "jobicy-166927",
-   "title": "Sr. Product Designer",
-   "company": "hims &#038; hers",
-   "location": "USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/166927-sr-product-designer",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems",
-   "title": "Staff Product Designer, Design Systems",
-   "company": "Luxury Presence",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-12-03",
-   "salary": "$210k–225k",
-   "url": "https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems?utm_source=api",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-10"
   },
   {
    "id": "gh-figma-6235282004",
