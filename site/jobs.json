@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T06:15:12.483Z",
+ "generated": "2026-12-13T04:58:04.360Z",
  "sample": false,
  "sources": [
   {
@@ -11,17 +11,12 @@
   {
    "name": "remotive",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
-   "name": "Duolingo careers",
+   "name": "weworkremotely",
    "ok": true,
-   "count": 62
-  },
-  {
-   "name": "Discord careers",
-   "ok": true,
-   "count": 28
+   "count": 54
   },
   {
    "name": "Figma careers",
@@ -29,14 +24,29 @@
    "count": 147
   },
   {
-   "name": "weworkremotely",
+   "name": "Discord careers",
    "ok": true,
-   "count": 52
+   "count": 28
+  },
+  {
+   "name": "Duolingo careers",
+   "ok": true,
+   "count": 62
   },
   {
    "name": "Stripe careers",
    "ok": true,
-   "count": 734
+   "count": 732
+  },
+  {
+   "name": "Spotify careers",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "jobicy",
+   "ok": true,
+   "count": 100
   },
   {
    "name": "themuse",
@@ -45,24 +55,14 @@
    "error": "HTTP 404"
   },
   {
-   "name": "himalayas",
-   "ok": true,
-   "count": 100
-  },
-  {
-   "name": "jobicy",
-   "ok": true,
-   "count": 93
-  },
-  {
    "name": "remoteok",
    "ok": true,
    "count": 67
   },
   {
-   "name": "Spotify careers",
+   "name": "himalayas",
    "ok": true,
-   "count": 0
+   "count": 100
   }
  ],
  "watchlist": [
@@ -151,6 +151,46 @@
    "score": 85,
    "why": "UI/UX & product · remote · on your watchlist",
    "firstSeen": "2026-11-16"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth",
+   "title": "Product Designer, Growth",
+   "company": "Anthropic",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-12",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 80,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/authorclimb/jobs/product-designer",
+   "title": "Product Designer",
+   "company": "AuthorClimb",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-12",
+   "salary": "$115k–145k",
+   "url": "https://himalayas.app/companies/authorclimb/jobs/product-designer?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 80,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-13"
   },
   {
    "id": "himalayas-https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562",
@@ -298,26 +338,6 @@
    "firstSeen": "2025-11-21"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/inmarket/jobs/brand-designer",
-   "title": "Brand Designer",
-   "company": "InMarket",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-12-04",
-   "salary": "$80k–90k",
-   "url": "https://himalayas.app/companies/inmarket/jobs/brand-designer?utm_source=api",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 75,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
    "id": "remoteok-1138569",
    "title": "Product Designer - Remote",
    "company": "TermGrid",
@@ -336,6 +356,26 @@
    "score": 75,
    "why": "UI/UX & product · remote",
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/inmarket/jobs/brand-designer",
+   "title": "Brand Designer",
+   "company": "InMarket",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-04",
+   "salary": "$80k–90k",
+   "url": "https://himalayas.app/companies/inmarket/jobs/brand-designer?utm_source=api",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 75,
+   "why": "Motion & visual · remote",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
@@ -661,15 +701,15 @@
    "firstSeen": "2026-11-16"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems",
-   "title": "Senior Product Designer, Design Systems",
-   "company": "360 Privacy",
-   "location": "United States",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking",
+   "title": "Senior Product Designer - Personal Banking",
+   "company": "Mercury",
+   "location": "Anywhere in the World",
    "remote": true,
-   "type": "Full Time",
-   "posted": "2026-12-11",
+   "type": "Full-Time",
+   "posted": "2026-12-12",
    "salary": "",
-   "url": "https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems?utm_source=api",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
    "tracks": [
     "uiux"
    ],
@@ -678,7 +718,47 @@
    "watchlist": false,
    "score": 45,
    "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-12"
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/cortex-senior-product-designer",
+   "title": "Senior Product Designer",
+   "company": "Cortex",
+   "location": "USA Only",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-12",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/cortex-senior-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "jobicy-152864",
+   "title": "Senior Product Designer",
+   "company": "Tremendous",
+   "location": "Canada,  Mexico,  USA",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-12",
+   "salary": "",
+   "url": "https://jobicy.com/jobs/152864-senior-product-designer-9",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-13"
   },
   {
    "id": "jobicy-168470",
@@ -710,6 +790,26 @@
    "posted": "2026-12-11",
    "salary": "",
    "url": "https://jobicy.com/jobs/168443-senior-product-designer-24",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems",
+   "title": "Senior Product Designer, Design Systems",
+   "company": "360 Privacy",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-11",
+   "salary": "",
+   "url": "https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems?utm_source=api",
    "tracks": [
     "uiux"
    ],
@@ -761,27 +861,6 @@
    "firstSeen": "2026-12-12"
   },
   {
-   "id": "gh-duolingo-8979122002",
-   "title": "Director of Product Design",
-   "company": "Duolingo",
-   "watch": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-09",
-   "salary": "",
-   "url": "https://careers.duolingo.com/jobs/8979122002?gh_jid=8979122002",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 45,
-   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-12-10"
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing",
    "title": "Senior Product Designer - Invoicing",
    "company": "Mercury",
@@ -819,6 +898,27 @@
    "watchlist": false,
    "score": 45,
    "why": "Design engineering & AI · senior title · remote",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "gh-duolingo-8979122002",
+   "title": "Director of Product Design",
+   "company": "Duolingo",
+   "watch": "Duolingo",
+   "location": "New York, NY; Pittsburgh, PA",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-09",
+   "salary": "",
+   "url": "https://careers.duolingo.com/jobs/8979122002?gh_jid=8979122002",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 45,
+   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
    "firstSeen": "2026-12-10"
   },
   {
@@ -942,66 +1042,6 @@
    "firstSeen": "2026-12-08"
   },
   {
-   "id": "jobicy-154773",
-   "title": "Senior Product Designer, Design Systems",
-   "company": "DuckDuckGo",
-   "location": "Anywhere",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-08",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/154773-senior-product-designer-design-systems",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer",
-   "title": "Senior Graphic Designer",
-   "company": "Keeper Security",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-07",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "jobicy-159345",
-   "title": "Senior Product Designer",
-   "company": "CodePath",
-   "location": "LATAM,  Canada,  Europe,  USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-07",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/159345-senior-product-designer-18",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-07"
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth",
    "title": "Senior Product Designer, Growth",
    "company": "Upstart",
@@ -1062,26 +1102,6 @@
    "firstSeen": "2026-12-06"
   },
   {
-   "id": "jobicy-159201",
-   "title": "Senior Brand Designer",
-   "company": "Customer.io",
-   "location": "LATAM,  Canada,  USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-06",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/159201-senior-brand-designer-2",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-12-06"
-  },
-  {
    "id": "remoteok-1138678",
    "title": "Sr. Product Designer",
    "company": "Tithely",
@@ -1100,46 +1120,6 @@
    "score": 45,
    "why": "UI/UX & product · senior title · remote",
    "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments",
-   "title": "Senior Product Design Manager - Business Banking & Investments",
-   "company": "Mercury",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-05",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-05"
-  },
-  {
-   "id": "jobicy-167511",
-   "title": "Staff Product Designer, Design Systems",
-   "company": "Luxury Presence",
-   "location": "USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-05",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/167511-staff-product-designer-design-systems",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-11"
   },
   {
    "id": "gh-figma-6235282004",
@@ -1205,6 +1185,26 @@
    "firstSeen": "2026-07-08"
   },
   {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments",
+   "title": "Senior Product Design Manager - Business Banking & Investments",
+   "company": "Mercury",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-05",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 40,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-05"
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
    "title": "Senior Product Designer - Cards & Credit",
    "company": "Mercury",
@@ -1263,6 +1263,26 @@
    "score": 40,
    "why": "UI/UX & product · senior title · remote",
    "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "remoteok-1138411",
+   "title": "Staff Product Designer, Design Systems",
+   "company": "Luxury Presence",
+   "location": "US Only",
+   "remote": true,
+   "type": "",
+   "posted": "2026-12-01",
+   "salary": "$210k–225k",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 40,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-13"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/tilt-staff-product-designer",
