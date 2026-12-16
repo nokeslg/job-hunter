@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:12:36.827Z",
+ "generated": "2026-12-16T21:27:16.220Z",
  "sample": false,
  "sources": [
   {
@@ -11,12 +11,12 @@
   {
    "name": "remotive",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "name": "weworkremotely",
    "ok": true,
-   "count": 50
+   "count": 48
   },
   {
    "name": "Discord careers",
@@ -31,22 +31,12 @@
   {
    "name": "Figma careers",
    "ok": true,
-   "count": 153
+   "count": 154
   },
   {
    "name": "Stripe careers",
    "ok": true,
    "count": 736
-  },
-  {
-   "name": "Spotify careers",
-   "ok": true,
-   "count": 0
-  },
-  {
-   "name": "himalayas",
-   "ok": true,
-   "count": 100
   },
   {
    "name": "themuse",
@@ -55,9 +45,19 @@
    "error": "HTTP 404"
   },
   {
+   "name": "himalayas",
+   "ok": true,
+   "count": 100
+  },
+  {
    "name": "jobicy",
    "ok": true,
    "count": 100
+  },
+  {
+   "name": "Spotify careers",
+   "ok": true,
+   "count": 0
   },
   {
    "name": "remoteok",
@@ -252,27 +252,6 @@
    "score": 80,
    "why": "UI/UX & product · remote · on your watchlist",
    "firstSeen": "2026-10-26"
-  },
-  {
-   "id": "gh-figma-6216211004",
-   "title": "Brand Designer, Web",
-   "company": "Figma",
-   "watch": "Figma",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-10-08",
-   "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6216211004?gh_jid=6216211004",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": true,
-   "score": 80,
-   "why": "Motion & visual · remote · on your watchlist",
-   "firstSeen": "2026-10-08"
   },
   {
    "id": "gh-figma-6126976004",
@@ -678,6 +657,26 @@
    "score": 50,
    "why": "UI/UX & product · senior title · remote · on your watchlist",
    "firstSeen": "2026-11-16"
+  },
+  {
+   "id": "jobicy-169356",
+   "title": "Sr. FPGA Design Engineer, Radar",
+   "company": "Reliable Robotics Corporation",
+   "location": "USA",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-16",
+   "salary": "",
+   "url": "https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar",
+   "tracks": [
+    "eng"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "Design engineering & AI · senior title · remote",
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "jobicy-169093",
