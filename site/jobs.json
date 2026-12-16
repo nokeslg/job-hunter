@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:25:32.195Z",
+ "generated": "2026-12-16T06:12:36.827Z",
  "sample": false,
  "sources": [
   {
@@ -19,24 +19,19 @@
    "count": 50
   },
   {
-   "name": "himalayas",
+   "name": "Discord careers",
    "ok": true,
-   "count": 100
+   "count": 26
   },
   {
    "name": "Duolingo careers",
    "ok": true,
-   "count": 61
+   "count": 60
   },
   {
    "name": "Figma careers",
    "ok": true,
-   "count": 151
-  },
-  {
-   "name": "Discord careers",
-   "ok": true,
-   "count": 27
+   "count": 153
   },
   {
    "name": "Stripe careers",
@@ -44,15 +39,20 @@
    "count": 736
   },
   {
+   "name": "Spotify careers",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "himalayas",
+   "ok": true,
+   "count": 100
+  },
+  {
    "name": "themuse",
    "ok": false,
    "count": 0,
    "error": "HTTP 404"
-  },
-  {
-   "name": "Spotify careers",
-   "ok": true,
-   "count": 0
   },
   {
    "name": "jobicy",
@@ -62,7 +62,7 @@
   {
    "name": "remoteok",
    "ok": true,
-   "count": 67
+   "count": 69
   }
  ],
  "watchlist": [
@@ -941,66 +941,6 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "jobicy-168235",
-   "title": "Principal UX Designer",
-   "company": "Scopely",
-   "location": "Canada,  USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-09",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/168235-principal-ux-designer-2",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "jobicy-168226",
-   "title": "Lead UI Designer",
-   "company": "Scopely",
-   "location": "Canada,  USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-09",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/168226-lead-ui-designer",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation",
-   "title": "Staff Motion Designer, Design Innovation",
-   "company": "Pinterest",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-08",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
    "id": "gh-figma-6235282004",
    "title": "Manager, Software Engineering - AI Design Systems",
    "company": "Figma",
@@ -1062,6 +1002,26 @@
    "score": 45,
    "why": "UI/UX & product · senior title · remote · on your watchlist",
    "firstSeen": "2026-07-08"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation",
+   "title": "Staff Motion Designer, Design Innovation",
+   "company": "Pinterest",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-08",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 40,
+   "why": "Motion & visual · senior title · remote",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth",
