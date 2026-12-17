@@ -31,7 +31,9 @@ export function classify(job, profile, watch) {
   let isMusic = hasLoose(company, m.companies) || (tracks.length && has(title, m.title));
   if (!tracks.length) return null; // not a design role
 
-  const level = has(title, profile.senior_words) ? 'senior' : has(title, profile.junior_words) ? 'junior' : 'mid';
+  // Senior, lead and manager roles are left out entirely: he graduates May 2027.
+  if (has(title, profile.senior_words)) return null;
+  const level = has(title, profile.junior_words) ? 'junior' : 'mid';
 
   const watchName = watchMatch(job, watch);
   const onWatch = !!watchName;
@@ -50,8 +52,7 @@ export function classify(job, profile, watch) {
   let score = w.track, why = [];
   why.push(tracks.filter(t => t !== 'music').map(t => profile.tracks[t].label).join(' + '));
   if (level === 'junior') { score += w.junior; why.push('early-career title'); }
-  else if (level === 'mid') score += w.midlevel;
-  else { score += w.senior; why.push('senior title'); }
+  else score += w.midlevel;
   if (where === 'local') { score += w.local; why.push('KC / Lawrence area'); }
   else if (where === 'remote') { score += w.remote; why.push('remote'); }
   else if (where === 'relocate') { score += w.relocate; why.push('relocation city'); }

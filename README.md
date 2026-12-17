@@ -26,7 +26,7 @@ Free GitHub Pages needs a public repo (or GitHub Pro, which the GitHub Student D
 
 ## How fit is scored (0 to 100)
 
-Design track match 45, early-career title +20, mid-level +10, senior title −25 (hidden by default), KC/Lawrence +20, remote +15, relocation city +5, watchlist company +15, other US city at a watchlist company +5, abroad at a watchlist company +0 (shown, since a dream job abroad is still worth knowing about), music industry +10, posted in the last week +10 (last month +5).
+Design track match 45, early-career title +20, mid-level +10 (senior, staff, lead, principal, director and manager titles are left out entirely), KC/Lawrence +20, remote +15, relocation city +5, watchlist company +15, other US city at a watchlist company +5, abroad at a watchlist company +0 (shown, since a dream job abroad is still worth knowing about), music industry +10, posted in the last week +10 (last month +5).
 Internships, part-time and non-US roles are dropped. Tune any of it in `config/profile.json`.
 
 ## Run locally

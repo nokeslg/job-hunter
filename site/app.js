@@ -55,7 +55,7 @@ function setStage(a, stage) {
 }
 
 function pick() {
-  const q = $('#q').value.trim().toLowerCase(), tr = $('#track').value, wh = $('#where').value, age = +$('#age').value || 0, senior = $('#senior').checked;
+  const q = $('#q').value.trim().toLowerCase(), tr = $('#track').value, wh = $('#where').value, age = +$('#age').value || 0;
   let rows = data.jobs.filter(j => {
     const hid = !!store.hidden[j.id];
     if (tab === 'hidden') return hid;
@@ -64,7 +64,7 @@ function pick() {
     if (tab === 'watch' && !j.watchlist) return false;
     return true;
   }).filter(j =>
-    (tab === 'hidden' || senior || j.level !== 'senior') &&
+    
     (!q || `${j.title} ${j.company}`.toLowerCase().includes(q)) &&
     (!tr || j.tracks.includes(tr)) &&
     (!wh || j.where === wh) &&
@@ -87,7 +87,7 @@ function row(j) {
   const tags = [
     ...j.tracks.map(t => `<span class="tag">${esc(TRACKS[t] || t)}</span>`),
     `<span class="tag">${esc(WHERE[j.where] || j.where)}</span>`,
-    j.level === 'senior' ? '<span class="tag senior">Senior</span>' : j.level === 'junior' ? '<span class="tag new">Early career</span>' : '',
+    j.level === 'junior' ? '<span class="tag new">Early career</span>' : '',
     j.watchlist ? '<span class="tag watch">Watchlist</span>' : '',
     isNew(j) ? '<span class="tag new">New</span>' : '',
   ].join('');
@@ -196,8 +196,7 @@ function render() {
 
   if (listTab) {
     const rows = pick();
-    const seniorHidden = !$('#senior').checked && tab !== 'hidden' ? visible.filter(j => j.level === 'senior').length : 0;
-    $('#count').textContent = `${rows.length} ${rows.length === 1 ? 'job' : 'jobs'}` + (seniorHidden ? ` · ${seniorHidden} senior roles hidden` : '');
+    $('#count').textContent = `${rows.length} ${rows.length === 1 ? 'job' : 'jobs'}`;
     $('#list').innerHTML = rows.length ? rows.map(row).join('') : '<li class="empty">Nothing matches these filters yet.</li>';
   }
   if (tab === 'tracker') renderTracker();
@@ -236,9 +235,8 @@ function renderWatch() {
     return `<h2>${esc(group)} <span class="n">${rows.length}</span></h2><ul class="wl">${rows.map(({ c, r, p }) => {
       const b = data.boards?.[c.name] || {};
       const careers = safeUrl(c.careers || b.url);
-      const senior = r.filter(j => j.level === 'senior').length;
       const status = r.length
-        ? `<button class="link hot" data-act="wroles" data-co="${esc(c.name)}">${r.length} design ${r.length === 1 ? 'role' : 'roles'} open${senior ? ` (${senior} senior)` : ''}</button>`
+        ? `<button class="link hot" data-act="wroles" data-co="${esc(c.name)}">${r.length} design ${r.length === 1 ? 'role' : 'roles'} open</button>`
         : '<span class="muted">No design roles open</span>';
       const src = b.ats && !b.error ? `Read daily from its ${esc(b.ats[0].toUpperCase() + b.ats.slice(1))} board` : b.error ? 'Its board failed on the last refresh' : b.none ? 'No public board found, so check LinkedIn' : 'Board not checked yet';
       return `<li>
@@ -268,7 +266,7 @@ document.addEventListener('click', e => {
   if (act === 'hide') { if (store.hidden[id]) delete store.hidden[id]; else store.hidden[id] = true; save(); render(); }
   if (act === 'open') { opened.add(id); setTimeout(render, 300); }
   if (act === 'remove' && app(id) && confirm(`Remove ${app(id).company || 'this application'} from your tracker?`)) setStage(app(id), '');
-  if (act === 'wroles') { tab = 'all'; $('#q').value = t.dataset.co; $('#senior').checked = true; $('#track').value = ''; $('#where').value = ''; $('#age').value = ''; render(); window.scrollTo(0, 0); }
+  if (act === 'wroles') { tab = 'all'; $('#q').value = t.dataset.co; $('#track').value = ''; $('#where').value = ''; $('#age').value = ''; render(); window.scrollTo(0, 0); }
   if (act === 'cremove') { store.contacts.splice(+t.dataset.i, 1); save(); render(); }
   if (act === 'ccopy') {
     const c = store.contacts[+t.dataset.i], text = c && c[t.dataset.k], msg = t.parentElement.querySelector('.muted');
@@ -290,7 +288,7 @@ document.addEventListener('input', e => {
   if (t.dataset.act === 'note') { const v = t.value.trim(); if (v) store.notes[t.dataset.id] = t.value; else delete store.notes[t.dataset.id]; save(); }
 });
 $('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.tab; render(); } });
-for (const id of ['#q', '#track', '#where', '#age', '#sort', '#senior', '#wq', '#wgroup', '#wshow']) $(id).addEventListener('input', render);
+for (const id of ['#q', '#track', '#where', '#age', '#sort', '#wq', '#wgroup', '#wshow']) $(id).addEventListener('input', render);
 
 $('#addApp').addEventListener('submit', e => {
   e.preventDefault();
