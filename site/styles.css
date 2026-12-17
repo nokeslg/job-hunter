@@ -124,6 +124,13 @@ a.c-t:hover{text-decoration:underline}
 .co-list .muted{font-size:13px}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) auto 160px auto;gap:12px;align-items:end;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:10px 12px}
 .contact a{color:var(--accent);text-decoration:none}
+.c-rank{color:var(--muted);font-weight:500}
+.c-why{font-size:13px;color:var(--muted);margin-top:4px;max-width:70ch}
+.c-copy{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.c-copy .muted{font-size:13px}
+.import{margin:12px 0}
+.import summary{cursor:pointer;font-size:14px}
+.import textarea{width:100%;box-sizing:border-box;margin:8px 0;font:inherit;font-size:13px;border:1px solid var(--line);border-radius:var(--radius-sm);padding:8px}
 .contact>select{height:36px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface);padding:0 8px;font-size:14px}
 
 @media(max-width:1000px){.board{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}

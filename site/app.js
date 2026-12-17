@@ -168,12 +168,16 @@ function renderReach() {
   $('#contacts').innerHTML = store.contacts.length ? store.contacts.map((c, i) => {
     const url = safeUrl(c.url);
     const opts = CSTATUS.map(([v, l]) => `<option value="${v}"${v === c.status ? ' selected' : ''}>${l}</option>`).join('');
+    const copies = [['note', 'Copy note'], ['follow', 'Copy follow-up']].filter(([k]) => c[k])
+      .map(([k, l]) => `<button class="btn" data-act="ccopy" data-k="${k}" data-i="${i}">${l}</button>`).join('');
     return `<li class="contact">
-      <div><b>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(c.name)} ↗</a>` : esc(c.name)}</b>
-        <div class="c-meta">${esc([c.company, c.how].filter(Boolean).join(' · '))}</div></div>
+      <div><b>${c.rank ? `<span class="c-rank">#${esc(c.rank)}</span> ` : ''}${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(c.name)} ↗</a>` : esc(c.name)}</b>
+        <div class="c-meta">${esc([c.company, c.how, c.via].filter(Boolean).join(' · '))}</div>
+        ${c.why ? `<div class="c-why">${esc(c.why)}</div>` : ''}</div>
       <select data-act="cstatus" data-i="${i}" aria-label="Contact status">${opts}</select>
       <label class="f"><span>Last contact</span><input type="date" data-act="cfield" data-i="${i}" value="${esc(c.last || '')}"></label>
       <button class="link" data-act="cremove" data-i="${i}">Remove</button>
+      ${copies ? `<div class="c-copy">${copies}<span class="muted" aria-live="polite"></span></div>` : ''}
     </li>`;
   }).join('') : '<li class="muted">No contacts yet. When you find someone through the links above, add them here.</li>';
 }
@@ -226,6 +230,12 @@ document.addEventListener('click', e => {
   if (act === 'open') { opened.add(id); setTimeout(render, 300); }
   if (act === 'remove' && app(id) && confirm(`Remove ${app(id).company || 'this application'} from your tracker?`)) setStage(app(id), '');
   if (act === 'cremove') { store.contacts.splice(+t.dataset.i, 1); save(); render(); }
+  if (act === 'ccopy') {
+    const c = store.contacts[+t.dataset.i], text = c && c[t.dataset.k], msg = t.parentElement.querySelector('.muted');
+    if (!text) return;
+    navigator.clipboard.writeText(text).then(() => { msg.textContent = 'Copied. Paste it into LinkedIn and make it yours.'; },
+      () => { msg.textContent = text; });
+  }
 });
 document.addEventListener('change', e => {
   const t = e.target, id = t.dataset.id;
@@ -258,6 +268,26 @@ $('#addContact').addEventListener('submit', e => {
   if (!name) return;
   store.contacts.push({ name, company: f.get('company').trim(), how: f.get('how'), url: f.get('url').trim(), status: 'todo', last: '' });
   save(); render(); e.target.reset();
+});
+$('#importBtn').addEventListener('click', () => {
+  const out = $('#importMsg');
+  let list;
+  try { list = JSON.parse($('#importBox').value); } catch { out.textContent = "That doesn't look like a list. Paste the whole block from the outreach doc, brackets included."; return; }
+  if (!Array.isArray(list)) { out.textContent = 'Paste the whole list, starting with [ and ending with ].'; return; }
+  const key = c => `${(c.name || '').toLowerCase()}|${(c.company || '').toLowerCase()}`;
+  let added = 0, updated = 0;
+  for (const p of list) {
+    if (!p || typeof p.name !== 'string' || !p.name.trim()) continue;
+    const c = { name: p.name.trim() };
+    for (const k of ['company', 'how', 'via', 'url', 'why', 'note', 'follow']) if (typeof p[k] === 'string') c[k] = p[k].trim();
+    if (Number.isFinite(+p.rank) && +p.rank > 0) c.rank = +p.rank;
+    const old = store.contacts.find(x => key(x) === key(c));
+    if (old) { Object.assign(old, c); updated++; } else { store.contacts.push({ ...c, status: 'todo', last: '' }); added++; }
+  }
+  store.contacts = store.contacts.map((c, i) => [c, i]).sort(([a, i], [b, j]) => (a.rank || 1e9) - (b.rank || 1e9) || i - j).map(([c]) => c);
+  save(); render();
+  out.textContent = `Added ${added}, updated ${updated}. They stay in this browser only.`;
+  $('#importBox').value = '';
 });
 $('#csv').addEventListener('click', () => {
   const head = ['Company', 'Role', 'Stage', 'Applied', 'Follow up', 'Contact', 'Link', 'Note'];

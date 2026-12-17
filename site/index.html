@@ -104,6 +104,13 @@
       <label class="f grow"><span>LinkedIn link</span><input name="url" type="url" placeholder="https://www.linkedin.com/in/…"></label>
       <button class="btn primary">Add</button>
     </form>
+    <details class="import">
+      <summary>Paste an outreach list</summary>
+      <p class="muted">Paste a ranked list (from your outreach doc) to add people with why they're worth it and a ready note to send. It stays in this browser and is never published.</p>
+      <textarea id="importBox" rows="4" placeholder='[{"rank": 1, "name": "…", "company": "…", "note": "…"}]'></textarea>
+      <button id="importBtn" class="btn">Add to my contacts</button>
+      <p class="muted" id="importMsg" aria-live="polite"></p>
+    </details>
     <ul class="contacts" id="contacts"></ul>
   </section>
 
