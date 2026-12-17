@@ -118,7 +118,6 @@
    "why": "Plugin maker with a strong visual brand",
    "pattern": "Rare",
    "try": [
-    "output",
     "outputinc",
     "output-inc"
    ]
@@ -276,7 +275,6 @@
    "hq": "Scotts Valley, CA",
    "why": "Auto-Tune",
    "try": [
-    "antares",
     "antarestech"
    ]
   },
@@ -1359,7 +1357,6 @@
    "try": [
     "bethesdasoftworks",
     "bethesda-softworks",
-    "bethesda",
     "zenimax"
    ],
    "workday": [
@@ -1724,8 +1721,7 @@
    "why": "Alan Wake and Control, horror and design",
    "try": [
     "remedyentertainment",
-    "remedy-entertainment",
-    "remedy"
+    "remedy-entertainment"
    ]
   },
   {
@@ -1955,7 +1951,6 @@
    "why": "AI video and motion",
    "pattern": "Frequent, senior",
    "try": [
-    "runway",
     "runwayml"
    ]
   },
@@ -2098,9 +2093,7 @@
    "group": "Creative tools & AI",
    "hq": "New York",
    "why": "Research and moodboard tool beloved by designers",
-   "try": [
-    "arena"
-   ]
+   "try": []
   },
   {
    "name": "Pinterest",
@@ -2393,7 +2386,6 @@
    "hq": "Los Angeles",
    "why": "Main titles studio",
    "try": [
-    "elastic",
     "elastictv"
    ]
   },
@@ -2777,9 +2769,7 @@
    "group": "Brands, film & horror",
    "hq": "New York",
    "why": "Streetwear with cult graphic design",
-   "try": [
-    "supreme"
-   ]
+   "try": []
   },
   {
    "name": "Death Wish Coffee",

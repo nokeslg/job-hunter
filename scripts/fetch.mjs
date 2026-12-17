@@ -161,10 +161,11 @@ async function watchBoards(raw) {
   let i = 0;
   const one = async c => {
     const prev = prevBoards[c.name];
-    let b = c.board || (prev?.ats && !prev.error ? prev : null);
+    // A remembered board only stands while its name is still on the company's try list, so removing a wrong one forces a fresh search.
+    let b = c.board || (prev?.ats && !prev.error && (prev.ats === 'workday' || (c.try || []).includes(prev.token)) ? prev : null);
     let checked = prev?.checked || null;
     if (!b && !(c.try || c.workday) ) { boards[c.name] = { none: true, checked: now }; return; }
-    if (!b && (stale(checked) || prev?.error)) { b = await discover(c); checked = now; }
+    if (!b && (stale(checked) || prev?.error || prev?.ats)) { b = await discover(c); checked = now; }
     if (!b) { boards[c.name] = { none: true, checked }; return; }
     const keep = { ats: b.ats, token: b.token, host: b.host, tenant: b.tenant, site: b.site, url: boardUrl(b), checked: checked || now };
     try { const jobs = await companyBoard(c, b); raw.push(...jobs); boards[c.name] = { ...keep, count: jobs.length }; }
