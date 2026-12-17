@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:25:40.213Z",
+ "generated": "2026-12-17T00:33:26.008Z",
  "sample": false,
  "sources": [
   {
@@ -14,15 +14,14 @@
    "count": 12
   },
   {
-   "name": "themuse",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 404"
-  },
-  {
    "name": "weworkremotely",
    "ok": true,
    "count": 48
+  },
+  {
+   "name": "himalayas",
+   "ok": true,
+   "count": 100
   },
   {
    "name": "jobicy",
@@ -30,9 +29,10 @@
    "count": 100
   },
   {
-   "name": "himalayas",
-   "ok": true,
-   "count": 100
+   "name": "themuse",
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 404"
   },
   {
    "name": "remoteok",
@@ -1708,6 +1708,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "Antares": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
   "Celemony": {
    "none": true,
    "checked": "2026-12-17"
@@ -1840,13 +1844,6 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Neural DSP": {
-   "ats": "workable",
-   "token": "neural-dsp",
-   "url": "https://apply.workable.com/neural-dsp/",
-   "checked": "2026-12-17",
-   "count": 0
-  },
   "Gibson": {
    "none": true,
    "checked": "2026-12-17"
@@ -1863,23 +1860,23 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Arturia": {
-   "ats": "recruitee",
-   "token": "arturia",
-   "url": "https://arturia.recruitee.com/",
-   "checked": "2026-12-17",
-   "count": 1
-  },
-  "SoundCloud": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "Splice": {
    "ats": "greenhouse",
    "token": "splice",
    "url": "https://boards.greenhouse.io/splice",
    "checked": "2026-12-17",
    "count": 3
+  },
+  "SoundCloud": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Yousician": {
+   "ats": "greenhouse",
+   "token": "yousician",
+   "url": "https://boards.greenhouse.io/yousician",
+   "checked": "2026-12-17",
+   "count": 1
   },
   "Universal Audio": {
    "ats": "greenhouse",
@@ -1896,21 +1893,21 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Spitfire Audio": {
-   "ats": "workable",
-   "token": "spitfireaudio",
-   "url": "https://apply.workable.com/spitfireaudio/",
+  "Fender": {
+   "ats": "greenhouse",
+   "token": "fender",
+   "url": "https://boards.greenhouse.io/fender",
    "checked": "2026-12-17",
-   "count": 0
+   "count": 18
   },
   "Artlist": {
    "none": true,
    "checked": "2026-12-17"
   },
-  "Soundtoys": {
+  "Neural DSP": {
    "ats": "workable",
-   "token": "soundtoys",
-   "url": "https://apply.workable.com/soundtoys/",
+   "token": "neural-dsp",
+   "url": "https://apply.workable.com/neural-dsp/",
    "checked": "2026-12-17",
    "count": 0
   },
@@ -1922,12 +1919,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Fender": {
-   "ats": "greenhouse",
-   "token": "fender",
-   "url": "https://boards.greenhouse.io/fender",
+  "Suno": {
+   "ats": "ashby",
+   "token": "suno",
+   "url": "https://jobs.ashbyhq.com/suno",
    "checked": "2026-12-17",
-   "count": 18
+   "count": 43
   },
   "LANDR": {
    "none": true,
@@ -1953,12 +1950,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Yousician": {
-   "ats": "greenhouse",
-   "token": "yousician",
-   "url": "https://boards.greenhouse.io/yousician",
+  "Soundtoys": {
+   "ats": "workable",
+   "token": "soundtoys",
+   "url": "https://apply.workable.com/soundtoys/",
    "checked": "2026-12-17",
-   "count": 1
+   "count": 0
   },
   "Sonos": {
    "none": true,
@@ -1968,12 +1965,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Suno": {
+  "Output": {
    "ats": "ashby",
-   "token": "suno",
-   "url": "https://jobs.ashbyhq.com/suno",
+   "token": "outputinc",
+   "url": "https://jobs.ashbyhq.com/outputinc",
    "checked": "2026-12-17",
-   "count": 43
+   "count": 1
   },
   "Kobalt": {
    "none": true,
@@ -1986,6 +1983,13 @@
    "checked": "2026-12-17",
    "count": 90
   },
+  "Spitfire Audio": {
+   "ats": "workable",
+   "token": "spitfireaudio",
+   "url": "https://apply.workable.com/spitfireaudio/",
+   "checked": "2026-12-17",
+   "count": 0
+  },
   "Patreon": {
    "ats": "ashby",
    "token": "patreon",
@@ -1993,12 +1997,16 @@
    "checked": "2026-12-17",
    "count": 15
   },
-  "Epidemic Sound": {
-   "ats": "ashby",
-   "token": "epidemic-sound",
-   "url": "https://jobs.ashbyhq.com/epidemic-sound",
+  "Spotify": {
+   "ats": "lever",
+   "token": "spotify",
+   "url": "https://jobs.lever.co/spotify",
    "checked": "2026-12-17",
-   "count": 31
+   "count": 0
+  },
+  "Sony Music": {
+   "none": true,
+   "checked": "2026-12-17"
   },
   "DistroKid": {
    "ats": "greenhouse",
@@ -2006,17 +2014,6 @@
    "url": "https://boards.greenhouse.io/distrokid",
    "checked": "2026-12-17",
    "count": 3
-  },
-  "Sony Music": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "Udio": {
-   "ats": "greenhouse",
-   "token": "udio",
-   "url": "https://boards.greenhouse.io/udio",
-   "checked": "2026-12-17",
-   "count": 5
   },
   "DICE": {
    "none": true,
@@ -2094,6 +2091,43 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "Epidemic Sound": {
+   "ats": "ashby",
+   "token": "epidemic-sound",
+   "url": "https://jobs.ashbyhq.com/epidemic-sound",
+   "checked": "2026-12-17",
+   "count": 31
+  },
+  "Udio": {
+   "ats": "greenhouse",
+   "token": "udio",
+   "url": "https://boards.greenhouse.io/udio",
+   "checked": "2026-12-17",
+   "count": 5
+  },
+  "Musixmatch": {
+   "ats": "lever",
+   "token": "musixmatch",
+   "url": "https://jobs.lever.co/musixmatch",
+   "checked": "2026-12-17",
+   "count": 7
+  },
+  "Blizzard Entertainment": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Bethesda Softworks": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "id Software": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Arkane Studios": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
   "Twitch": {
    "ats": "greenhouse",
    "token": "twitch",
@@ -2101,21 +2135,7 @@
    "checked": "2026-12-17",
    "count": 40
   },
-  "Spotify": {
-   "ats": "lever",
-   "token": "spotify",
-   "url": "https://jobs.lever.co/spotify",
-   "checked": "2026-12-17",
-   "count": 0
-  },
-  "Riot Games": {
-   "ats": "greenhouse",
-   "token": "riotgames",
-   "url": "https://boards.greenhouse.io/riotgames",
-   "checked": "2026-12-17",
-   "count": 187
-  },
-  "Blizzard Entertainment": {
+  "Valve": {
    "none": true,
    "checked": "2026-12-17"
   },
@@ -2126,11 +2146,14 @@
    "checked": "2026-12-17",
    "count": 103
   },
-  "id Software": {
-   "none": true,
-   "checked": "2026-12-17"
+  "Riot Games": {
+   "ats": "greenhouse",
+   "token": "riotgames",
+   "url": "https://boards.greenhouse.io/riotgames",
+   "checked": "2026-12-17",
+   "count": 187
   },
-  "Arkane Studios": {
+  "Santa Monica Studio": {
    "none": true,
    "checked": "2026-12-17"
   },
@@ -2141,25 +2164,7 @@
    "checked": "2026-12-17",
    "count": 25
   },
-  "Valve": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "Musixmatch": {
-   "ats": "lever",
-   "token": "musixmatch",
-   "url": "https://jobs.lever.co/musixmatch",
-   "checked": "2026-12-17",
-   "count": 7
-  },
-  "Bungie": {
-   "ats": "greenhouse",
-   "token": "bungie",
-   "url": "https://boards.greenhouse.io/bungie",
-   "checked": "2026-12-17",
-   "count": 2
-  },
-  "Santa Monica Studio": {
+  "Sucker Punch Productions": {
    "none": true,
    "checked": "2026-12-17"
   },
@@ -2169,17 +2174,6 @@
    "url": "https://boards.greenhouse.io/naughtydog",
    "checked": "2026-12-17",
    "count": 10
-  },
-  "Sucker Punch Productions": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "Universal Music Group": {
-   "ats": "smartrecruiters",
-   "token": "universalmusicgroup",
-   "url": "https://careers.smartrecruiters.com/universalmusicgroup",
-   "checked": "2026-12-17",
-   "count": 0
   },
   "Xbox": {
    "none": true,
@@ -2197,6 +2191,13 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "Bungie": {
+   "ats": "greenhouse",
+   "token": "bungie",
+   "url": "https://boards.greenhouse.io/bungie",
+   "checked": "2026-12-17",
+   "count": 2
+  },
   "Insomniac Games": {
    "ats": "greenhouse",
    "token": "insomniac",
@@ -2211,23 +2212,16 @@
    "checked": "2026-12-17",
    "count": 181
   },
+  "Unity": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
   "Nintendo of America": {
    "ats": "greenhouse",
    "token": "nintendo",
    "url": "https://boards.greenhouse.io/nintendo",
    "checked": "2026-12-17",
    "count": 57
-  },
-  "Unity": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "Live Nation": {
-   "ats": "smartrecruiters",
-   "token": "livenationentertainment",
-   "url": "https://careers.smartrecruiters.com/livenationentertainment",
-   "checked": "2026-12-17",
-   "count": 1
   },
   "Devolver Digital": {
    "none": true,
@@ -2241,12 +2235,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Sofar Sounds": {
-   "ats": "lever",
-   "token": "sofarsounds",
-   "url": "https://jobs.lever.co/sofarsounds",
+  "Rockstar Games": {
+   "ats": "greenhouse",
+   "token": "rockstargames",
+   "url": "https://boards.greenhouse.io/rockstargames",
    "checked": "2026-12-17",
-   "count": 10
+   "count": 19
   },
   "Supergiant Games": {
    "none": true,
@@ -2276,23 +2270,20 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Rockstar Games": {
-   "ats": "greenhouse",
-   "token": "rockstargames",
-   "url": "https://boards.greenhouse.io/rockstargames",
-   "checked": "2026-12-17",
-   "count": 19
+  "Remedy Entertainment": {
+   "none": true,
+   "checked": "2026-12-17"
   },
   "Frictional Games": {
    "none": true,
    "checked": "2026-12-17"
   },
-  "Roblox": {
-   "ats": "greenhouse",
-   "token": "roblox",
-   "url": "https://boards.greenhouse.io/roblox",
+  "Supercell": {
+   "ats": "ashby",
+   "token": "supercell",
+   "url": "https://jobs.ashbyhq.com/supercell",
    "checked": "2026-12-17",
-   "count": 255
+   "count": 30
   },
   "Hello Games": {
    "none": true,
@@ -2306,26 +2297,19 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Supercell": {
-   "ats": "ashby",
-   "token": "supercell",
-   "url": "https://jobs.ashbyhq.com/supercell",
+  "Roblox": {
+   "ats": "greenhouse",
+   "token": "roblox",
+   "url": "https://boards.greenhouse.io/roblox",
    "checked": "2026-12-17",
-   "count": 30
+   "count": 255
   },
-  "thatgamecompany": {
-   "ats": "ashby",
-   "token": "thatgamecompany",
-   "url": "https://jobs.ashbyhq.com/thatgamecompany",
+  "Universal Music Group": {
+   "ats": "smartrecruiters",
+   "token": "universalmusicgroup",
+   "url": "https://careers.smartrecruiters.com/universalmusicgroup",
    "checked": "2026-12-17",
-   "count": 40
-  },
-  "Output": {
-   "ats": "ashby",
-   "token": "outputinc",
-   "url": "https://jobs.ashbyhq.com/outputinc",
-   "checked": "2026-12-17",
-   "count": 1
+   "count": 0
   },
   "Scopely": {
    "ats": "greenhouse",
@@ -2333,6 +2317,13 @@
    "url": "https://boards.greenhouse.io/scopely",
    "checked": "2026-12-17",
    "count": 151
+  },
+  "Gearbox Software": {
+   "ats": "greenhouse",
+   "token": "gearbox",
+   "url": "https://boards.greenhouse.io/gearbox",
+   "checked": "2026-12-17",
+   "count": 0
   },
   "Hi-Rez Studios": {
    "none": true,
@@ -2346,12 +2337,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Gearbox Software": {
-   "ats": "greenhouse",
-   "token": "gearbox",
-   "url": "https://boards.greenhouse.io/gearbox",
+  "Live Nation": {
+   "ats": "smartrecruiters",
+   "token": "livenationentertainment",
+   "url": "https://careers.smartrecruiters.com/livenationentertainment",
    "checked": "2026-12-17",
-   "count": 0
+   "count": 1
   },
   "Square Enix": {
    "none": true,
@@ -2373,23 +2364,20 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Crystal Dynamics": {
-   "ats": "greenhouse",
-   "token": "crystaldynamics",
-   "url": "https://boards.greenhouse.io/crystaldynamics",
+  "thatgamecompany": {
+   "ats": "ashby",
+   "token": "thatgamecompany",
+   "url": "https://jobs.ashbyhq.com/thatgamecompany",
    "checked": "2026-12-17",
-   "count": 7
+   "count": 40
   },
   "Rive": {
    "none": true,
    "checked": "2026-12-17"
   },
-  "Ubisoft": {
-   "ats": "smartrecruiters",
-   "token": "ubisoft2",
-   "url": "https://careers.smartrecruiters.com/ubisoft2",
-   "checked": "2026-12-17",
-   "count": 100
+  "Runway": {
+   "none": true,
+   "checked": "2026-12-17"
   },
   "Adobe": {
    "none": true,
@@ -2399,23 +2387,16 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Bandai Namco": {
+  "Crystal Dynamics": {
    "ats": "greenhouse",
-   "token": "bandainamco",
-   "url": "https://boards.greenhouse.io/bandainamco",
+   "token": "crystaldynamics",
+   "url": "https://boards.greenhouse.io/crystaldynamics",
    "checked": "2026-12-17",
-   "count": 1
+   "count": 7
   },
   "Spline": {
    "none": true,
    "checked": "2026-12-17"
-  },
-  "Figma": {
-   "ats": "greenhouse",
-   "token": "figma",
-   "url": "https://boards.greenhouse.io/figma",
-   "checked": "2026-12-17",
-   "count": 154
   },
   "Turtle Rock Studios": {
    "ats": "greenhouse",
@@ -2424,12 +2405,19 @@
    "checked": "2026-12-17",
    "count": 2
   },
-  "CD Projekt Red": {
-   "ats": "smartrecruiters",
-   "token": "cdprojektred",
-   "url": "https://careers.smartrecruiters.com/cdprojektred",
+  "Bandai Namco": {
+   "ats": "greenhouse",
+   "token": "bandainamco",
+   "url": "https://boards.greenhouse.io/bandainamco",
    "checked": "2026-12-17",
-   "count": 42
+   "count": 1
+  },
+  "Webflow": {
+   "ats": "greenhouse",
+   "token": "webflow",
+   "url": "https://boards.greenhouse.io/webflow",
+   "checked": "2026-12-17",
+   "count": 0
   },
   "The Browser Company": {
    "none": true,
@@ -2446,19 +2434,19 @@
    "checked": "2026-12-17",
    "count": 32
   },
-  "Webflow": {
-   "ats": "greenhouse",
-   "token": "webflow",
-   "url": "https://boards.greenhouse.io/webflow",
+  "Miro": {
+   "ats": "ashby",
+   "token": "miro",
+   "url": "https://jobs.ashbyhq.com/miro",
    "checked": "2026-12-17",
-   "count": 0
+   "count": 11
   },
-  "Procreate": {
-   "ats": "lever",
-   "token": "procreate",
-   "url": "https://jobs.lever.co/procreate",
+  "Figma": {
+   "ats": "greenhouse",
+   "token": "figma",
+   "url": "https://boards.greenhouse.io/figma",
    "checked": "2026-12-17",
-   "count": 9
+   "count": 154
   },
   "Cosmos": {
    "none": true,
@@ -2468,19 +2456,19 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Notion": {
-   "ats": "ashby",
-   "token": "notion",
-   "url": "https://jobs.ashbyhq.com/notion",
+  "Ubisoft": {
+   "ats": "smartrecruiters",
+   "token": "ubisoft2",
+   "url": "https://careers.smartrecruiters.com/ubisoft2",
    "checked": "2026-12-17",
-   "count": 170
+   "count": 100
   },
-  "Miro": {
-   "ats": "ashby",
-   "token": "miro",
-   "url": "https://jobs.ashbyhq.com/miro",
+  "Procreate": {
+   "ats": "lever",
+   "token": "procreate",
+   "url": "https://jobs.lever.co/procreate",
    "checked": "2026-12-17",
-   "count": 11
+   "count": 9
   },
   "Maxon": {
    "none": true,
@@ -2490,12 +2478,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Midjourney": {
+  "Notion": {
    "ats": "ashby",
-   "token": "midjourney",
-   "url": "https://jobs.ashbyhq.com/midjourney",
+   "token": "notion",
+   "url": "https://jobs.ashbyhq.com/notion",
    "checked": "2026-12-17",
-   "count": 10
+   "count": 170
   },
   "Vercel": {
    "ats": "greenhouse",
@@ -2508,19 +2496,26 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Pika": {
-   "ats": "ashby",
-   "token": "pika",
-   "url": "https://jobs.ashbyhq.com/pika",
-   "checked": "2026-12-17",
-   "count": 11
-  },
   "Pinterest": {
    "ats": "greenhouse",
    "token": "pinterest",
    "url": "https://boards.greenhouse.io/pinterest",
    "checked": "2026-12-17",
    "count": 132
+  },
+  "Midjourney": {
+   "ats": "ashby",
+   "token": "midjourney",
+   "url": "https://jobs.ashbyhq.com/midjourney",
+   "checked": "2026-12-17",
+   "count": 10
+  },
+  "Arturia": {
+   "ats": "recruitee",
+   "token": "arturia",
+   "url": "https://arturia.recruitee.com/",
+   "checked": "2026-12-17",
+   "count": 1
   },
   "Squarespace": {
    "ats": "greenhouse",
@@ -2529,26 +2524,19 @@
    "checked": "2026-12-17",
    "count": 24
   },
-  "Ideogram": {
+  "Pika": {
    "ats": "ashby",
-   "token": "ideogram",
-   "url": "https://jobs.ashbyhq.com/ideogram",
+   "token": "pika",
+   "url": "https://jobs.ashbyhq.com/pika",
    "checked": "2026-12-17",
-   "count": 2
+   "count": 11
   },
-  "Vizcom": {
+  "Krea": {
    "ats": "ashby",
-   "token": "vizcom",
-   "url": "https://jobs.ashbyhq.com/vizcom",
+   "token": "krea",
+   "url": "https://jobs.ashbyhq.com/krea",
    "checked": "2026-12-17",
-   "count": 9
-  },
-  "Jitter": {
-   "ats": "ashby",
-   "token": "jitter-video",
-   "url": "https://jobs.ashbyhq.com/jitter-video",
-   "checked": "2026-12-17",
-   "count": 3
+   "count": 16
   },
   "Panic": {
    "none": true,
@@ -2562,12 +2550,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Canva": {
-   "ats": "smartrecruiters",
-   "token": "canva",
-   "url": "https://careers.smartrecruiters.com/canva",
+  "Ideogram": {
+   "ats": "ashby",
+   "token": "ideogram",
+   "url": "https://jobs.ashbyhq.com/ideogram",
    "checked": "2026-12-17",
-   "count": 36
+   "count": 2
   },
   "Raycast": {
    "none": true,
@@ -2577,16 +2565,19 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Antares": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "Krea": {
-   "ats": "ashby",
-   "token": "krea",
-   "url": "https://jobs.ashbyhq.com/krea",
+  "Duolingo": {
+   "ats": "greenhouse",
+   "token": "duolingo",
+   "url": "https://boards.greenhouse.io/duolingo",
    "checked": "2026-12-17",
-   "count": 16
+   "count": 60
+  },
+  "Vizcom": {
+   "ats": "ashby",
+   "token": "vizcom",
+   "url": "https://jobs.ashbyhq.com/vizcom",
+   "checked": "2026-12-17",
+   "count": 9
   },
   "Gunner": {
    "none": true,
@@ -2600,12 +2591,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Duolingo": {
-   "ats": "greenhouse",
-   "token": "duolingo",
-   "url": "https://boards.greenhouse.io/duolingo",
+  "Instrument": {
+   "ats": "lever",
+   "token": "instrument",
+   "url": "https://jobs.lever.co/instrument",
    "checked": "2026-12-17",
-   "count": 60
+   "count": 2
   },
   "Ordinary Folk": {
    "none": true,
@@ -2619,12 +2610,9 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Instrument": {
-   "ats": "lever",
-   "token": "instrument",
-   "url": "https://jobs.lever.co/instrument",
-   "checked": "2026-12-17",
-   "count": 2
+  "Elastic": {
+   "none": true,
+   "checked": "2026-12-17"
   },
   "Territory Studio": {
    "none": true,
@@ -2646,12 +2634,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "ManvsMachine": {
-   "ats": "greenhouse",
-   "token": "manvsmachine",
-   "url": "https://boards.greenhouse.io/manvsmachine",
+  "Jitter": {
+   "ats": "ashby",
+   "token": "jitter-video",
+   "url": "https://jobs.ashbyhq.com/jitter-video",
    "checked": "2026-12-17",
-   "count": 1
+   "count": 3
   },
   "Gretel": {
    "none": true,
@@ -2673,12 +2661,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Active Theory": {
-   "ats": "lever",
-   "token": "activetheory",
-   "url": "https://jobs.lever.co/activetheory",
+  "ManvsMachine": {
+   "ats": "greenhouse",
+   "token": "manvsmachine",
+   "url": "https://boards.greenhouse.io/manvsmachine",
    "checked": "2026-12-17",
-   "count": 4
+   "count": 1
   },
   "R/GA": {
    "none": true,
@@ -2688,10 +2676,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "LottieFiles": {
-   "ats": "smartrecruiters",
-   "token": "lottiefiles",
-   "url": "https://careers.smartrecruiters.com/lottiefiles",
+  "Mother": {
+   "ats": "lever",
+   "token": "mothernewyork",
+   "url": "https://jobs.lever.co/mothernewyork",
    "checked": "2026-12-17",
    "count": 1
   },
@@ -2719,12 +2707,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Mother": {
-   "ats": "lever",
-   "token": "mothernewyork",
-   "url": "https://jobs.lever.co/mothernewyork",
+  "Canva": {
+   "ats": "smartrecruiters",
+   "token": "canva",
+   "url": "https://careers.smartrecruiters.com/canva",
    "checked": "2026-12-17",
-   "count": 1
+   "count": 36
   },
   "A24": {
    "none": true,
@@ -2749,12 +2737,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Elgato": {
-   "ats": "smartrecruiters",
-   "token": "elgato",
-   "url": "https://careers.smartrecruiters.com/elgato",
+  "Warner Music Group": {
+   "ats": "lever",
+   "token": "wmg",
+   "url": "https://jobs.lever.co/wmg",
    "checked": "2026-12-17",
-   "count": 4
+   "count": 33
   },
   "Adult Swim": {
    "none": true,
@@ -2767,12 +2755,12 @@
    "checked": "2026-12-17",
    "count": 196
   },
-  "Liquid Death": {
+  "Laika": {
    "ats": "greenhouse",
-   "token": "liquiddeath",
-   "url": "https://boards.greenhouse.io/liquiddeath",
+   "token": "laika",
+   "url": "https://boards.greenhouse.io/laika",
    "checked": "2026-12-17",
-   "count": 2
+   "count": 1
   },
   "Nike": {
    "none": true,
@@ -2790,12 +2778,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Laika": {
+  "Liquid Death": {
    "ats": "greenhouse",
-   "token": "laika",
-   "url": "https://boards.greenhouse.io/laika",
+   "token": "liquiddeath",
+   "url": "https://boards.greenhouse.io/liquiddeath",
    "checked": "2026-12-17",
-   "count": 1
+   "count": 2
   },
   "Crunchyroll": {
    "ats": "greenhouse",
@@ -2804,23 +2792,33 @@
    "checked": "2026-12-17",
    "count": 90
   },
+  "Elgato": {
+   "ats": "smartrecruiters",
+   "token": "elgato",
+   "url": "https://careers.smartrecruiters.com/elgato",
+   "checked": "2026-12-17",
+   "count": 4
+  },
+  "LottieFiles": {
+   "ats": "smartrecruiters",
+   "token": "lottiefiles",
+   "url": "https://careers.smartrecruiters.com/lottiefiles",
+   "checked": "2026-12-17",
+   "count": 1
+  },
+  "CD Projekt Red": {
+   "ats": "smartrecruiters",
+   "token": "cdprojektred",
+   "url": "https://careers.smartrecruiters.com/cdprojektred",
+   "checked": "2026-12-17",
+   "count": 42
+  },
   "Monster Energy": {
    "ats": "greenhouse",
    "token": "monsterenergy",
    "url": "https://boards.greenhouse.io/monsterenergy",
    "checked": "2026-12-17",
    "count": 146
-  },
-  "Runway": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "Red Bull Media House": {
-   "ats": "smartrecruiters",
-   "token": "redbull",
-   "url": "https://careers.smartrecruiters.com/redbull",
-   "checked": "2026-12-17",
-   "count": 81
   },
   "Vans": {
    "ats": "workable",
@@ -2829,24 +2827,26 @@
    "checked": "2026-12-17",
    "count": 0
   },
-  "Elastic": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "Warner Music Group": {
-   "ats": "lever",
-   "token": "wmg",
-   "url": "https://jobs.lever.co/wmg",
+  "Red Bull Media House": {
+   "ats": "smartrecruiters",
+   "token": "redbull",
+   "url": "https://careers.smartrecruiters.com/redbull",
    "checked": "2026-12-17",
-   "count": 33
+   "count": 81
   },
-  "Remedy Entertainment": {
-   "none": true,
-   "checked": "2026-12-17"
+  "Sofar Sounds": {
+   "ats": "lever",
+   "token": "sofarsounds",
+   "url": "https://jobs.lever.co/sofarsounds",
+   "checked": "2026-12-17",
+   "count": 10
   },
-  "Bethesda Softworks": {
-   "none": true,
-   "checked": "2026-12-17"
+  "Active Theory": {
+   "ats": "lever",
+   "token": "activetheory",
+   "url": "https://jobs.lever.co/activetheory",
+   "checked": "2026-12-17",
+   "count": 4
   }
  },
  "jobs": [
@@ -3964,1973 +3964,6 @@
    "watchlist": true,
    "score": 70,
    "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Sony Interactive Entertainment",
-   "watch": "Sony Interactive Entertainment",
-   "id": "gh-sonyinteractiveentertainmentglobal-6290628004",
-   "title": "Staff UX Designer, Design System",
-   "location": "United States, San Mateo, CA",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-15",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6290628004",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 60,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Rockstar Games",
-   "watch": "Rockstar Games",
-   "id": "gh-rockstargames-8229627003",
-   "title": "Senior Product Designer",
-   "location": "Manhattan, New York, United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-14",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/rockstargames/jobs/8229627003",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 60,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Scopely",
-   "watch": "Scopely",
-   "id": "gh-scopely-5500245008",
-   "title": "Principal UX Designer - MONOPOLY GO!",
-   "location": "CA - Canada; US - United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-10",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5500245008?gh_jid=5500245008",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 60,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Udio",
-   "watch": "Udio",
-   "id": "gh-udio-5071142008",
-   "title": "Senior Product Designer",
-   "location": "New York City (Preferred) / Open to Remote",
-   "remote": true,
-   "type": "",
-   "posted": "2026-01-16",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/udio/jobs/5071142008",
-   "tracks": [
-    "uiux",
-    "music"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 60,
-   "why": "UI/UX & product · senior title · remote · on your watchlist · music industry",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Figma",
-   "watch": "Figma",
-   "id": "gh-figma-6283245004",
-   "title": "Director, Product Management - Design Systems",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-09",
-   "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 55,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation",
-   "title": "Staff Motion Designer, Design Innovation",
-   "company": "Pinterest",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-08",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "watch": "Pinterest",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 55,
-   "why": "Motion & visual · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer",
-   "title": "Sr. UX Engineer",
-   "company": "Pinterest",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-06",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "watch": "Pinterest",
-   "tracks": [
-    "eng"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 55,
-   "why": "Design engineering & AI · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "company": "Scopely",
-   "watch": "Scopely",
-   "id": "gh-scopely-5500836008",
-   "title": "Lead UI Designer",
-   "location": "US - Culver City, California, United States; US - United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5500836008?gh_jid=5500836008",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 55,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Scopely",
-   "watch": "Scopely",
-   "id": "gh-scopely-5501436008",
-   "title": "Principal UX Designer",
-   "location": "US - Culver City, California, United States; US - United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5501436008?gh_jid=5501436008",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 55,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
-   "title": "Sr. Product Designer - Measurement, Data, & AI",
-   "company": "Pinterest",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-02",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "watch": "Pinterest",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 55,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "company": "Riot Games",
-   "watch": "Riot Games",
-   "id": "gh-riotgames-8400949",
-   "title": "Marketing Creative Director III",
-   "location": "Los Angeles, USA",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-02",
-   "salary": "",
-   "url": "https://www.riotgames.com/en/work-with-us/job/8400949?gh_jid=8400949",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 55,
-   "why": "Motion & visual · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Epic Games",
-   "watch": "Epic Games",
-   "id": "gh-epicgames-6242257004",
-   "title": "Principal Animator",
-   "location": "Cary,North Carolina,United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-19",
-   "salary": "",
-   "url": "https://epicgames.com/careers/jobs/6242257004?gh_jid=6242257004",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 55,
-   "why": "Motion & visual · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Figma",
-   "watch": "Figma",
-   "id": "gh-figma-6251950004",
-   "title": "Director, Product Design - Systems & Infrastructure ",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-16",
-   "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-11-16"
-  },
-  {
-   "company": "Epic Games",
-   "watch": "Epic Games",
-   "id": "gh-epicgames-6239490004",
-   "title": "Art Director",
-   "location": "Cary,North Carolina,United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-03",
-   "salary": "",
-   "url": "https://epicgames.com/careers/jobs/6239490004?gh_jid=6239490004",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "Motion & visual · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Figma",
-   "watch": "Figma",
-   "id": "gh-figma-6235282004",
-   "title": "Manager, Software Engineering - AI Design Systems",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-10-29",
-   "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-10-29"
-  },
-  {
-   "company": "Scopely",
-   "watch": "Scopely",
-   "id": "gh-scopely-5453173008",
-   "title": "Associate Art Director ",
-   "location": "US - United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-10-21",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5453173008?gh_jid=5453173008",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "Motion & visual · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Huge",
-   "watch": "Huge",
-   "id": "gh-hugeinc-8268882",
-   "title": "Creative Director",
-   "location": "United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-10-12",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/hugeinc/jobs/8268882",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "Motion & visual · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Naughty Dog",
-   "watch": "Naughty Dog",
-   "id": "gh-naughtydog-6205556004",
-   "title": "Senior Gameplay Animator - IGC/ Gameplay (Contingent)",
-   "location": "United States, Santa Monica, CA",
-   "remote": false,
-   "type": "",
-   "posted": "2026-09-22",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/naughtydog/jobs/6205556004",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "Motion & visual · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Figma",
-   "watch": "Figma",
-   "id": "gh-figma-6201114004",
-   "title": "Director, Product Design - AI & Context",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-09-22",
-   "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-09-22"
-  },
-  {
-   "company": "Roblox",
-   "watch": "Roblox",
-   "id": "gh-roblox-8167425",
-   "title": "Creative Director",
-   "location": "San Mateo, CA, United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-09-09",
-   "salary": "",
-   "url": "https://careers.roblox.com/jobs/8167425?gh_jid=8167425",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "Motion & visual · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Patreon",
-   "watch": "Patreon",
-   "id": "ashby-patreon-27c0dac8-8f97-4090-b2e5-9ad6219621d8",
-   "title": "Product Design Manager",
-   "location": "New York",
-   "remote": true,
-   "type": "FullTime",
-   "posted": "2026-08-27",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/patreon/27c0dac8-8f97-4090-b2e5-9ad6219621d8",
-   "tracks": [
-    "uiux",
-    "music"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 50,
-   "why": "UI/UX & product · senior title · relocation city · on your watchlist · music industry",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "DEPT",
-   "watch": "DEPT",
-   "id": "gh-dept-8015740",
-   "title": "Associate Director, Art Director",
-   "location": "NY, US, US, IL, US - Remote",
-   "remote": true,
-   "type": "",
-   "posted": "2026-06-18",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8015740",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "Motion & visual · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Active Theory",
-   "watch": "Active Theory",
-   "id": "lever-activetheory-cfdf325c-0f91-4540-9238-6ebcb9d99d8b",
-   "title": "Executive Creative Director",
-   "location": "The Americas",
-   "remote": true,
-   "type": "Full-time",
-   "posted": "2026-05-14",
-   "salary": "",
-   "url": "https://jobs.lever.co/activetheory/cfdf325c-0f91-4540-9238-6ebcb9d99d8b",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "Motion & visual · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Linear",
-   "watch": "Linear",
-   "id": "ashby-linear-a264869e-f058-487c-ab7f-9b77dffa427c",
-   "title": "Senior / Staff Product Designer",
-   "location": "North America",
-   "remote": true,
-   "type": "FullTime",
-   "posted": "2026-04-23",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/linear/a264869e-f058-487c-ab7f-9b77dffa427c",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 50,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "jobicy-169356",
-   "title": "Sr. FPGA Design Engineer, Radar",
-   "company": "Reliable Robotics Corporation",
-   "location": "USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-16",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar",
-   "tracks": [
-    "eng"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "Design engineering & AI · senior title · remote",
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "jobicy-169093",
-   "title": "Sr. Brand Designer",
-   "company": "OKX",
-   "location": "USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-15",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/169093-sr-brand-designer",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "jobicy-162128",
-   "title": "Head of Product Design",
-   "company": "TRM Labs",
-   "location": "Canada,  USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-15",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/162128-head-of-product-design-3",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "jobicy-161508",
-   "title": "Senior Product Designer",
-   "company": "dscout",
-   "location": "USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-13",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/161508-senior-product-designer-20",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking",
-   "title": "Senior Product Designer - Personal Banking",
-   "company": "Mercury",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-12",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-13"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/cortex-senior-product-designer",
-   "title": "Senior Product Designer",
-   "company": "Cortex",
-   "location": "USA Only",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-12",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/cortex-senior-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-13"
-  },
-  {
-   "id": "jobicy-152864",
-   "title": "Senior Product Designer",
-   "company": "Tremendous",
-   "location": "Canada,  Mexico,  USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-12",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/152864-senior-product-designer-9",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-13"
-  },
-  {
-   "id": "jobicy-168470",
-   "title": "Director, Product Design - E-commerce",
-   "company": "Babylist",
-   "location": "USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-11",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/168470-director-product-design-e-commerce",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-12"
-  },
-  {
-   "id": "jobicy-168443",
-   "title": "Senior Product Designer",
-   "company": "Branch",
-   "location": "USA",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-11",
-   "salary": "",
-   "url": "https://jobicy.com/jobs/168443-senior-product-designer-24",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-12"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems",
-   "title": "Senior Product Designer, Design Systems",
-   "company": "360 Privacy",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-12-11",
-   "salary": "",
-   "url": "https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems?utm_source=api",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-12"
-  },
-  {
-   "company": "DEPT",
-   "watch": "DEPT",
-   "id": "gh-dept-8477792",
-   "title": "Senior Motion Designer (6m FTC)",
-   "location": "Toronto",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-11",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8477792",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 45,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer",
-   "title": "Senior Product Designer",
-   "company": "Greenlight",
-   "location": "USA Only",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-10",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "remoteok-1138851",
-   "title": "Senior Design Engineer",
-   "company": "Coder Technologies Inc.",
-   "location": "US Only",
-   "remote": true,
-   "type": "",
-   "posted": "2026-12-10",
-   "salary": "$165k–178k",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
-   "tracks": [
-    "eng"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 45,
-   "why": "Design engineering & AI · senior title · remote",
-   "firstSeen": "2026-12-12"
-  },
-  {
-   "company": "Duolingo",
-   "watch": "Duolingo",
-   "id": "gh-duolingo-8979122002",
-   "title": "Director of Product Design",
-   "location": "New York, NY; Pittsburgh, PA",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-09",
-   "salary": "",
-   "url": "https://careers.duolingo.com/jobs/8979122002?gh_jid=8979122002",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 45,
-   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "company": "Squarespace",
-   "watch": "Squarespace",
-   "id": "gh-squarespace-8429741",
-   "title": "Associate Creative Director- Copy",
-   "location": "New York City",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "http://www.squarespace.com/about/careers?gh_jid=8429741",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 45,
-   "why": "Motion & visual · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000164837404",
-   "title": "Senior Technical Animator - [Rainbow Six Siege]",
-   "location": "Montreal, QC, ca",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-12-02",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000164837404",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "us",
-   "watchlist": true,
-   "score": 45,
-   "why": "Motion & visual · senior title · other US city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000163482809",
-   "title": "Senior Technical Animator - [Splinter Cell]",
-   "location": "Toronto, ON, ca",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-11-24",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163482809",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "us",
-   "watchlist": true,
-   "score": 45,
-   "why": "Motion & visual · senior title · other US city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Squarespace",
-   "watch": "Squarespace",
-   "id": "gh-squarespace-8356156",
-   "title": "Senior Brand Designer",
-   "location": "New York City",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-18",
-   "salary": "",
-   "url": "http://www.squarespace.com/about/careers?gh_jid=8356156",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 45,
-   "why": "Motion & visual · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing",
-   "title": "Senior Product Designer - Invoicing",
-   "company": "Mercury",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-09",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "company": "Supercell",
-   "watch": "Supercell",
-   "id": "ashby-supercell-93977a0f-ea2d-4a3f-9973-189b5ac322ca",
-   "title": "Senior Animator - Unannounced Game ",
-   "location": "Shanghai",
-   "remote": false,
-   "type": "FullTime",
-   "posted": "2026-12-09",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/supercell/93977a0f-ea2d-4a3f-9973-189b5ac322ca",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Riot Games",
-   "watch": "Riot Games",
-   "id": "gh-riotgames-8415146",
-   "title": "Senior User Experience Designer - Unpublished R&D Product",
-   "location": "Shanghai, China",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-08",
-   "salary": "",
-   "url": "https://www.riotgames.com/en/work-with-us/job/8415146?gh_jid=8415146",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 40,
-   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth",
-   "title": "Senior Product Designer, Growth",
-   "company": "Upstart",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-06",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/samsara-director-product-design",
-   "title": "Director, Product Design",
-   "company": "Samsara",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-06",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "remoteok-1138678",
-   "title": "Sr. Product Designer",
-   "company": "Tithely",
-   "location": "US Only",
-   "remote": true,
-   "type": "",
-   "posted": "2026-12-06",
-   "salary": "$130k–160k",
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments",
-   "title": "Senior Product Design Manager - Business Banking & Investments",
-   "company": "Mercury",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-05",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-05"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
-   "title": "Senior Product Designer - Cards & Credit",
-   "company": "Mercury",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/dotyeti-design/jobs/senior-web-designer-755968446",
-   "title": "Senior Web Designer",
-   "company": "DotYeti Design",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://himalayas.app/companies/dotyeti-design/jobs/senior-web-designer-755968446?utm_source=api",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems",
-   "title": "Staff Product Designer, Design Systems",
-   "company": "Luxury Presence",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-12-03",
-   "salary": "$210k–225k",
-   "url": "https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems?utm_source=api",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "DEPT",
-   "watch": "DEPT",
-   "id": "gh-dept-8438206",
-   "title": "Principal, Product Design",
-   "location": "Gran Buenos Aires, Argentina; Capital Federal, Buenos Aires, Argentina",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-03",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8438206",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 40,
-   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads",
-   "title": "Principal UX Engineer, Ads",
-   "company": "Reddit",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-02",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "eng"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "Design engineering & AI · senior title · remote",
-   "firstSeen": "2026-12-15"
-  },
-  {
-   "company": "CD Projekt Red",
-   "watch": "CD Projekt Red",
-   "id": "sr-cdprojektred-744000164770925",
-   "title": "Senior 3D Motion Designer",
-   "location": "Warsaw, Masovian Voivodeship, pl",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-12-02",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/cdprojektred/744000164770925",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "CD Projekt Red",
-   "watch": "CD Projekt Red",
-   "id": "sr-cdprojektred-744000164772149",
-   "title": "Senior 2D Motion Designer",
-   "location": "Warsaw, Masovian Voivodeship, pl",
-   "remote": true,
-   "type": "Full-time",
-   "posted": "2026-12-02",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/cdprojektred/744000164772149",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "CD Projekt Red",
-   "watch": "CD Projekt Red",
-   "id": "sr-cdprojektred-744000164502039",
-   "title": "Senior Graphic Designer",
-   "location": "Warsaw, Masovian Voivodeship, pl",
-   "remote": true,
-   "type": "Full-time",
-   "posted": "2026-12-01",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/cdprojektred/744000164502039",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/tilt-staff-product-designer",
-   "title": "Staff Product Designer",
-   "company": "Tilt",
-   "location": "USA Only",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-11-27",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/tilt-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-11-27"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/logistics-management-institute/jobs/senior-product-designer-multimedia-designer",
-   "title": "Senior Product Designer/Multimedia Designer",
-   "company": "Logistics Management Institute",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-11-25",
-   "salary": "$120k–135k",
-   "url": "https://himalayas.app/companies/logistics-management-institute/jobs/senior-product-designer-multimedia-designer?utm_source=api",
-   "tracks": [
-    "uiux",
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product + Motion & visual · senior title · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000163694469",
-   "title": "Senior Technical Animator [Rainbow Six]",
-   "location": "Newcastle upon Tyne, England, gb",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-11-25",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163694469",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/carrot-manager-product-design",
-   "title": "Manager, Product Design",
-   "company": "Carrot",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-11-22",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/carrot-manager-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-11-22"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/gusto-inc-staff-product-designer",
-   "title": "Staff Product Designer",
-   "company": "Gusto, Inc.",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-11-21",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-11-21"
-  },
-  {
-   "company": "DEPT",
-   "watch": "DEPT",
-   "id": "gh-dept-8405417",
-   "title": "Senior UX Researcher (d/f/m)",
-   "location": "Hamburg, Berlin",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-20",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8405417",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 40,
-   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/ondo-finance/jobs/senior-product-designer-design-systems",
-   "title": "Senior Product Designer, Design Systems",
-   "company": "Ondo Finance",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-11-19",
-   "salary": "",
-   "url": "https://himalayas.app/companies/ondo-finance/jobs/senior-product-designer-design-systems?utm_source=api",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/highlevel/jobs/lead-product-designer",
-   "title": "Lead Product Designer",
-   "company": "HighLevel",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-11-19",
-   "salary": "",
-   "url": "https://himalayas.app/companies/highlevel/jobs/lead-product-designer?utm_source=api",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "company": "Duolingo",
-   "watch": "Duolingo",
-   "id": "gh-duolingo-8943317002",
-   "title": "Associate Creative Director",
-   "location": "New York, NY",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-13",
-   "salary": "",
-   "url": "https://careers.duolingo.com/jobs/8943317002?gh_jid=8943317002",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "company": "Turtle Rock Studios",
-   "watch": "Turtle Rock Studios",
-   "id": "gh-turtlerockstudios-4752042005",
-   "title": "Lead UX Designer",
-   "location": "Irvine, CA",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-09",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/turtlerockstudios/jobs/4752042005",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "us",
-   "watchlist": true,
-   "score": 40,
-   "why": "UI/UX & product · senior title · other US city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Discord",
-   "watch": "Discord",
-   "id": "gh-discord-8933480002",
-   "title": "Senior Staff Brand Designer",
-   "location": "San Francisco Bay Area",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-06",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8933480002",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000156420839",
-   "title": "Senior Gameplay Animator - [Rainbow Six Siege]",
-   "location": "Montreal, QC, ca",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-10-19",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000156420839",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "us",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · other US city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000155799600",
-   "title": "Senior Technical Animator - [March of Giants]",
-   "location": "Montreal, QC, ca",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-10-15",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000155799600",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "us",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · other US city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000155311205",
-   "title": "Senior Gameplay Animator - [March of Giants]",
-   "location": "Montreal, QC, ca",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-10-13",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000155311205",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "us",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · other US city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Duolingo",
-   "watch": "Duolingo",
-   "id": "gh-duolingo-8729596002",
-   "title": "Staff Product Designer, Monetization",
-   "location": "New York, NY; Pittsburgh, PA",
-   "remote": false,
-   "type": "",
-   "posted": "2026-08-25",
-   "salary": "",
-   "url": "https://careers.duolingo.com/jobs/8729596002?gh_jid=8729596002",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 40,
-   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-08-25"
-  },
-  {
-   "company": "Discord",
-   "watch": "Discord",
-   "id": "gh-discord-8731898002",
-   "title": "Senior Product Designer, Consumer Revenue",
-   "location": "San Francisco Bay Area",
-   "remote": false,
-   "type": "",
-   "posted": "2026-08-20",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8731898002",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 40,
-   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-08-20"
-  },
-  {
-   "company": "Active Theory",
-   "watch": "Active Theory",
-   "id": "lever-activetheory-0cd0087b-3992-4ada-ac2c-c5e6a07df796",
-   "title": "Associate Creative Director",
-   "location": "Global (US timezone)",
-   "remote": true,
-   "type": "Full-time",
-   "posted": "2026-05-19",
-   "salary": "",
-   "url": "https://jobs.lever.co/activetheory/0cd0087b-3992-4ada-ac2c-c5e6a07df796",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "us",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · other US city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Duolingo",
-   "watch": "Duolingo",
-   "id": "gh-duolingo-8489189002",
-   "title": "Senior Product Designer",
-   "location": "New York, NY; Pittsburgh, PA",
-   "remote": false,
-   "type": "",
-   "posted": "2026-04-01",
-   "salary": "",
-   "url": "https://careers.duolingo.com/jobs/8489189002?gh_jid=8489189002",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 40,
-   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-04-01"
-  },
-  {
-   "company": "Vercel",
-   "watch": "Vercel",
-   "id": "gh-vercel-5579560004",
-   "title": "Senior Brand Designer",
-   "location": "Hybrid - San Francisco, New York City",
-   "remote": false,
-   "type": "",
-   "posted": "2025-07-08",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/vercel/jobs/5579560004",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 40,
-   "why": "Motion & visual · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Scopely",
-   "watch": "Scopely",
-   "id": "gh-scopely-5428967008",
-   "title": "Senior Motion Designer",
-   "location": "ES - Barcelona, Spain",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-13",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5428967008?gh_jid=5428967008",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "DEPT",
-   "watch": "DEPT",
-   "id": "gh-dept-8372056",
-   "title": "Mid/Senior Motion Designer",
-   "location": "Budapest",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-10",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8372056",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/abridge/jobs/member-of-design-staff-product-design",
-   "title": "Member of Design Staff, Product Design",
-   "company": "abridge",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-11-05",
-   "salary": "$218k–299k",
-   "url": "https://himalayas.app/companies/abridge/jobs/member-of-design-staff-product-design?utm_source=api",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 35,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "company": "CD Projekt Red",
-   "watch": "CD Projekt Red",
-   "id": "sr-cdprojektred-744000159199039",
-   "title": "Brand Art Director",
-   "location": "Warsaw, Masovian Voivodeship, pl",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-11-02",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/cdprojektred/744000159199039",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000158794833",
-   "title": "Art Director [Art Team]",
-   "location": "Chengdu, Sichuan, cn",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-10-30",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000158794833",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000158551049",
-   "title": "Lead Animator",
-   "location": "Chengdu, Sichuan, cn",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-10-29",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000158551049",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Jitter",
-   "watch": "Jitter",
-   "id": "ashby-jitter-video-4dd4f04b-4bfb-430f-975c-bee64e30adef",
-   "title": "Senior Product Designer",
-   "location": "Paris",
-   "remote": false,
-   "type": "FullTime",
-   "posted": "2026-10-29",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/jitter-video/4dd4f04b-4bfb-430f-975c-bee64e30adef",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Pinterest",
-   "watch": "Pinterest",
-   "id": "gh-pinterest-8268340",
-   "title": "Lead Art Director",
-   "location": "London, UK",
-   "remote": false,
-   "type": "",
-   "posted": "2026-10-22",
-   "salary": "",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268340",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Supercell",
-   "watch": "Supercell",
-   "id": "ashby-supercell-54dd1d43-0075-496a-8948-a5f9375f5960",
-   "title": "Senior UX/UI Artist, Clash Royale",
-   "location": "Helsinki",
-   "remote": false,
-   "type": "FullTime",
-   "posted": "2026-10-19",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/supercell/54dd1d43-0075-496a-8948-a5f9375f5960",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000156341980",
-   "title": "Senior Gameplay Animator [Tom Clancy's The Division 3]",
-   "location": "Malmö, Skåne County, se",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-10-19",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000156341980",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "DEPT",
-   "watch": "DEPT",
-   "id": "gh-dept-8249168",
-   "title": "Art Director (Brand Creative)",
-   "location": "Budapest",
-   "remote": false,
-   "type": "",
-   "posted": "2026-10-02",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8249168",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer",
-   "title": "Senior UX Designer",
-   "company": "Seat Geek",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-09-30",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 35,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-09-30"
-  },
-  {
-   "company": "Riot Games",
-   "watch": "Riot Games",
-   "id": "gh-riotgames-8187637",
-   "title": "Senior UX Designer  –  Unpublished R&D Product",
-   "location": "Sydney, Australia",
-   "remote": false,
-   "type": "",
-   "posted": "2026-09-14",
-   "salary": "",
-   "url": "https://www.riotgames.com/en/work-with-us/job/8187637?gh_jid=8187637",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Scopely",
-   "watch": "Scopely",
-   "id": "gh-scopely-5407171008",
-   "title": "Art Director",
-   "location": "CH - Shanghai, China",
-   "remote": false,
-   "type": "",
-   "posted": "2026-09-04",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5407171008?gh_jid=5407171008",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "remoteok-1135305",
-   "title": "Creative Director",
-   "company": "Logical Media Group",
-   "location": "Philadelphia, Philadelphia, Pennsylvania, United States",
-   "remote": true,
-   "type": "",
-   "posted": "2026-07-22",
-   "salary": "",
-   "url": "https://remoteOK.com/remote-jobs/remote-creative-director-logical-media-group-1135305",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 35,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-07-22"
-  },
-  {
-   "id": "remoteok-1134988",
-   "title": "Creative Director",
-   "company": "Bellweather Agency",
-   "location": "New York, New York, United States",
-   "remote": true,
-   "type": "",
-   "posted": "2026-07-17",
-   "salary": "",
-   "url": "https://remoteOK.com/remote-jobs/remote-creative-director-bellweather-agency-1134988",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 35,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-07-17"
-  },
-  {
-   "company": "Scopely",
-   "watch": "Scopely",
-   "id": "gh-scopely-5238547008",
-   "title": "Senior UX Designer - Monster Hunter Now | シニアUXデザイナ - モンスターハンターナウ",
-   "location": "JP - Tokyo, Japan",
-   "remote": false,
-   "type": "",
-   "posted": "2026-06-26",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5238547008?gh_jid=5238547008",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "DEPT",
-   "watch": "DEPT",
-   "id": "gh-dept-7674350",
-   "title": "Associate Creative Director, Copy ",
-   "location": "London",
-   "remote": false,
-   "type": "",
-   "posted": "2026-04-14",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/7674350",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Supercell",
-   "watch": "Supercell",
-   "id": "ashby-supercell-f5eddac0-3d89-4224-8301-bde715e2dde2",
-   "title": "Art Director, Clash of Clans",
-   "location": "Helsinki",
-   "remote": true,
-   "type": "FullTime",
-   "posted": "2026-04-10",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/supercell/f5eddac0-3d89-4224-8301-bde715e2dde2",
-   "tracks": [
-    "visual"
-   ],
-   "level": "senior",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 35,
-   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
    "firstSeen": "2026-12-17"
   }
  ]
