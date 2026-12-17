@@ -2868,8 +2868,9 @@
    "where": "remote",
    "watchlist": true,
    "score": 100,
-   "why": "Motion & visual · early-career title · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "why": "Visual, brand & motion · early-career title · remote · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "company": "Figma",
@@ -2888,30 +2889,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": true,
-   "score": 95,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "company": "Monster Energy",
-   "watch": "Monster Energy",
-   "id": "gh-monsterenergy-4488924009",
-   "title": "Motion Graphics Designer ",
-   "location": "USA - Corona, CA",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/monsterenergy/jobs/4488924009",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": true,
-   "score": 90,
-   "why": "Motion & visual · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 100,
+   "why": "Product, UI & UX · remote · on your watchlist",
+   "firstSeen": "2026-12-11",
+   "stretch": false
   },
   {
    "company": "Figma",
@@ -2930,9 +2911,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": true,
-   "score": 85,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-11-16"
+   "score": 100,
+   "why": "Product, UI & UX · remote · on your watchlist",
+   "firstSeen": "2026-11-16",
+   "stretch": false
   },
   {
    "company": "Roblox",
@@ -2951,9 +2933,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": true,
-   "score": 85,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 100,
+   "why": "Product, UI & UX · remote · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "company": "Figma",
@@ -2972,9 +2955,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": true,
-   "score": 85,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-10-26"
+   "score": 100,
+   "why": "Product, UI & UX · remote · on your watchlist",
+   "firstSeen": "2026-10-26",
+   "stretch": false
   },
   {
    "company": "Roblox",
@@ -2993,9 +2977,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": true,
-   "score": 85,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 100,
+   "why": "Product, UI & UX · remote · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "company": "Pika",
@@ -3014,30 +2999,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": true,
-   "score": 85,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Active Theory",
-   "watch": "Active Theory",
-   "id": "lever-activetheory-bac456c8-71b8-4119-9161-951a6390ab10",
-   "title": "Motion Designer",
-   "location": "The Americas",
-   "remote": true,
-   "type": "Full-time",
-   "posted": "2026-09-18",
-   "salary": "",
-   "url": "https://jobs.lever.co/activetheory/bac456c8-71b8-4119-9161-951a6390ab10",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": true,
-   "score": 85,
-   "why": "Motion & visual · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 100,
+   "why": "Product, UI & UX · remote · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "company": "Linear",
@@ -3056,9 +3021,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": true,
-   "score": 85,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 100,
+   "why": "Product, UI & UX · remote · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "company": "Figma",
@@ -3077,9 +3043,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": true,
-   "score": 85,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-07-29"
+   "score": 100,
+   "why": "Product, UI & UX · remote · on your watchlist",
+   "firstSeen": "2026-07-29",
+   "stretch": false
   },
   {
    "company": "Figma",
@@ -3098,9 +3065,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": true,
-   "score": 85,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2025-11-21"
+   "score": 100,
+   "why": "Product, UI & UX · remote · on your watchlist",
+   "firstSeen": "2025-11-21",
+   "stretch": false
   },
   {
    "id": "jobicy-162056",
@@ -3118,9 +3086,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 80,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-15"
+   "score": 95,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-15",
+   "stretch": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal",
@@ -3138,9 +3107,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 80,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-14"
+   "score": 95,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-14",
+   "stretch": false
   },
   {
    "id": "himalayas-https://himalayas.app/companies/authorclimb/jobs/product-designer",
@@ -3158,113 +3128,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 80,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-13"
-  },
-  {
-   "company": "Riot Games",
-   "watch": "Riot Games",
-   "id": "gh-riotgames-8403098",
-   "title": "Motion Graphics Artist (Contract)  - Unpublished R&D Product ",
-   "location": "Guangzhou, China",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-11",
-   "salary": "",
-   "url": "https://www.riotgames.com/en/work-with-us/job/8403098?gh_jid=8403098",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 80,
-   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562",
-   "title": "Graphic Designer",
-   "company": "Pavago",
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-12-10",
-   "salary": "",
-   "url": "https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562?utm_source=api",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 80,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "company": "Vizcom",
-   "watch": "Vizcom",
-   "id": "ashby-vizcom-476a3300-f0e8-4ad2-b722-72c33c8fa564",
-   "title": "Brand Designer ",
-   "location": "San Francisco",
-   "remote": true,
-   "type": "FullTime",
-   "posted": "2026-12-08",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/vizcom/476a3300-f0e8-4ad2-b722-72c33c8fa564",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 80,
-   "why": "Motion & visual · relocation city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Notion",
-   "watch": "Notion",
-   "id": "ashby-notion-881d1ece-c6a4-476d-b18d-d699627195e5",
-   "title": "Design Engineer, Notion.com",
-   "location": "New York, New York",
-   "remote": false,
-   "type": "FullTime",
-   "posted": "2026-11-23",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/notion/881d1ece-c6a4-476d-b18d-d699627195e5",
-   "tracks": [
-    "eng"
-   ],
-   "level": "mid",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 80,
-   "why": "Design engineering & AI · relocation city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Ideogram",
-   "watch": "Ideogram",
-   "id": "ashby-ideogram-e05672a2-2839-4725-9f55-1f605a0f166b",
-   "title": "Design Engineer, Brand & Marketing",
-   "location": "Canada (Eastern Time)",
-   "remote": true,
-   "type": "FullTime",
-   "posted": "2026-12-07",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/Ideogram/e05672a2-2839-4725-9f55-1f605a0f166b",
-   "tracks": [
-    "eng"
-   ],
-   "level": "mid",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 75,
-   "why": "Design engineering & AI · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 95,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-13",
+   "stretch": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1",
@@ -3282,29 +3149,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/inmarket/jobs/brand-designer",
-   "title": "Brand Designer",
-   "company": "InMarket",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-12-04",
-   "salary": "$80k–90k",
-   "url": "https://himalayas.app/companies/inmarket/jobs/brand-designer?utm_source=api",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 75,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-12-08"
+   "score": 90,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-06",
+   "stretch": false
   },
   {
    "id": "remoteok-1138569",
@@ -3322,29 +3170,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
-   "title": "Social & Motion Brand Designer",
-   "company": "OKX",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-03",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 75,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-12-03"
+   "score": 90,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-04",
+   "stretch": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
@@ -3362,9 +3191,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-01"
+   "score": 90,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-01",
+   "stretch": false
   },
   {
    "id": "himalayas-https://himalayas.app/companies/praxent/jobs/product-designer-s-ux-ui",
@@ -3382,29 +3212,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/fuelerate/jobs/email-marketing-designer-cro-designer",
-   "title": "Email Marketing Designer → CRO Designer",
-   "company": "Fuelerate",
-   "location": "Remote",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-12-01",
-   "salary": "$2k–2k",
-   "url": "https://himalayas.app/companies/fuelerate/jobs/email-marketing-designer-cro-designer?utm_source=api",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 75,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-12-08"
+   "score": 90,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-08",
+   "stretch": false
   },
   {
    "id": "himalayas-https://himalayas.app/companies/autopilot-is/jobs/product-designer",
@@ -3422,71 +3233,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "company": "Figma",
-   "watch": "Figma",
-   "id": "gh-figma-6266114004",
-   "title": "Motion Designer - Figma Weave (Tel Aviv, Israel) ",
-   "location": "Tel Aviv, Israel",
-   "remote": false,
-   "type": "",
-   "posted": "2026-12-01",
-   "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6266114004?gh_jid=6266114004",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 75,
-   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Scopely",
-   "watch": "Scopely",
-   "id": "gh-scopely-5494713008",
-   "title": "3D Animator - Marvel Strike Force",
-   "location": "MX - Mexico City, Mexico",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-30",
-   "salary": "",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5494713008?gh_jid=5494713008",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 75,
-   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/affirm-content-designer-ii",
-   "title": "Content Designer II",
-   "company": "Affirm",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-11-27",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 75,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-11-27"
+   "score": 90,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-08",
+   "stretch": false
   },
   {
    "id": "himalayas-https://himalayas.app/companies/dealeron/jobs/ux-designer",
@@ -3504,9 +3254,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-08"
+   "score": 90,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-08",
+   "stretch": false
   },
   {
    "id": "himalayas-https://himalayas.app/companies/beyondlabs/jobs/product-designer-visual-designer",
@@ -3525,51 +3276,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product + Motion & visual · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000163399669",
-   "title": "Technical Animator",
-   "location": "Sofia, Sofia City Province, bg",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-11-24",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163399669",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 75,
-   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Ubisoft",
-   "watch": "Ubisoft",
-   "id": "sr-ubisoft2-744000163397914",
-   "title": "3D Animator",
-   "location": "Sofia, Sofia City Province, bg",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-11-24",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163397914",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 75,
-   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 90,
+   "why": "Product, UI & UX + Visual, brand & motion · remote",
+   "firstSeen": "2026-12-08",
+   "stretch": false
   },
   {
    "company": "DEPT",
@@ -3588,9 +3298,10 @@
    "level": "mid",
    "where": "abroad",
    "watchlist": true,
-   "score": 75,
-   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 90,
+   "why": "Product, UI & UX · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "company": "DEPT",
@@ -3609,9 +3320,10 @@
    "level": "mid",
    "where": "abroad",
    "watchlist": true,
-   "score": 75,
-   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 90,
+   "why": "Product, UI & UX · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "company": "DEPT",
@@ -3630,9 +3342,10 @@
    "level": "mid",
    "where": "abroad",
    "watchlist": true,
-   "score": 75,
-   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 90,
+   "why": "Product, UI & UX · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/tebra-product-designer",
@@ -3650,9 +3363,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-11-19"
+   "score": 90,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-11-19",
+   "stretch": false
   },
   {
    "id": "himalayas-https://himalayas.app/companies/infilla/jobs/ux-ui-designer",
@@ -3670,9 +3384,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-08"
+   "score": 90,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-08",
+   "stretch": false
   },
   {
    "id": "himalayas-https://himalayas.app/companies/virtualitics/jobs/product-designer",
@@ -3690,9 +3405,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-08"
+   "score": 90,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-08",
+   "stretch": false
   },
   {
    "company": "Ubisoft",
@@ -3711,72 +3427,32 @@
    "level": "mid",
    "where": "us",
    "watchlist": true,
-   "score": 75,
-   "why": "UI/UX & product · other US city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Krea",
-   "watch": "Krea",
-   "id": "ashby-krea-a18b2fa2-e435-478f-9554-ed2e418987d6",
-   "title": "Motion Designer",
-   "location": "San Francisco",
-   "remote": false,
-   "type": "FullTime",
-   "posted": "2026-09-29",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/krea/a18b2fa2-e435-478f-9554-ed2e418987d6",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 75,
-   "why": "Motion & visual · relocation city · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 90,
+   "why": "Product, UI & UX · other US city · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "company": "Notion",
    "watch": "Notion",
-   "id": "ashby-notion-59f2246d-9cb5-4e97-879e-46c902dc276a",
-   "title": "Brand Designer, Creative Studio",
+   "id": "ashby-notion-881d1ece-c6a4-476d-b18d-d699627195e5",
+   "title": "Design Engineer, Notion.com",
    "location": "New York, New York",
-   "remote": true,
-   "type": "FullTime",
-   "posted": "2026-09-03",
-   "salary": "",
-   "url": "https://jobs.ashbyhq.com/notion/59f2246d-9cb5-4e97-879e-46c902dc276a",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "relocate",
-   "watchlist": true,
-   "score": 75,
-   "why": "Motion & visual · relocation city · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Red Bull Media House",
-   "watch": "Red Bull Media House",
-   "id": "sr-redbull-744000161357894",
-   "title": "VCARB F1 Team - Composite Design Engineer",
-   "location": "Milton Keynes, England, gb",
    "remote": false,
-   "type": "Full-time",
-   "posted": "2026-11-12",
+   "type": "FullTime",
+   "posted": "2026-11-23",
    "salary": "",
-   "url": "https://jobs.smartrecruiters.com/redbull/744000161357894",
+   "url": "https://jobs.ashbyhq.com/notion/881d1ece-c6a4-476d-b18d-d699627195e5",
    "tracks": [
     "eng"
    ],
    "level": "mid",
-   "where": "abroad",
+   "where": "relocate",
    "watchlist": true,
-   "score": 70,
-   "why": "Design engineering & AI · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 85,
+   "why": "Design engineering & AI · relocation city · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "company": "Figma",
@@ -3795,30 +3471,10 @@
    "level": "mid",
    "where": "abroad",
    "watchlist": true,
-   "score": 70,
-   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "company": "Red Bull Media House",
-   "watch": "Red Bull Media House",
-   "id": "sr-redbull-744000159878600",
-   "title": "Graphic Designer - Team Rottensteiner",
-   "location": "Salzburg, Salzburg, at",
-   "remote": false,
-   "type": "Full-time",
-   "posted": "2026-11-05",
-   "salary": "",
-   "url": "https://jobs.smartrecruiters.com/redbull/744000159878600",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "abroad",
-   "watchlist": true,
-   "score": 70,
-   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 85,
+   "why": "Product, UI & UX · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "id": "himalayas-https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
@@ -3836,29 +3492,10 @@
    "level": "mid",
    "where": "remote",
    "watchlist": false,
-   "score": 70,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer",
-   "title": "Graphic Designer",
-   "company": "Cata-Kor",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-10-21",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "visual"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 70,
-   "why": "Motion & visual · remote",
-   "firstSeen": "2026-10-21"
+   "score": 85,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-08",
+   "stretch": false
   },
   {
    "company": "Supercell",
@@ -3877,9 +3514,141 @@
    "level": "mid",
    "where": "abroad",
    "watchlist": true,
-   "score": 70,
-   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 85,
+   "why": "Product, UI & UX · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
+  },
+  {
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-4981766008",
+   "title": "UX Designer - New Geolocation-Based Mobile Game | UXデザイナー - 新位置情報モバイルゲーム",
+   "location": "JP - Tokyo, Japan",
+   "remote": false,
+   "type": "",
+   "posted": "2025-11-10",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/4981766008?gh_jid=4981766008",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 85,
+   "why": "Product, UI & UX · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
+  },
+  {
+   "company": "Procreate",
+   "watch": "Procreate",
+   "id": "lever-procreate-a46b054d-bf22-4a35-9d8b-83d717cd56aa",
+   "title": "Product Designer",
+   "location": "Hobart",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2021-01-25",
+   "salary": "",
+   "url": "https://jobs.lever.co/procreate/a46b054d-bf22-4a35-9d8b-83d717cd56aa",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 85,
+   "why": "Product, UI & UX · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
+  },
+  {
+   "company": "Ideogram",
+   "watch": "Ideogram",
+   "id": "ashby-ideogram-e05672a2-2839-4725-9f55-1f605a0f166b",
+   "title": "Design Engineer, Brand & Marketing",
+   "location": "Canada (Eastern Time)",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-12-07",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Ideogram/e05672a2-2839-4725-9f55-1f605a0f166b",
+   "tracks": [
+    "eng"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 80,
+   "why": "Design engineering & AI · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562",
+   "title": "Graphic Designer",
+   "company": "Pavago",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-10",
+   "salary": "",
+   "url": "https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562?utm_source=api",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 75,
+   "why": "Visual, brand & motion · remote",
+   "firstSeen": "2026-12-08",
+   "stretch": false
+  },
+  {
+   "company": "Vizcom",
+   "watch": "Vizcom",
+   "id": "ashby-vizcom-476a3300-f0e8-4ad2-b722-72c33c8fa564",
+   "title": "Brand Designer ",
+   "location": "San Francisco",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-12-08",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/vizcom/476a3300-f0e8-4ad2-b722-72c33c8fa564",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 75,
+   "why": "Visual, brand & motion · relocation city · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
+  },
+  {
+   "company": "Red Bull Media House",
+   "watch": "Red Bull Media House",
+   "id": "sr-redbull-744000161357894",
+   "title": "VCARB F1 Team - Composite Design Engineer",
+   "location": "Milton Keynes, England, gb",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-12",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/redbull/744000161357894",
+   "tracks": [
+    "eng"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 75,
+   "why": "Design engineering & AI · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
    "company": "DEPT",
@@ -3899,30 +3668,203 @@
    "level": "mid",
    "where": "abroad",
    "watchlist": true,
-   "score": 70,
-   "why": "Motion & visual + Design engineering & AI · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 75,
+   "why": "Visual, brand & motion + Design engineering & AI · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
-   "company": "Scopely",
-   "watch": "Scopely",
-   "id": "gh-scopely-4981766008",
-   "title": "UX Designer - New Geolocation-Based Mobile Game | UXデザイナー - 新位置情報モバイルゲーム",
-   "location": "JP - Tokyo, Japan",
+   "company": "Monster Energy",
+   "watch": "Monster Energy",
+   "id": "gh-monsterenergy-4488924009",
+   "title": "Motion Graphics Designer ",
+   "location": "USA - Corona, CA",
    "remote": false,
    "type": "",
-   "posted": "2025-11-10",
+   "posted": "2026-12-04",
    "salary": "",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/4981766008?gh_jid=4981766008",
+   "url": "https://job-boards.greenhouse.io/monsterenergy/jobs/4488924009",
    "tracks": [
-    "uiux"
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 70,
+   "why": "Visual, brand & motion · remote · on your watchlist · stretch pick: may ask for After Effects or Blender",
+   "firstSeen": "2026-12-17",
+   "stretch": true
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/inmarket/jobs/brand-designer",
+   "title": "Brand Designer",
+   "company": "InMarket",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-04",
+   "salary": "$80k–90k",
+   "url": "https://himalayas.app/companies/inmarket/jobs/brand-designer?utm_source=api",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 70,
+   "why": "Visual, brand & motion · remote",
+   "firstSeen": "2026-12-08",
+   "stretch": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
+   "title": "Social & Motion Brand Designer",
+   "company": "OKX",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-03",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 70,
+   "why": "Visual, brand & motion · remote",
+   "firstSeen": "2026-12-03",
+   "stretch": false
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/fuelerate/jobs/email-marketing-designer-cro-designer",
+   "title": "Email Marketing Designer → CRO Designer",
+   "company": "Fuelerate",
+   "location": "Remote",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-01",
+   "salary": "$2k–2k",
+   "url": "https://himalayas.app/companies/fuelerate/jobs/email-marketing-designer-cro-designer?utm_source=api",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 70,
+   "why": "Visual, brand & motion · remote",
+   "firstSeen": "2026-12-08",
+   "stretch": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/affirm-content-designer-ii",
+   "title": "Content Designer II",
+   "company": "Affirm",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-11-27",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 70,
+   "why": "Visual, brand & motion · remote",
+   "firstSeen": "2026-11-27",
+   "stretch": false
+  },
+  {
+   "company": "Notion",
+   "watch": "Notion",
+   "id": "ashby-notion-59f2246d-9cb5-4e97-879e-46c902dc276a",
+   "title": "Brand Designer, Creative Studio",
+   "location": "New York, New York",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-09-03",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/notion/59f2246d-9cb5-4e97-879e-46c902dc276a",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 70,
+   "why": "Visual, brand & motion · relocation city · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
+  },
+  {
+   "company": "Red Bull Media House",
+   "watch": "Red Bull Media House",
+   "id": "sr-redbull-744000159878600",
+   "title": "Graphic Designer - Team Rottensteiner",
+   "location": "Salzburg, Salzburg, at",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-05",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/redbull/744000159878600",
+   "tracks": [
+    "visual"
    ],
    "level": "mid",
    "where": "abroad",
    "watchlist": true,
-   "score": 70,
-   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 65,
+   "why": "Visual, brand & motion · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer",
+   "title": "Graphic Designer",
+   "company": "Cata-Kor",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-10-21",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 65,
+   "why": "Visual, brand & motion · remote",
+   "firstSeen": "2026-10-21",
+   "stretch": false
+  },
+  {
+   "company": "Active Theory",
+   "watch": "Active Theory",
+   "id": "lever-activetheory-bac456c8-71b8-4119-9161-951a6390ab10",
+   "title": "Motion Designer",
+   "location": "The Americas",
+   "remote": true,
+   "type": "Full-time",
+   "posted": "2026-09-18",
+   "salary": "",
+   "url": "https://jobs.lever.co/activetheory/bac456c8-71b8-4119-9161-951a6390ab10",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 65,
+   "why": "Visual, brand & motion · remote · on your watchlist · stretch pick: may ask for After Effects or Blender",
+   "firstSeen": "2026-12-17",
+   "stretch": true
   },
   {
    "company": "DEPT",
@@ -3941,30 +3883,142 @@
    "level": "mid",
    "where": "abroad",
    "watchlist": true,
-   "score": 70,
-   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 65,
+   "why": "Visual, brand & motion · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17",
+   "stretch": false
   },
   {
-   "company": "Procreate",
-   "watch": "Procreate",
-   "id": "lever-procreate-a46b054d-bf22-4a35-9d8b-83d717cd56aa",
-   "title": "Product Designer",
-   "location": "Hobart",
+   "company": "Riot Games",
+   "watch": "Riot Games",
+   "id": "gh-riotgames-8403098",
+   "title": "Motion Graphics Artist (Contract)  - Unpublished R&D Product ",
+   "location": "Guangzhou, China",
    "remote": false,
-   "type": "Full-time",
-   "posted": "2021-01-25",
+   "type": "",
+   "posted": "2026-12-11",
    "salary": "",
-   "url": "https://jobs.lever.co/procreate/a46b054d-bf22-4a35-9d8b-83d717cd56aa",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8403098?gh_jid=8403098",
    "tracks": [
-    "uiux"
+    "visual"
    ],
    "level": "mid",
    "where": "abroad",
    "watchlist": true,
-   "score": 70,
-   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-17"
+   "score": 60,
+   "why": "Visual, brand & motion · abroad, likely needs a visa · on your watchlist · stretch pick: may ask for After Effects or Blender",
+   "firstSeen": "2026-12-17",
+   "stretch": true
+  },
+  {
+   "company": "Figma",
+   "watch": "Figma",
+   "id": "gh-figma-6266114004",
+   "title": "Motion Designer - Figma Weave (Tel Aviv, Israel) ",
+   "location": "Tel Aviv, Israel",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-01",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6266114004?gh_jid=6266114004",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 55,
+   "why": "Visual, brand & motion · abroad, likely needs a visa · on your watchlist · stretch pick: may ask for After Effects or Blender",
+   "firstSeen": "2026-12-17",
+   "stretch": true
+  },
+  {
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-5494713008",
+   "title": "3D Animator - Marvel Strike Force",
+   "location": "MX - Mexico City, Mexico",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-30",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5494713008?gh_jid=5494713008",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 55,
+   "why": "Visual, brand & motion · abroad, likely needs a visa · on your watchlist · stretch pick: may ask for After Effects or Blender",
+   "firstSeen": "2026-12-17",
+   "stretch": true
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000163399669",
+   "title": "Technical Animator",
+   "location": "Sofia, Sofia City Province, bg",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-24",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163399669",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 55,
+   "why": "Visual, brand & motion · abroad, likely needs a visa · on your watchlist · stretch pick: may ask for After Effects or Blender",
+   "firstSeen": "2026-12-17",
+   "stretch": true
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000163397914",
+   "title": "3D Animator",
+   "location": "Sofia, Sofia City Province, bg",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-24",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163397914",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 55,
+   "why": "Visual, brand & motion · abroad, likely needs a visa · on your watchlist · stretch pick: may ask for After Effects or Blender",
+   "firstSeen": "2026-12-17",
+   "stretch": true
+  },
+  {
+   "company": "Krea",
+   "watch": "Krea",
+   "id": "ashby-krea-a18b2fa2-e435-478f-9554-ed2e418987d6",
+   "title": "Motion Designer",
+   "location": "San Francisco",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-09-29",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/krea/a18b2fa2-e435-478f-9554-ed2e418987d6",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 55,
+   "why": "Visual, brand & motion · relocation city · on your watchlist · stretch pick: may ask for After Effects or Blender",
+   "firstSeen": "2026-12-17",
+   "stretch": true
   }
  ]
 }

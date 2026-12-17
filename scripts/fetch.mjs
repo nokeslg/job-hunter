@@ -7,6 +7,8 @@ const root = new URL('..', import.meta.url);
 const read = async p => JSON.parse(await readFile(new URL(p, root), 'utf8'));
 const profile = await read('config/profile.json');
 const watch = (await read('config/watchlist.json')).companies;
+// Hard no: these companies' jobs are dropped before scoring.
+profile.blocklist = (await read('config/blocklist.json')).companies;
 const UA = { 'User-Agent': 'job-hunter-dashboard (personal job search; github actions)' };
 
 async function get(url, as = 'json') {

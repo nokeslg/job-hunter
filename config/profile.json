@@ -2,7 +2,7 @@
   "_note": "Everything you tune lives here. Edit, commit, and the daily run picks it up.",
   "tracks": {
     "uiux": {
-      "label": "UI/UX & product",
+      "label": "Product, UI & UX",
       "title": [
         "product designer",
         "ux designer",
@@ -19,18 +19,18 @@
       ]
     },
     "visual": {
-      "label": "Motion & visual",
+      "label": "Visual, brand & motion",
       "title": [
         "motion designer",
         "motion graphics",
         "animator",
+        "multimedia designer",
+        "video designer",
         "visual designer",
         "graphic designer",
         "brand designer",
         "creative designer",
         "illustrator",
-        "multimedia designer",
-        "video designer",
         "art director",
         "digital designer",
         "marketing designer",
@@ -251,5 +251,29 @@
     "music": 10,
     "fresh7": 10,
     "fresh30": 5
+  },
+  "track_bonus": {
+    "_note": "Added to the score by the best track a job matches. Product, UI and UX lead.",
+    "uiux": 15,
+    "eng": 5,
+    "visual": -5
+  },
+  "stretch": {
+    "_note": "Roles that usually ask for After Effects, Blender, Cinema 4D and the like. Kept in, marked as stretch picks and ranked below product, UI and UX. Titles with AI in them don't count, since AI motion is work he does.",
+    "title": [
+      "motion designer",
+      "motion graphics",
+      "animator",
+      "multimedia designer",
+      "video designer",
+      "motion design",
+      "animation",
+      "3d artist",
+      "3d designer",
+      "vfx",
+      "video editor",
+      "compositor"
+    ],
+    "penalty": -15
   }
 }

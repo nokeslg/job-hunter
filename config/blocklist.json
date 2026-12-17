@@ -1,0 +1,30 @@
+{
+  "_note": "Companies Loudon will never work for. Their jobs never show in Job Hunter, from any source. Add a name (and any other names it posts under) to keep a company out.",
+  "companies": [
+    {
+      "name": "Palantir",
+      "aliases": [
+        "Palantir Technologies"
+      ]
+    },
+    {
+      "name": "Deloitte",
+      "aliases": [
+        "Deloitte Digital",
+        "Deloitte Consulting",
+        "Deloitte & Touche",
+        "Deloitte Touche Tohmatsu",
+        "Monitor Deloitte"
+      ]
+    },
+    {
+      "name": "BlackRock",
+      "aliases": [
+        "BlackRock Inc.",
+        "iShares",
+        "Global Infrastructure Partners",
+        "Preqin"
+      ]
+    }
+  ]
+}

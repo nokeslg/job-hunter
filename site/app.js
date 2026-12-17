@@ -7,7 +7,7 @@ const STAGE = Object.fromEntries(STAGES);
 const COLUMNS = [['saved', 'Saved', ['saved']], ['applied', 'Applied', ['applied']], ['interviewing', 'Interviewing', ['interviewing']], ['offer', 'Offer', ['offer']], ['closed', 'Closed', ['rejected', 'passed']]];
 const ACTIVE = ['applied', 'interviewing', 'offer'];
 const CSTATUS = [['todo', 'To contact'], ['messaged', 'Messaged'], ['replied', 'Replied'], ['talked', 'Talked']];
-const TRACKS = { uiux: 'UI/UX & product', visual: 'Motion & visual', eng: 'Design eng & AI', music: 'Music industry' };
+const TRACKS = { uiux: 'Product, UI & UX', visual: 'Visual, brand & motion', eng: 'Design eng & AI', music: 'Music industry' };
 const WHERE = { remote: 'Remote', local: 'KC / Lawrence', relocate: 'Relocation city', us: 'Other US city', abroad: 'Abroad' };
 const FOLLOW_DAYS = 7;
 
@@ -86,6 +86,7 @@ function row(j) {
   const s = st(j), hid = !!store.hidden[j.id];
   const tags = [
     ...j.tracks.map(t => `<span class="tag">${esc(TRACKS[t] || t)}</span>`),
+    ...(j.stretch ? ['<span class="tag stretch" title="May ask for After Effects or Blender. Worth a shot, since a lot of that is learned on the job.">Stretch pick</span>'] : []),
     `<span class="tag">${esc(WHERE[j.where] || j.where)}</span>`,
     j.level === 'junior' ? '<span class="tag new">Early career</span>' : '',
     j.watchlist ? '<span class="tag watch">Watchlist</span>' : '',

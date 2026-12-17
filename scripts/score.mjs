@@ -13,6 +13,11 @@ export function watchMatch(job, watch) {
   return c ? c.name : null;
 }
 
+export function onBlocklist(job, list = []) {
+  const co = compact(job.company);
+  return !!co && list.some(c => [c.name, ...(c.aliases || [])].some(n => compact(n) === co || co.startsWith(compact(n))));
+}
+
 export function classify(job, profile, watch) {
   const title = (job.title || '').toLowerCase();
   const company = (job.company || '').toLowerCase();
@@ -20,6 +25,8 @@ export function classify(job, profile, watch) {
   const type = (job.type || '').toLowerCase();
   const w = profile.weights;
 
+  // Companies he'll never work for, matched on the name or any alias.
+  if (onBlocklist(job, profile.blocklist)) return null;
   if (has(title, profile.exclude_title) || /part|intern|temporary|freelance|contract/.test(type)) return null;
 
   const tracks = [];
@@ -49,7 +56,13 @@ export function classify(job, profile, watch) {
   if (!where) return null; // outside US / not a place you'd go
   const ageDays = job.posted ? Math.floor((Date.now() - Date.parse(job.posted)) / 864e5) : null;
 
-  let score = w.track, why = [];
+  const bonus = profile.track_bonus || {};
+  const trackBonus = Math.max(...tracks.filter(t => t !== 'music').map(t => bonus[t] ?? 0));
+  let score = w.track + trackBonus, why = [];
+  // Motion roles (After Effects, Blender, Cinema 4D) stay in as stretch picks, ranked below product, UI and UX.
+  // AI motion doesn't count as a stretch, since that's motion work he does.
+  const stretch = !!profile.stretch && hasLoose(title, profile.stretch.title) && !has(title, ['ai']);
+  if (stretch) score += profile.stretch.penalty;
   why.push(tracks.filter(t => t !== 'music').map(t => profile.tracks[t].label).join(' + '));
   if (level === 'junior') { score += w.junior; why.push('early-career title'); }
   else score += w.midlevel;
@@ -66,7 +79,8 @@ export function classify(job, profile, watch) {
   if (ageDays !== null && ageDays <= 7) score += w.fresh7;
   else if (ageDays !== null && ageDays <= 30) score += w.fresh30;
 
-  return { ...job, ...(watchName && { watch: watchName }), tracks, level, where, watchlist: onWatch, score: Math.max(0, Math.min(100, score)), why: why.join(' · ') };
+  if (stretch) why.push('stretch pick: may ask for After Effects or Blender');
+  return { ...job, ...(watchName && { watch: watchName }), tracks, level, where, watchlist: onWatch, stretch, score: Math.max(0, Math.min(100, score)), why: why.join(' · ') };
 }
 
 export function dedupe(jobs) {

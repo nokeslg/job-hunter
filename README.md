@@ -42,3 +42,9 @@ cd site && python3 -m http.server 8000      # open http://localhost:8000
 Every watchlist company with its HQ, why it's there, how many design roles are open, any hiring pattern seen, and anyone from your pasted outreach list who works there. Each row links to the careers page and to LinkedIn searches (jobs there, your 1st and 2nd-degree network there, KU people, Propaganda3 alumni). The links open LinkedIn's own search while you're signed in; nothing is scraped. For you sorts watchlist roles to the top by default.
 
 When you change app.js or a stylesheet, bump the `?v=` date on its tag in site/index.html so browsers load the new file instead of a cached one.
+
+## Product first, stretch picks, and companies to skip
+
+- Product, UI and UX roles get a scoring bonus (`track_bonus` in `config/profile.json`), so they lead the list.
+- Motion roles that usually ask for After Effects, Blender or Cinema 4D stay in, ranked lower and tagged **Stretch pick** (`stretch` in `config/profile.json`). Titles with AI in them aren't counted as a stretch.
+- `config/blocklist.json` lists companies whose jobs never show, matched on the name or any alias. Add a company there to keep it out.
