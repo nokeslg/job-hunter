@@ -2,6 +2,16 @@
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const has = (text, words) => words.some(w => new RegExp(`(^|[^a-z0-9])${esc(w)}([^a-z0-9]|$)`, 'i').test(text));
 const hasLoose = (text, words) => words.some(w => text.includes(w));
+const compact = s => (s || '').toLowerCase().replace(/&/g, 'and').replace(/\b(inc|llc|ltd|gmbh|co|corp|corporation|company|the)\b/g, '').replace(/[^a-z0-9]/g, '');
+
+// Which watchlist company a job belongs to: read from its own board, or the same name (or an alias) on a job board.
+export function watchMatch(job, watch) {
+  if (job.watch) return job.watch;
+  const co = compact(job.company);
+  if (!co) return null;
+  const c = watch.find(c => [c.name, ...(c.aliases || [])].some(n => compact(n) === co));
+  return c ? c.name : null;
+}
 
 export function classify(job, profile, watch) {
   const title = (job.title || '').toLowerCase();
@@ -18,12 +28,13 @@ export function classify(job, profile, watch) {
     if (hasLoose(title, t.title)) tracks.push(key);
   }
   const m = profile.tracks.music;
-  const isMusic = hasLoose(company, m.companies) || (tracks.length && has(title, m.title));
+  let isMusic = hasLoose(company, m.companies) || (tracks.length && has(title, m.title));
   if (!tracks.length) return null; // not a design role
-  if (isMusic) tracks.push('music');
 
   const level = has(title, profile.senior_words) ? 'senior' : has(title, profile.junior_words) ? 'junior' : 'mid';
 
+  const watchName = watchMatch(job, watch);
+  const onWatch = !!watchName;
   const L = profile.locations;
   const usNamed = /(^|[^a-z])(us|usa|u\.s\.|united states)([^a-z]|$)/.test(loc);
   const blocked = has(loc, L.remote_block) && !usNamed;
@@ -31,9 +42,9 @@ export function classify(job, profile, watch) {
   if (hasLoose(loc, L.local)) where = 'local';
   else if (!blocked && (loc === '' || hasLoose(loc, L.remote_ok))) where = 'remote';
   if (!where && hasLoose(loc, L.relocate)) where = 'relocate';
+  // A watchlist company is worth seeing anywhere: another US city, or abroad (likely needs a visa).
+  if (!where && onWatch) where = (usNamed || /,\s*[A-Z]{2}\b/.test(job.location || '')) && !blocked ? 'us' : 'abroad';
   if (!where) return null; // outside US / not a place you'd go
-
-  const onWatch = watch.some(c => company === c.name.toLowerCase() || job.watch === c.name);
   const ageDays = job.posted ? Math.floor((Date.now() - Date.parse(job.posted)) / 864e5) : null;
 
   let score = w.track, why = [];
@@ -43,13 +54,18 @@ export function classify(job, profile, watch) {
   else { score += w.senior; why.push('senior title'); }
   if (where === 'local') { score += w.local; why.push('KC / Lawrence area'); }
   else if (where === 'remote') { score += w.remote; why.push('remote'); }
-  else { score += w.relocate; why.push('relocation city'); }
+  else if (where === 'relocate') { score += w.relocate; why.push('relocation city'); }
+  else if (where === 'us') { score += w.relocate; why.push('other US city'); }
+  else { score += w.abroad || 0; why.push('abroad, likely needs a visa'); }
   if (onWatch) { score += w.watchlist; why.push('on your watchlist'); }
-  if (isMusic) { score += w.music; why.push('music industry'); }
+  const wc = watch.find(c => c.name === watchName);
+  const isMusicCo = wc && /music|drums/i.test(wc.group || '');
+  if (isMusicCo) isMusic = true;
+  if (isMusic) { tracks.push('music'); score += w.music; why.push('music industry'); }
   if (ageDays !== null && ageDays <= 7) score += w.fresh7;
   else if (ageDays !== null && ageDays <= 30) score += w.fresh30;
 
-  return { ...job, tracks, level, where, watchlist: onWatch, score: Math.max(0, Math.min(100, score)), why: why.join(' · ') };
+  return { ...job, ...(watchName && { watch: watchName }), tracks, level, where, watchlist: onWatch, score: Math.max(0, Math.min(100, score)), why: why.join(' · ') };
 }
 
 export function dedupe(jobs) {

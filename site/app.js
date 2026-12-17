@@ -8,10 +8,10 @@ const COLUMNS = [['saved', 'Saved', ['saved']], ['applied', 'Applied', ['applied
 const ACTIVE = ['applied', 'interviewing', 'offer'];
 const CSTATUS = [['todo', 'To contact'], ['messaged', 'Messaged'], ['replied', 'Replied'], ['talked', 'Talked']];
 const TRACKS = { uiux: 'UI/UX & product', visual: 'Motion & visual', eng: 'Design eng & AI', music: 'Music industry' };
-const WHERE = { remote: 'Remote', local: 'KC / Lawrence', relocate: 'Relocation city' };
+const WHERE = { remote: 'Remote', local: 'KC / Lawrence', relocate: 'Relocation city', us: 'Other US city', abroad: 'Abroad' };
 const FOLLOW_DAYS = 7;
 
-let data = { jobs: [], sources: [], watchlist: [] };
+let data = { jobs: [], sources: [], watchlist: [], boards: {} };
 let tab = 'all';
 const opened = new Set();
 const blank = () => ({ status: {}, hidden: {}, notes: {}, apps: {}, contacts: [] });
@@ -34,6 +34,11 @@ const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
 const li = q => 'https://www.linkedin.com/search/results/people/?keywords=' + encodeURIComponent(q);
 const kuLink = co => li(`"University of Kansas" "${co}"`);
 const p3Link = co => li(`Propaganda3 "${co}"`);
+const netLink = co => li(`"${co}"`) + '&network=%5B%22F%22%2C%22S%22%5D';
+const liJobs = co => 'https://www.linkedin.com/jobs/search/?keywords=' + encodeURIComponent(`"${co}" designer`);
+const compact = s => String(s || '').toLowerCase().replace(/&/g, 'and').replace(/\b(inc|llc|ltd|gmbh|co|corp|corporation|company|the)\b/g, '').replace(/[^a-z0-9]/g, '');
+const coKeys = c => [c.name, ...(c.aliases || [])].map(compact);
+const contactsAt = c => store.contacts.filter(p => coKeys(c).includes(compact(p.company)));
 const due = a => ACTIVE.includes(a.stage) && a.followUp && a.followUp <= TODAY;
 
 function track(j, stage) {
@@ -65,7 +70,8 @@ function pick() {
     (!wh || j.where === wh) &&
     (!age || (daysAgo(j.posted) ?? 999) <= age));
   const s = $('#sort').value;
-  rows.sort(s === 'new' ? (a, b) => (b.posted || '').localeCompare(a.posted || '')
+  rows.sort(s === 'watch' ? (a, b) => (b.watchlist - a.watchlist) || b.score - a.score
+    : s === 'new' ? (a, b) => (b.posted || '').localeCompare(a.posted || '')
     : s === 'company' ? (a, b) => (a.company || '').localeCompare(b.company || '')
     : (a, b) => b.score - a.score);
   return rows;
@@ -154,7 +160,6 @@ function companies() {
   const set = new Map();
   for (const a of Object.values(store.apps)) if (a.company) set.set(a.company.toLowerCase(), a.company);
   for (const c of store.contacts) if (c.company) set.set(c.company.toLowerCase(), c.company);
-  for (const c of data.watchlist || []) set.set(c.name.toLowerCase(), c.name);
   return [...set.values()].sort((a, b) => a.localeCompare(b));
 }
 
@@ -185,7 +190,7 @@ function renderReach() {
 function render() {
   const visible = data.jobs.filter(j => !store.hidden[j.id]);
   const apps = Object.values(store.apps);
-  const listTab = !['tracker', 'reach'].includes(tab);
+  const listTab = !['tracker', 'reach', 'watch'].includes(tab);
   $('#bar').hidden = !listTab; $('#count').hidden = !listTab; $('#list').hidden = !listTab;
   $('#tracker').hidden = tab !== 'tracker'; $('#reach').hidden = tab !== 'reach';
 
@@ -201,7 +206,7 @@ function render() {
   const counts = {
     all: visible.length, new: visible.filter(isNew).length,
     tracker: apps.length, reach: store.contacts.length,
-    watch: visible.filter(j => j.watchlist).length, hidden: Object.keys(store.hidden).filter(id => data.jobs.some(j => j.id === id)).length,
+    watch: (data.watchlist || []).length, hidden: Object.keys(store.hidden).filter(id => data.jobs.some(j => j.id === id)).length,
   };
   for (const b of document.querySelectorAll('#tabs button')) {
     b.classList.toggle('on', b.dataset.tab === tab);
@@ -211,12 +216,46 @@ function render() {
   $('#stats').innerHTML = [['New jobs', counts.new], ['Applied', apps.filter(a => ACTIVE.includes(a.stage)).length], ['Interviewing', apps.filter(a => a.stage === 'interviewing').length], ['Follow-ups due', dueN]]
     .map(([l, n]) => `<div${l === 'Follow-ups due' && n ? ' class="hot"' : ''}><dt>${l}</dt><dd>${n}</dd></div>`).join('');
 
-  const w = $('#watch');
-  w.hidden = tab !== 'watch';
-  if (tab === 'watch') w.innerHTML = (data.watchlist || []).map(c => {
-    const n = data.jobs.filter(j => j.watchlist && j.company === c.name).length;
-    return `<div class="co"><b>${esc(c.name)}</b><span>${n} matching ${n === 1 ? 'role' : 'roles'}${c.tags?.length ? ' · ' + esc(c.tags.join(', ')) : ''}</span></div>`;
-  }).join('');
+  $('#watch').hidden = tab !== 'watch';
+  if (tab === 'watch') renderWatch();
+}
+
+function renderWatch() {
+  const q = compact($('#wq').value), g = $('#wgroup').value, show = $('#wshow').value;
+  const roles = c => data.jobs.filter(j => j.watchlist && (j.watch === c.name || coKeys(c).includes(compact(j.company))) && !store.hidden[j.id]);
+  const list = (data.watchlist || []).map(c => ({ c, r: roles(c), p: contactsAt(c) })).filter(({ c, r, p }) =>
+    (!q || coKeys(c).some(k => k.includes(q)) || compact(c.group).includes(q)) && (!g || c.group === g) &&
+    (show !== 'open' || r.length) && (show !== 'people' || p.length) && (show !== 'pattern' || c.pattern));
+  const open = list.filter(x => x.r.length).length;
+  $('#wcount').textContent = `${list.length} ${list.length === 1 ? 'company' : 'companies'} · ${open} hiring a designer now`;
+  const groups = [...new Set((data.watchlist || []).map(c => c.group))];
+  $('#wlist').innerHTML = groups.map(group => {
+    const rows = list.filter(x => x.c.group === group);
+    if (!rows.length) return '';
+    rows.sort((a, b) => b.r.length - a.r.length || b.p.length - a.p.length);
+    return `<h2>${esc(group)} <span class="n">${rows.length}</span></h2><ul class="wl">${rows.map(({ c, r, p }) => {
+      const b = data.boards?.[c.name] || {};
+      const careers = safeUrl(c.careers || b.url);
+      const senior = r.filter(j => j.level === 'senior').length;
+      const status = r.length
+        ? `<button class="link hot" data-act="wroles" data-co="${esc(c.name)}">${r.length} design ${r.length === 1 ? 'role' : 'roles'} open${senior ? ` (${senior} senior)` : ''}</button>`
+        : '<span class="muted">No design roles open</span>';
+      const src = b.ats && !b.error ? `Read daily from its ${esc(b.ats[0].toUpperCase() + b.ats.slice(1))} board` : b.error ? 'Its board failed on the last refresh' : b.none ? 'No public board found, so check LinkedIn' : 'Board not checked yet';
+      return `<li>
+        <div class="wl-main"><b>${esc(c.name)}</b> <span class="muted">${esc(c.hq || '')}</span>
+          <div class="wl-why">${esc(c.why || '')}</div>
+          <div class="wl-meta">${status}${c.pattern ? ` · <span class="muted">Hiring pattern: ${esc(c.pattern)}</span>` : ''}</div>
+          ${p.length ? `<div class="wl-meta">You know: ${p.map(x => esc(x.name)).join(', ')}</div>` : ''}
+          <div class="wl-src muted">${src}</div></div>
+        <div class="wl-links">
+          ${careers ? `<a class="btn" href="${esc(careers)}" target="_blank" rel="noopener">Careers ↗</a>` : ''}
+          <a class="btn" href="${esc(liJobs(c.name))}" target="_blank" rel="noopener">LinkedIn jobs ↗</a>
+          <a class="btn" href="${esc(netLink(c.name))}" target="_blank" rel="noopener">My network ↗</a>
+          <a class="btn" href="${esc(kuLink(c.name))}" target="_blank" rel="noopener">KU ↗</a>
+          <a class="btn" href="${esc(p3Link(c.name))}" target="_blank" rel="noopener">Propaganda3 ↗</a>
+        </div></li>`;
+    }).join('')}</ul>`;
+  }).join('') || '<p class="empty">No companies match.</p>';
 }
 
 const job = id => data.jobs.find(j => j.id === id);
@@ -229,6 +268,7 @@ document.addEventListener('click', e => {
   if (act === 'hide') { if (store.hidden[id]) delete store.hidden[id]; else store.hidden[id] = true; save(); render(); }
   if (act === 'open') { opened.add(id); setTimeout(render, 300); }
   if (act === 'remove' && app(id) && confirm(`Remove ${app(id).company || 'this application'} from your tracker?`)) setStage(app(id), '');
+  if (act === 'wroles') { tab = 'all'; $('#q').value = t.dataset.co; $('#senior').checked = true; $('#track').value = ''; $('#where').value = ''; $('#age').value = ''; render(); window.scrollTo(0, 0); }
   if (act === 'cremove') { store.contacts.splice(+t.dataset.i, 1); save(); render(); }
   if (act === 'ccopy') {
     const c = store.contacts[+t.dataset.i], text = c && c[t.dataset.k], msg = t.parentElement.querySelector('.muted');
@@ -250,7 +290,7 @@ document.addEventListener('input', e => {
   if (t.dataset.act === 'note') { const v = t.value.trim(); if (v) store.notes[t.dataset.id] = t.value; else delete store.notes[t.dataset.id]; save(); }
 });
 $('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.tab; render(); } });
-for (const id of ['#q', '#track', '#where', '#age', '#sort', '#senior']) $(id).addEventListener('input', render);
+for (const id of ['#q', '#track', '#where', '#age', '#sort', '#senior', '#wq', '#wgroup', '#wshow']) $(id).addEventListener('input', render);
 
 $('#addApp').addEventListener('submit', e => {
   e.preventDefault();
@@ -321,12 +361,13 @@ function migrate() {
 fetch('jobs.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
   data = d;
   migrate();
+  $('#wgroup').innerHTML = '<option value="">All groups</option>' + [...new Set((d.watchlist || []).map(c => c.group))].map(g => `<option>${esc(g)}</option>`).join('');
   $('#track').innerHTML = '<option value="">All tracks</option>' + Object.entries(TRACKS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('');
   const when = new Date(d.generated);
   $('#updated').textContent = d.sample
     ? 'Sample listings gathered in Nov and Dec 2026. Live listings arrive once the daily refresh runs.'
     : `Updated ${when.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}, ${when.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })} · refreshes every morning`;
-  $('#sources').innerHTML = (d.sources || []).map(s => `<li class="${s.ok ? '' : 'bad'}">${esc(s.name)}: ${s.ok ? esc(s.count) + ' pulled' : esc(s.error || 'failed')}</li>`).join('');
+  $('#sources').innerHTML = (d.sources || []).map(s => `<li class="${s.ok ? '' : 'bad'}">${esc(s.name)}: ${s.ok ? esc(s.count) + ' pulled' + (s.note ? ' (' + esc(s.note) + ')' : '') : esc(s.error || 'failed')}</li>`).join('');
   render();
 }).catch(() => { $('#updated').textContent = 'Couldn’t load jobs.json.'; render(); });
 }

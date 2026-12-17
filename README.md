@@ -6,7 +6,7 @@ The look is a placeholder: every colour, font and spacing value lives in `site/t
 ## What's in here
 
 - `config/profile.json`: your tracks, title keywords, location rules and scoring weights.
-- `config/watchlist.json`: companies whose career pages are read directly (Greenhouse, Lever or Ashby).
+- `config/watchlist.json`: about 250 companies you'd love to design for, grouped (music software, drums, music platforms, labels, games, creative tools, studios, brands). Their careers boards are read directly (Greenhouse, Lever, Ashby, Workable, Recruitee, SmartRecruiters or Workday). Leave a company's board out and the refresh finds it, keeping it only when the board names that company, and looks again weekly if none turns up.
 - `scripts/fetch.mjs`: pulls, filters, scores and writes `site/jobs.json` (Node 20, no packages).
 - `site/`: the dashboard (`index.html`, `app.js`, `styles.css`, `tokens.css`) and the data it reads.
 - `.github/workflows/refresh.yml`: runs every morning, saves the list and publishes to GitHub Pages.
@@ -26,7 +26,7 @@ Free GitHub Pages needs a public repo (or GitHub Pro, which the GitHub Student D
 
 ## How fit is scored (0 to 100)
 
-Design track match 45, early-career title +20, mid-level +10, senior title −25 (hidden by default), KC/Lawrence +20, remote +15, relocation city +5, watchlist company +10, music industry +10, posted in the last week +10 (last month +5).
+Design track match 45, early-career title +20, mid-level +10, senior title −25 (hidden by default), KC/Lawrence +20, remote +15, relocation city +5, watchlist company +15, other US city at a watchlist company +5, abroad at a watchlist company +0 (shown, since a dream job abroad is still worth knowing about), music industry +10, posted in the last week +10 (last month +5).
 Internships, part-time and non-US roles are dropped. Tune any of it in `config/profile.json`.
 
 ## Run locally
@@ -36,3 +36,7 @@ node scripts/fetch.mjs                      # live pull
 node scripts/fetch.mjs --offline tests/sample-raw.json   # sample data, no network
 cd site && python3 -m http.server 8000      # open http://localhost:8000
 ```
+
+## Watchlist tab
+
+Every watchlist company with its HQ, why it's there, how many design roles are open, any hiring pattern seen, and anyone from your pasted outreach list who works there. Each row links to the careers page and to LinkedIn searches (jobs there, your 1st and 2nd-degree network there, KU people, Propaganda3 alumni). The links open LinkedIn's own search while you're signed in; nothing is scraped. For you sorts watchlist roles to the top by default.

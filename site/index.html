@@ -44,6 +44,8 @@
         <option value="remote">Remote</option>
         <option value="local">KC / Lawrence</option>
         <option value="relocate">Relocation cities</option>
+        <option value="us">Other US cities (watchlist)</option>
+        <option value="abroad">Abroad (watchlist)</option>
       </select>
     </label>
     <label><span class="sr">Posted</span>
@@ -55,6 +57,7 @@
     </label>
     <label><span class="sr">Sort</span>
       <select id="sort">
+        <option value="watch">Watchlist first</option>
         <option value="fit">Best fit</option>
         <option value="new">Newest</option>
         <option value="company">Company A–Z</option>
@@ -65,7 +68,21 @@
 
   <p class="count" id="count" aria-live="polite"></p>
   <ol class="list" id="list"></ol>
-  <section class="watch" id="watch" hidden></section>
+  <section class="watch" id="watch" hidden aria-label="Companies you're watching">
+    <p class="muted">Companies you'd love to design for, hiring or not. Each morning the refresh reads their careers boards and puts their design roles at the top of For you. The people links run LinkedIn's own search while you're signed in; nothing is scraped or sent.</p>
+    <div class="bar">
+      <label class="search"><span class="sr">Search companies</span><input id="wq" type="search" placeholder="Search companies"></label>
+      <label><span class="sr">Group</span><select id="wgroup"><option value="">All groups</option></select></label>
+      <label><span class="sr">Show</span><select id="wshow">
+        <option value="">Every company</option>
+        <option value="open">Hiring a designer now</option>
+        <option value="people">Where I have contacts</option>
+        <option value="pattern">Ones with a known hiring pattern</option>
+      </select></label>
+    </div>
+    <p class="count" id="wcount" aria-live="polite"></p>
+    <div id="wlist"></div>
+  </section>
 
   <section class="tracker" id="tracker" hidden aria-label="Application tracker">
     <div class="t-head">
@@ -95,6 +112,7 @@
       <a class="btn" href="https://kualumni.org/jayhawk-career-network/ku_mentoring/" target="_blank" rel="noopener">KU Mentoring+ ↗</a>
     </div>
     <h2>By company</h2>
+    <p class="muted">Companies you've tracked or have contacts at. For people at your watchlist companies, use the links on the Watchlist tab.</p>
     <ul class="co-list" id="coList"></ul>
     <h2>My contacts</h2>
     <form id="addContact" class="form">

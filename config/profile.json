@@ -242,7 +242,8 @@
     "local": 20,
     "remote": 15,
     "relocate": 5,
-    "watchlist": 10,
+    "abroad": 0,
+    "watchlist": 15,
     "music": 10,
     "fresh7": 10,
     "fresh30": 5

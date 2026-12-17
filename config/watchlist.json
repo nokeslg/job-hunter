@@ -1,10 +1,2815 @@
 {
-  "_note": "Companies you want to watch. Their career pages are read directly every day. ats is greenhouse, lever or ashby; token is the last part of the careers URL (boards.greenhouse.io/figma -> figma). Add as many as you like.",
-  "companies": [
-    { "name": "Figma", "ats": "greenhouse", "token": "figma", "tags": ["design tools"] },
-    { "name": "Duolingo", "ats": "greenhouse", "token": "duolingo", "tags": ["consumer", "brand"] },
-    { "name": "Discord", "ats": "greenhouse", "token": "discord", "tags": ["gaming", "community"] },
-    { "name": "Stripe", "ats": "greenhouse", "token": "stripe", "tags": ["fintech"] },
-    { "name": "Spotify", "ats": "lever", "token": "spotify", "tags": ["music"] }
-  ]
+ "_note": "Companies you'd love to design for, hiring or not. Every morning the refresh reads each company's public careers board for design roles. Add a company with at least name and group. Leave the board out and the refresh looks for one itself (Greenhouse, Lever, Ashby, Workable, Recruitee, SmartRecruiters), checking the board belongs to that company, and tries again weekly if none is found. To pin one, add \"board\": {\"ats\": \"greenhouse\", \"token\": \"figma\"} (token = the last part of the careers URL). \"try\" lists names the search tries; \"workday\" lists Workday sites to try; \"aliases\" are other names the company posts under.",
+ "companies": [
+  {
+   "name": "Neural DSP",
+   "group": "Music software & gear",
+   "hq": "Helsinki",
+   "why": "Amp plugins you use; amp UI is the dream",
+   "pattern": "Rare; watch",
+   "careers": "https://careers.neuraldsp.com/jobs",
+   "try": [
+    "neuraldsp",
+    "neural-dsp",
+    "neural"
+   ]
+  },
+  {
+   "name": "Toontrack",
+   "group": "Music software & gear",
+   "hq": "Umeå, Sweden",
+   "why": "Superior Drummer and EZdrummer, which you use",
+   "pattern": "Rare; watch and reach out",
+   "try": [
+    "toontrack"
+   ]
+  },
+  {
+   "name": "Native Instruments",
+   "group": "Music software & gear",
+   "hq": "Berlin",
+   "why": "Plugin and instrument maker with a real design team",
+   "pattern": "Occasional",
+   "careers": "https://www.native-instruments.com/en/careers/departments-roles/",
+   "aliases": [
+    "Soundwide"
+   ],
+   "try": [
+    "nativeinstruments",
+    "native-instruments",
+    "native",
+    "izotope",
+    "soundwide"
+   ]
+  },
+  {
+   "name": "iZotope",
+   "group": "Music software & gear",
+   "hq": "Boston",
+   "why": "Mixing and mastering plugins, now part of Native Instruments",
+   "pattern": "Occasional",
+   "try": [
+    "izotope"
+   ]
+  },
+  {
+   "name": "Ableton",
+   "group": "Music software & gear",
+   "hq": "Berlin",
+   "why": "Most design-respected DAW",
+   "pattern": "Occasional",
+   "careers": "https://ableton.com/en/jobs",
+   "try": [
+    "ableton"
+   ]
+  },
+  {
+   "name": "Arturia",
+   "group": "Music software & gear",
+   "hq": "Grenoble, France",
+   "why": "Instruments and plugins with heavy UI work",
+   "pattern": "Occasional",
+   "try": [
+    "arturia"
+   ]
+  },
+  {
+   "name": "Teenage Engineering",
+   "group": "Music software & gear",
+   "hq": "Stockholm",
+   "why": "Iconic product and graphic design",
+   "pattern": "Occasional; Swedish work permit needed",
+   "aliases": [
+    "teenage engineering ab"
+   ],
+   "try": [
+    "teenageengineering",
+    "teenage-engineering",
+    "teenage"
+   ]
+  },
+  {
+   "name": "Universal Audio",
+   "group": "Music software & gear",
+   "hq": "Scotts Valley, CA",
+   "why": "Plugins and interfaces",
+   "pattern": "Senior",
+   "try": [
+    "universalaudio",
+    "universal-audio",
+    "universal",
+    "uaudio"
+   ]
+  },
+  {
+   "name": "Splice",
+   "group": "Music software & gear",
+   "hq": "New York",
+   "why": "Samples and plugins, music-first culture",
+   "pattern": "Frequent",
+   "try": [
+    "splice"
+   ]
+  },
+  {
+   "name": "Output",
+   "group": "Music software & gear",
+   "hq": "Los Angeles",
+   "why": "Plugin maker with a strong visual brand",
+   "pattern": "Rare",
+   "try": [
+    "output",
+    "outputinc",
+    "output-inc"
+   ]
+  },
+  {
+   "name": "Darkglass",
+   "group": "Music software & gear",
+   "hq": "Helsinki",
+   "why": "Heavy bass gear with a dark aesthetic",
+   "pattern": "Open call by email",
+   "careers": "https://www.darkglass.com/careers",
+   "try": [
+    "darkglass",
+    "darkglasselectronics"
+   ]
+  },
+  {
+   "name": "Artiphon",
+   "group": "Music software & gear",
+   "hq": "Nashville",
+   "why": "Music-tech startup, Nashville or remote US",
+   "pattern": "Occasional",
+   "try": [
+    "artiphon"
+   ]
+  },
+  {
+   "name": "Yousician",
+   "group": "Music software & gear",
+   "hq": "Helsinki",
+   "why": "Music-learning app",
+   "pattern": "Rare",
+   "try": [
+    "yousician"
+   ]
+  },
+  {
+   "name": "Spitfire Audio",
+   "group": "Music software & gear",
+   "hq": "London",
+   "why": "Orchestral sample libraries with beautiful plugin UI",
+   "try": [
+    "spitfireaudio",
+    "spitfire-audio",
+    "spitfire"
+   ]
+  },
+  {
+   "name": "Waves Audio",
+   "group": "Music software & gear",
+   "hq": "Tel Aviv / Knoxville",
+   "why": "One of the biggest plugin catalogs",
+   "aliases": [
+    "Waves"
+   ],
+   "try": [
+    "wavesaudio",
+    "waves-audio",
+    "waves"
+   ]
+  },
+  {
+   "name": "FabFilter",
+   "group": "Music software & gear",
+   "hq": "Amsterdam",
+   "why": "The cleanest plugin UI in audio, and you own their plugins",
+   "try": [
+    "fabfilter"
+   ]
+  },
+  {
+   "name": "Soundtoys",
+   "group": "Music software & gear",
+   "hq": "Burlington, VT",
+   "why": "Decapitator and friends, playful hardware-style UI",
+   "try": [
+    "soundtoys"
+   ]
+  },
+  {
+   "name": "Plugin Alliance",
+   "group": "Music software & gear",
+   "hq": "Berlin / Santa Monica",
+   "why": "Big plugin marketplace with lots of skeuomorphic UI",
+   "try": [
+    "pluginalliance",
+    "plugin-alliance",
+    "plugin"
+   ]
+  },
+  {
+   "name": "Slate Digital",
+   "group": "Music software & gear",
+   "hq": "Los Angeles",
+   "why": "Plugins and Steven Slate Drums",
+   "try": [
+    "slatedigital",
+    "slate-digital",
+    "slate"
+   ]
+  },
+  {
+   "name": "Kilohearts",
+   "group": "Music software & gear",
+   "hq": "Gothenburg, Sweden",
+   "why": "Modular plugins with a bold flat look",
+   "try": [
+    "kilohearts"
+   ]
+  },
+  {
+   "name": "Baby Audio",
+   "group": "Music software & gear",
+   "hq": "Remote",
+   "why": "Small plugin brand with very designed UI",
+   "try": [
+    "babyaudio",
+    "baby-audio",
+    "baby"
+   ]
+  },
+  {
+   "name": "Polyverse Music",
+   "group": "Music software & gear",
+   "hq": "Remote",
+   "why": "Plugins co-made with Infected Mushroom, wild UI",
+   "try": [
+    "polyversemusic",
+    "polyverse-music",
+    "polyverse"
+   ]
+  },
+  {
+   "name": "Sonible",
+   "group": "Music software & gear",
+   "hq": "Graz, Austria",
+   "why": "AI-assisted mixing plugins",
+   "try": [
+    "sonible"
+   ]
+  },
+  {
+   "name": "Eventide",
+   "group": "Music software & gear",
+   "hq": "Little Falls, NJ",
+   "why": "Effects pedals and plugins",
+   "try": [
+    "eventide",
+    "eventideaudio"
+   ]
+  },
+  {
+   "name": "Antares",
+   "group": "Music software & gear",
+   "hq": "Scotts Valley, CA",
+   "why": "Auto-Tune",
+   "try": [
+    "antares",
+    "antarestech"
+   ]
+  },
+  {
+   "name": "Celemony",
+   "group": "Music software & gear",
+   "hq": "Munich",
+   "why": "Melodyne",
+   "try": [
+    "celemony"
+   ]
+  },
+  {
+   "name": "Serato",
+   "group": "Music software & gear",
+   "hq": "Auckland",
+   "why": "DJ software",
+   "try": [
+    "serato"
+   ]
+  },
+  {
+   "name": "Image-Line",
+   "group": "Music software & gear",
+   "hq": "Ghent, Belgium",
+   "why": "FL Studio",
+   "try": [
+    "imageline",
+    "image-line"
+   ]
+  },
+  {
+   "name": "Bitwig",
+   "group": "Music software & gear",
+   "hq": "Berlin",
+   "why": "Modern DAW with a strong design voice",
+   "try": [
+    "bitwig"
+   ]
+  },
+  {
+   "name": "PreSonus",
+   "group": "Music software & gear",
+   "hq": "Baton Rouge, LA",
+   "why": "Studio One and interfaces, now under Fender",
+   "try": [
+    "presonus"
+   ]
+  },
+  {
+   "name": "Steinberg",
+   "group": "Music software & gear",
+   "hq": "Hamburg",
+   "why": "Cubase and Nuendo",
+   "try": [
+    "steinberg"
+   ]
+  },
+  {
+   "name": "Avid",
+   "group": "Music software & gear",
+   "hq": "Burlington, MA",
+   "why": "Pro Tools",
+   "try": [
+    "avid",
+    "avidtechnology"
+   ],
+   "workday": [
+    {
+     "tenant": "avid",
+     "sites": [
+      "Avid"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Focusrite",
+   "group": "Music software & gear",
+   "hq": "High Wycombe, UK",
+   "why": "Scarlett interfaces and Novation synths",
+   "try": [
+    "focusrite",
+    "focusritegroup"
+   ]
+  },
+  {
+   "name": "Positive Grid",
+   "group": "Music software & gear",
+   "hq": "Taipei / Los Angeles",
+   "why": "Spark amps and BIAS amp-modeling software",
+   "try": [
+    "positivegrid",
+    "positive-grid",
+    "positive"
+   ]
+  },
+  {
+   "name": "IK Multimedia",
+   "group": "Music software & gear",
+   "hq": "Modena, Italy",
+   "why": "AmpliTube and TONEX amp modeling",
+   "try": [
+    "ikmultimedia",
+    "ik-multimedia",
+    "ik"
+   ]
+  },
+  {
+   "name": "Fractal Audio",
+   "group": "Music software & gear",
+   "hq": "New Hampshire",
+   "why": "Axe-Fx, the modeler you own",
+   "try": [
+    "fractalaudio",
+    "fractal-audio",
+    "fractal"
+   ]
+  },
+  {
+   "name": "Kemper",
+   "group": "Music software & gear",
+   "hq": "Recklinghausen, Germany",
+   "why": "Profiling amps",
+   "try": [
+    "kemper",
+    "kemperamps"
+   ]
+  },
+  {
+   "name": "Line 6",
+   "group": "Music software & gear",
+   "hq": "Calabasas, CA",
+   "why": "Helix modelers",
+   "try": [
+    "line6",
+    "line-6",
+    "line"
+   ]
+  },
+  {
+   "name": "Strymon",
+   "group": "Music software & gear",
+   "hq": "Westlake Village, CA",
+   "why": "Boutique pedals with great product design",
+   "try": [
+    "strymon"
+   ]
+  },
+  {
+   "name": "Chase Bliss",
+   "group": "Music software & gear",
+   "hq": "Minneapolis",
+   "why": "Pedals with famously designed manuals and art",
+   "try": [
+    "chasebliss",
+    "chase-bliss",
+    "chase"
+   ]
+  },
+  {
+   "name": "EarthQuaker Devices",
+   "group": "Music software & gear",
+   "hq": "Akron, OH",
+   "why": "Pedals with hand-drawn art",
+   "try": [
+    "earthquakerdevices",
+    "earthquaker-devices",
+    "earthquaker"
+   ]
+  },
+  {
+   "name": "Walrus Audio",
+   "group": "Music software & gear",
+   "hq": "Oklahoma City",
+   "why": "Pedals with illustrated enclosures, near you",
+   "try": [
+    "walrusaudio",
+    "walrus-audio",
+    "walrus"
+   ]
+  },
+  {
+   "name": "Moog",
+   "group": "Music software & gear",
+   "hq": "Asheville, NC",
+   "why": "Synth icon, now part of inMusic",
+   "try": [
+    "moog",
+    "moogmusic"
+   ]
+  },
+  {
+   "name": "Elektron",
+   "group": "Music software & gear",
+   "hq": "Gothenburg, Sweden",
+   "why": "Grooveboxes with a strict design system",
+   "try": [
+    "elektron"
+   ]
+  },
+  {
+   "name": "Korg",
+   "group": "Music software & gear",
+   "hq": "Tokyo / Melville, NY",
+   "why": "Synths and apps",
+   "try": [
+    "korg",
+    "korgusa"
+   ]
+  },
+  {
+   "name": "Roland",
+   "group": "Music software & gear",
+   "hq": "Hamamatsu / Los Angeles",
+   "why": "Synths, drum machines and V-Drums",
+   "try": [
+    "roland",
+    "rolandcorporation",
+    "rolandus"
+   ]
+  },
+  {
+   "name": "inMusic",
+   "group": "Music software & gear",
+   "hq": "Cumberland, RI",
+   "why": "Akai, Moog, Denon DJ and more",
+   "try": [
+    "inmusic",
+    "inmusicbrands"
+   ]
+  },
+  {
+   "name": "Reverb",
+   "group": "Music software & gear",
+   "hq": "Chicago",
+   "why": "Gear marketplace, product design team",
+   "try": [
+    "reverb",
+    "reverbcom",
+    "reverb-com"
+   ]
+  },
+  {
+   "name": "Sweetwater",
+   "group": "Music software & gear",
+   "hq": "Fort Wayne, IN",
+   "why": "Gear retailer with a big creative team",
+   "try": [
+    "sweetwater",
+    "sweetwatersound"
+   ]
+  },
+  {
+   "name": "Sunhouse",
+   "group": "Drums & instruments",
+   "hq": "New York",
+   "why": "Sensory Percussion drum triggers",
+   "aliases": [
+    "Sensory Percussion"
+   ],
+   "try": [
+    "sunhouse",
+    "sunhousetech",
+    "sensorypercussion"
+   ]
+  },
+  {
+   "name": "Musora",
+   "group": "Drums & instruments",
+   "hq": "Vancouver",
+   "why": "Drumeo, the drum lesson platform",
+   "aliases": [
+    "Drumeo"
+   ],
+   "try": [
+    "musora",
+    "drumeo"
+   ]
+  },
+  {
+   "name": "GetGood Drums",
+   "group": "Drums & instruments",
+   "hq": "Remote",
+   "why": "Metal drum libraries made by players",
+   "try": [
+    "getgooddrums",
+    "getgood-drums",
+    "getgood",
+    "ggd"
+   ]
+  },
+  {
+   "name": "Zildjian",
+   "group": "Drums & instruments",
+   "hq": "Norwell, MA",
+   "why": "Cymbals with a 400-year-old brand",
+   "try": [
+    "zildjian",
+    "zildjiancompany"
+   ]
+  },
+  {
+   "name": "Sabian",
+   "group": "Drums & instruments",
+   "hq": "Meductic, Canada",
+   "why": "Cymbals",
+   "try": [
+    "sabian"
+   ]
+  },
+  {
+   "name": "Vic Firth",
+   "group": "Drums & instruments",
+   "hq": "Norwell, MA",
+   "why": "Sticks, part of Zildjian",
+   "try": [
+    "vicfirth",
+    "vic-firth",
+    "vic"
+   ]
+  },
+  {
+   "name": "Pearl Drums",
+   "group": "Drums & instruments",
+   "hq": "Nashville",
+   "why": "Drums",
+   "try": [
+    "pearldrums",
+    "pearl-drums",
+    "pearl"
+   ]
+  },
+  {
+   "name": "Drum Workshop",
+   "group": "Drums & instruments",
+   "hq": "Oxnard, CA",
+   "why": "DW drums, now under Roland",
+   "aliases": [
+    "DW Drums",
+    "DW"
+   ],
+   "try": [
+    "drumworkshop",
+    "drum-workshop",
+    "drum",
+    "dwdrums"
+   ]
+  },
+  {
+   "name": "D'Addario",
+   "group": "Drums & instruments",
+   "hq": "Farmingdale, NY",
+   "why": "Evans, Promark and strings",
+   "try": [
+    "daddario"
+   ],
+   "workday": [
+    {
+     "tenant": "daddario",
+     "sites": [
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fender",
+   "group": "Drums & instruments",
+   "hq": "Scottsdale, AZ",
+   "why": "Fender Play and Tone apps",
+   "pattern": "Occasional, senior",
+   "try": [
+    "fender",
+    "fendermusicalinstruments",
+    "fendermusical"
+   ],
+   "workday": [
+    {
+     "tenant": "fender",
+     "sites": [
+      "External",
+      "Fender"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gibson",
+   "group": "Drums & instruments",
+   "hq": "Nashville",
+   "why": "Guitars, plus Gibson App and Epiphone",
+   "try": [
+    "gibson",
+    "gibsonbrands"
+   ],
+   "workday": [
+    {
+     "tenant": "gibson",
+     "sites": [
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Taylor Guitars",
+   "group": "Drums & instruments",
+   "hq": "El Cajon, CA",
+   "why": "Digital designer role requires guitar playing",
+   "pattern": "Occasional",
+   "try": [
+    "taylorguitars",
+    "taylor-guitars",
+    "taylor"
+   ]
+  },
+  {
+   "name": "Ernie Ball",
+   "group": "Drums & instruments",
+   "hq": "San Luis Obispo, CA",
+   "why": "Strings and Music Man guitars",
+   "try": [
+    "ernieball",
+    "ernie-ball",
+    "ernie"
+   ]
+  },
+  {
+   "name": "PRS Guitars",
+   "group": "Drums & instruments",
+   "hq": "Stevensville, MD",
+   "why": "Guitars",
+   "try": [
+    "prsguitars",
+    "prs-guitars",
+    "prs"
+   ]
+  },
+  {
+   "name": "Spotify",
+   "group": "Music platforms & AI audio",
+   "hq": "Stockholm / New York",
+   "why": "Music at scale",
+   "pattern": "Frequent, internships yearly",
+   "board": {
+    "ats": "lever",
+    "token": "spotify"
+   }
+  },
+  {
+   "name": "SoundCloud",
+   "group": "Music platforms & AI audio",
+   "hq": "Berlin / New York",
+   "why": "Underground and creator music culture",
+   "pattern": "Frequent",
+   "try": [
+    "soundcloud"
+   ]
+  },
+  {
+   "name": "Suno",
+   "group": "Music platforms & AI audio",
+   "hq": "Cambridge, MA",
+   "why": "AI music generation",
+   "pattern": "Frequent, senior",
+   "try": [
+    "suno"
+   ]
+  },
+  {
+   "name": "ElevenLabs",
+   "group": "Music platforms & AI audio",
+   "hq": "New York / London",
+   "why": "AI audio with a creative studio",
+   "pattern": "Occasional",
+   "try": [
+    "elevenlabs"
+   ]
+  },
+  {
+   "name": "Moises",
+   "group": "Music platforms & AI audio",
+   "hq": "Salt Lake City",
+   "why": "AI tools for musicians",
+   "pattern": "Occasional, senior",
+   "try": [
+    "moises",
+    "moisesai",
+    "moises-ai"
+   ]
+  },
+  {
+   "name": "Bandcamp",
+   "group": "Music platforms & AI audio",
+   "hq": "Oakland",
+   "why": "Artist-first music store",
+   "pattern": "Rare",
+   "try": [
+    "bandcamp"
+   ]
+  },
+  {
+   "name": "Epidemic Sound",
+   "group": "Music platforms & AI audio",
+   "hq": "Stockholm",
+   "why": "Music licensing for creators",
+   "try": [
+    "epidemicsound",
+    "epidemic-sound",
+    "epidemic"
+   ]
+  },
+  {
+   "name": "Artlist",
+   "group": "Music platforms & AI audio",
+   "hq": "Tel Aviv / New York",
+   "why": "Music and footage for creators",
+   "try": [
+    "artlist"
+   ]
+  },
+  {
+   "name": "Musixmatch",
+   "group": "Music platforms & AI audio",
+   "hq": "Bologna",
+   "why": "Lyrics platform",
+   "try": [
+    "musixmatch"
+   ]
+  },
+  {
+   "name": "TIDAL",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "Hi-fi streaming, part of Block",
+   "aliases": [
+    "Tidal"
+   ],
+   "try": [
+    "tidal",
+    "tidalmusic"
+   ]
+  },
+  {
+   "name": "Audiomack",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "Streaming built around hip-hop and new artists",
+   "try": [
+    "audiomack"
+   ]
+  },
+  {
+   "name": "DistroKid",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "Music distribution for independent artists",
+   "try": [
+    "distrokid"
+   ]
+  },
+  {
+   "name": "LANDR",
+   "group": "Music platforms & AI audio",
+   "hq": "Montreal",
+   "why": "Mastering and tools for musicians",
+   "try": [
+    "landr"
+   ]
+  },
+  {
+   "name": "UnitedMasters",
+   "group": "Music platforms & AI audio",
+   "hq": "Brooklyn",
+   "why": "Distribution and brand deals for artists",
+   "try": [
+    "unitedmasters"
+   ]
+  },
+  {
+   "name": "Bandsintown",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "Concert discovery",
+   "try": [
+    "bandsintown"
+   ]
+  },
+  {
+   "name": "BandLab",
+   "group": "Music platforms & AI audio",
+   "hq": "Singapore / New York",
+   "why": "Free DAW and social music app",
+   "try": [
+    "bandlab",
+    "bandlabtechnologies"
+   ]
+  },
+  {
+   "name": "Ultimate Guitar",
+   "group": "Music platforms & AI audio",
+   "hq": "Remote",
+   "why": "Tabs and the Tonebridge app",
+   "try": [
+    "ultimateguitar",
+    "ultimate-guitar",
+    "ultimate"
+   ]
+  },
+  {
+   "name": "Genius",
+   "group": "Music platforms & AI audio",
+   "hq": "Brooklyn",
+   "why": "Lyrics and music media",
+   "try": [
+    "genius",
+    "geniusmedia"
+   ]
+  },
+  {
+   "name": "Patreon",
+   "group": "Music platforms & AI audio",
+   "hq": "San Francisco",
+   "why": "Creator memberships, big with musicians",
+   "try": [
+    "patreon"
+   ]
+  },
+  {
+   "name": "Sonos",
+   "group": "Music platforms & AI audio",
+   "hq": "Santa Barbara",
+   "why": "Speakers and software design team",
+   "try": [
+    "sonos"
+   ],
+   "workday": [
+    {
+     "tenant": "sonos",
+     "sites": [
+      "Sonos"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SiriusXM",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "Pandora and SiriusXM apps",
+   "try": [
+    "siriusxm",
+    "siriusxmradio"
+   ],
+   "workday": [
+    {
+     "tenant": "siriusxm",
+     "sites": [
+      "SiriusXM"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Udio",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "AI music generation",
+   "try": [
+    "udio"
+   ]
+  },
+  {
+   "name": "Kobalt",
+   "group": "Music platforms & AI audio",
+   "hq": "London / New York",
+   "why": "Music publishing tech",
+   "try": [
+    "kobalt",
+    "kobaltmusic"
+   ]
+  },
+  {
+   "name": "Sofar Sounds",
+   "group": "Music platforms & AI audio",
+   "hq": "London / New York",
+   "why": "Secret shows in small spaces",
+   "try": [
+    "sofarsounds",
+    "sofar-sounds",
+    "sofar"
+   ]
+  },
+  {
+   "name": "Twitch",
+   "group": "Music platforms & AI audio",
+   "hq": "San Francisco",
+   "why": "Live streaming, big music and gaming scene",
+   "try": [
+    "twitch",
+    "twitchinteractive"
+   ]
+  },
+  {
+   "name": "Universal Music Group",
+   "group": "Labels, merch & live music",
+   "hq": "Santa Monica",
+   "why": "Biggest label group, big creative teams",
+   "aliases": [
+    "Universal Music",
+    "UMG"
+   ],
+   "try": [
+    "universalmusicgroup",
+    "universal-music-group",
+    "universal",
+    "umusic",
+    "universalmusic"
+   ],
+   "workday": [
+    {
+     "tenant": "umusic",
+     "sites": [
+      "UMGUS",
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Warner Music Group",
+   "group": "Labels, merch & live music",
+   "hq": "New York",
+   "why": "Atlantic, Roadrunner and more",
+   "aliases": [
+    "Warner Music",
+    "WMG"
+   ],
+   "try": [
+    "warnermusicgroup",
+    "warner-music-group",
+    "warner",
+    "wmg",
+    "warnermusic"
+   ],
+   "workday": [
+    {
+     "tenant": "wmg",
+     "sites": [
+      "WMGUS",
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sony Music",
+   "group": "Labels, merch & live music",
+   "hq": "New York",
+   "why": "Columbia, Epic, RCA",
+   "try": [
+    "sonymusic",
+    "sony-music",
+    "sony"
+   ],
+   "workday": [
+    {
+     "tenant": "sonymusic",
+     "sites": [
+      "SonyMusic",
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Live Nation",
+   "group": "Labels, merch & live music",
+   "hq": "Beverly Hills",
+   "why": "Concerts and Ticketmaster",
+   "try": [
+    "livenation",
+    "live-nation",
+    "live",
+    "livenationentertainment"
+   ],
+   "workday": [
+    {
+     "tenant": "livenation",
+     "sites": [
+      "LNExternalSite"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DICE",
+   "group": "Labels, merch & live music",
+   "hq": "London / New York",
+   "why": "Ticketing app with a strong brand",
+   "try": [
+    "dice",
+    "dicefm"
+   ]
+  },
+  {
+   "name": "Sumerian Records",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Metalcore and prog label",
+   "try": [
+    "sumerianrecords",
+    "sumerian-records",
+    "sumerian"
+   ]
+  },
+  {
+   "name": "Fearless Records",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Post-hardcore label, now under Concord",
+   "try": [
+    "fearlessrecords",
+    "fearless-records",
+    "fearless"
+   ]
+  },
+  {
+   "name": "Rise Records",
+   "group": "Labels, merch & live music",
+   "hq": "Portland",
+   "why": "Metalcore label, now under BMG",
+   "try": [
+    "riserecords",
+    "rise-records",
+    "rise"
+   ]
+  },
+  {
+   "name": "Pure Noise Records",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Punk and metalcore label",
+   "try": [
+    "purenoiserecords",
+    "pure-noise-records",
+    "pure",
+    "purenoise"
+   ]
+  },
+  {
+   "name": "Epitaph Records",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Punk label with a heavy roster",
+   "try": [
+    "epitaphrecords",
+    "epitaph-records",
+    "epitaph"
+   ]
+  },
+  {
+   "name": "UNFD",
+   "group": "Labels, merch & live music",
+   "hq": "Melbourne",
+   "why": "Heavy label with a strong visual identity",
+   "try": [
+    "unfd"
+   ]
+  },
+  {
+   "name": "SharpTone Records",
+   "group": "Labels, merch & live music",
+   "hq": "Nashville",
+   "why": "Metalcore label under Nuclear Blast",
+   "try": [
+    "sharptonerecords",
+    "sharptone-records",
+    "sharptone"
+   ]
+  },
+  {
+   "name": "Nuclear Blast",
+   "group": "Labels, merch & live music",
+   "hq": "Donzdorf, Germany",
+   "why": "Metal label",
+   "try": [
+    "nuclearblast",
+    "nuclear-blast",
+    "nuclear"
+   ]
+  },
+  {
+   "name": "Metal Blade Records",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Metal label",
+   "try": [
+    "metalbladerecords",
+    "metal-blade-records",
+    "metal",
+    "metalblade"
+   ]
+  },
+  {
+   "name": "Century Media",
+   "group": "Labels, merch & live music",
+   "hq": "Dortmund / Los Angeles",
+   "why": "Metal label under Sony",
+   "try": [
+    "centurymedia",
+    "century-media",
+    "century"
+   ]
+  },
+  {
+   "name": "Relapse Records",
+   "group": "Labels, merch & live music",
+   "hq": "Philadelphia",
+   "why": "Extreme music label with cult artwork",
+   "try": [
+    "relapserecords",
+    "relapse-records",
+    "relapse"
+   ]
+  },
+  {
+   "name": "Sacred Bones Records",
+   "group": "Labels, merch & live music",
+   "hq": "Brooklyn",
+   "why": "Label with the most consistent visual identity in indie music",
+   "try": [
+    "sacredbonesrecords",
+    "sacred-bones-records",
+    "sacred",
+    "sacredbones"
+   ]
+  },
+  {
+   "name": "Concord",
+   "group": "Labels, merch & live music",
+   "hq": "Nashville",
+   "why": "Label group that owns Fearless and more",
+   "try": [
+    "concord",
+    "concordmusic"
+   ]
+  },
+  {
+   "name": "BMG",
+   "group": "Labels, merch & live music",
+   "hq": "Berlin / New York",
+   "why": "Label and publisher that owns Rise",
+   "try": [
+    "bmg",
+    "bmgrights"
+   ]
+  },
+  {
+   "name": "Kings Road Merch",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Band merch design and fulfillment",
+   "try": [
+    "kingsroadmerch",
+    "kings-road-merch",
+    "kings"
+   ]
+  },
+  {
+   "name": "Cinder Block",
+   "group": "Labels, merch & live music",
+   "hq": "Fort Worth / Los Angeles",
+   "why": "Band merch for heavy music",
+   "try": [
+    "cinderblock",
+    "cinder-block",
+    "cinder"
+   ]
+  },
+  {
+   "name": "Waxwork Records",
+   "group": "Labels, merch & live music",
+   "hq": "Michigan",
+   "why": "Horror soundtrack vinyl, your two passions",
+   "try": [
+    "waxworkrecords",
+    "waxwork-records",
+    "waxwork"
+   ]
+  },
+  {
+   "name": "Mondo",
+   "group": "Labels, merch & live music",
+   "hq": "Austin",
+   "why": "Horror posters and soundtrack vinyl",
+   "aliases": [
+    "Mondo Tees"
+   ],
+   "try": [
+    "mondo",
+    "mondotees"
+   ]
+  },
+  {
+   "name": "Riot Games",
+   "group": "Games",
+   "hq": "Los Angeles",
+   "why": "Game UI plus a big motion team",
+   "pattern": "Internships open each fall",
+   "aliases": [
+    "Riot"
+   ],
+   "try": [
+    "riotgames",
+    "riot-games",
+    "riot"
+   ]
+  },
+  {
+   "name": "Epic Games",
+   "group": "Games",
+   "hq": "Cary, NC",
+   "why": "Fortnite and Unreal; Harmonix makes music games here",
+   "pattern": "Occasional",
+   "aliases": [
+    "Epic"
+   ],
+   "try": [
+    "epicgames",
+    "epic-games",
+    "epic"
+   ]
+  },
+  {
+   "name": "Discord",
+   "group": "Games",
+   "hq": "San Francisco",
+   "why": "Gaming and community culture",
+   "pattern": "Frequent",
+   "board": {
+    "ats": "greenhouse",
+    "token": "discord"
+   }
+  },
+  {
+   "name": "Blizzard Entertainment",
+   "group": "Games",
+   "hq": "Irvine, CA",
+   "why": "Diablo, Overwatch and WoW",
+   "aliases": [
+    "Blizzard",
+    "Activision Blizzard"
+   ],
+   "try": [
+    "blizzardentertainment",
+    "blizzard-entertainment",
+    "blizzard"
+   ],
+   "workday": [
+    {
+     "tenant": "activision",
+     "sites": [
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bethesda Softworks",
+   "group": "Games",
+   "hq": "Rockville, MD",
+   "why": "Fallout, Elder Scrolls, Doom",
+   "aliases": [
+    "Bethesda",
+    "ZeniMax",
+    "ZeniMax Media"
+   ],
+   "try": [
+    "bethesdasoftworks",
+    "bethesda-softworks",
+    "bethesda",
+    "zenimax"
+   ],
+   "workday": [
+    {
+     "tenant": "zenimax",
+     "sites": [
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "id Software",
+   "group": "Games",
+   "hq": "Richardson, TX",
+   "why": "Doom, the most metal game studio there is",
+   "try": [
+    "idsoftware",
+    "id-software",
+    "id"
+   ]
+  },
+  {
+   "name": "Arkane Studios",
+   "group": "Games",
+   "hq": "Lyon / Austin",
+   "why": "Dishonored, immersive sims",
+   "try": [
+    "arkanestudios",
+    "arkane-studios",
+    "arkane"
+   ]
+  },
+  {
+   "name": "Bungie",
+   "group": "Games",
+   "hq": "Bellevue, WA",
+   "why": "Destiny and Marathon, known for its UI and graphic design",
+   "try": [
+    "bungie"
+   ]
+  },
+  {
+   "name": "Valve",
+   "group": "Games",
+   "hq": "Bellevue, WA",
+   "why": "Steam and Half-Life",
+   "try": [
+    "valve",
+    "valvesoftware"
+   ]
+  },
+  {
+   "name": "Naughty Dog",
+   "group": "Games",
+   "hq": "Santa Monica",
+   "why": "The Last of Us",
+   "try": [
+    "naughtydog",
+    "naughty-dog",
+    "naughty"
+   ]
+  },
+  {
+   "name": "Insomniac Games",
+   "group": "Games",
+   "hq": "Burbank",
+   "why": "Spider-Man and Ratchet",
+   "try": [
+    "insomniacgames",
+    "insomniac-games",
+    "insomniac"
+   ]
+  },
+  {
+   "name": "Santa Monica Studio",
+   "group": "Games",
+   "hq": "Los Angeles",
+   "why": "God of War",
+   "try": [
+    "santamonicastudio",
+    "santa-monica-studio",
+    "santa"
+   ]
+  },
+  {
+   "name": "Sony Interactive Entertainment",
+   "group": "Games",
+   "hq": "San Mateo",
+   "why": "PlayStation, home of many studios",
+   "aliases": [
+    "PlayStation",
+    "Sony Interactive"
+   ],
+   "try": [
+    "sonyinteractiveentertainment",
+    "sony-interactive-entertainment",
+    "sony",
+    "sonyinteractiveentertainmentglobal",
+    "sie"
+   ]
+  },
+  {
+   "name": "Sucker Punch Productions",
+   "group": "Games",
+   "hq": "Bellevue, WA",
+   "why": "Ghost of Tsushima and Ghost of Yōtei",
+   "try": [
+    "suckerpunchproductions",
+    "sucker-punch-productions",
+    "sucker",
+    "suckerpunch"
+   ]
+  },
+  {
+   "name": "Nintendo of America",
+   "group": "Games",
+   "hq": "Redmond, WA",
+   "why": "Nintendo",
+   "try": [
+    "nintendoofamerica",
+    "nintendo-of-america",
+    "nintendo"
+   ],
+   "workday": [
+    {
+     "tenant": "nintendo",
+     "sites": [
+      "NOA"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Xbox",
+   "group": "Games",
+   "hq": "Redmond, WA",
+   "why": "Xbox and Microsoft's studios",
+   "try": [
+    "xbox"
+   ]
+  },
+  {
+   "name": "Halo Studios",
+   "group": "Games",
+   "hq": "Redmond, WA",
+   "why": "Halo",
+   "try": [
+    "halostudios",
+    "halo-studios",
+    "halo"
+   ]
+  },
+  {
+   "name": "Respawn Entertainment",
+   "group": "Games",
+   "hq": "Los Angeles",
+   "why": "Apex Legends",
+   "try": [
+    "respawnentertainment",
+    "respawn-entertainment",
+    "respawn"
+   ]
+  },
+  {
+   "name": "Electronic Arts",
+   "group": "Games",
+   "hq": "Redwood City",
+   "why": "EA, Maxis and Motive",
+   "aliases": [
+    "EA"
+   ],
+   "try": [
+    "electronicarts",
+    "electronic-arts",
+    "electronic",
+    "ea"
+   ],
+   "workday": [
+    {
+     "tenant": "ea",
+     "sites": [
+      "EA_External",
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ubisoft",
+   "group": "Games",
+   "hq": "Paris / Montreal",
+   "why": "Assassin's Creed, Rainbow Six",
+   "try": [
+    "ubisoft",
+    "ubisoft2"
+   ]
+  },
+  {
+   "name": "Rockstar Games",
+   "group": "Games",
+   "hq": "New York",
+   "why": "GTA",
+   "try": [
+    "rockstargames",
+    "rockstar-games",
+    "rockstar"
+   ]
+  },
+  {
+   "name": "Roblox",
+   "group": "Games",
+   "hq": "San Mateo",
+   "why": "Platform with a lot of UI and creator tools",
+   "try": [
+    "roblox"
+   ]
+  },
+  {
+   "name": "Unity",
+   "group": "Games",
+   "hq": "San Francisco",
+   "why": "Game engine with a big design team",
+   "try": [
+    "unity",
+    "unity3d",
+    "unitytechnologies"
+   ]
+  },
+  {
+   "name": "Supercell",
+   "group": "Games",
+   "hq": "Helsinki",
+   "why": "Clash and Brawl Stars, famous for art",
+   "try": [
+    "supercell"
+   ]
+  },
+  {
+   "name": "Devolver Digital",
+   "group": "Games",
+   "hq": "Austin",
+   "why": "Indie publisher with the best marketing in games",
+   "try": [
+    "devolverdigital",
+    "devolver-digital",
+    "devolver"
+   ]
+  },
+  {
+   "name": "Annapurna Interactive",
+   "group": "Games",
+   "hq": "Los Angeles",
+   "why": "Art-house indie games",
+   "try": [
+    "annapurnainteractive",
+    "annapurna-interactive",
+    "annapurna"
+   ]
+  },
+  {
+   "name": "Raw Fury",
+   "group": "Games",
+   "hq": "Stockholm",
+   "why": "Indie publisher with strong art direction",
+   "try": [
+    "rawfury",
+    "raw-fury",
+    "raw"
+   ]
+  },
+  {
+   "name": "thatgamecompany",
+   "group": "Games",
+   "hq": "Santa Monica",
+   "why": "Journey and Sky",
+   "try": [
+    "thatgamecompany"
+   ]
+  },
+  {
+   "name": "Supergiant Games",
+   "group": "Games",
+   "hq": "San Francisco",
+   "why": "Hades, the gold standard for game UI and art",
+   "try": [
+    "supergiantgames",
+    "supergiant-games",
+    "supergiant"
+   ]
+  },
+  {
+   "name": "Double Fine",
+   "group": "Games",
+   "hq": "San Francisco",
+   "why": "Psychonauts",
+   "try": [
+    "doublefine",
+    "double-fine",
+    "double"
+   ]
+  },
+  {
+   "name": "Obsidian Entertainment",
+   "group": "Games",
+   "hq": "Irvine, CA",
+   "why": "Fallout New Vegas, Avowed",
+   "try": [
+    "obsidianentertainment",
+    "obsidian-entertainment",
+    "obsidian"
+   ]
+  },
+  {
+   "name": "Behaviour Interactive",
+   "group": "Games",
+   "hq": "Montreal",
+   "why": "Dead by Daylight, horror",
+   "try": [
+    "behaviourinteractive",
+    "behaviour-interactive",
+    "behaviour"
+   ]
+  },
+  {
+   "name": "Red Barrels",
+   "group": "Games",
+   "hq": "Montreal",
+   "why": "Outlast, horror",
+   "try": [
+    "redbarrels",
+    "red-barrels",
+    "red"
+   ]
+  },
+  {
+   "name": "Supermassive Games",
+   "group": "Games",
+   "hq": "Guildford, UK",
+   "why": "Until Dawn, horror",
+   "try": [
+    "supermassivegames",
+    "supermassive-games",
+    "supermassive"
+   ]
+  },
+  {
+   "name": "Bloober Team",
+   "group": "Games",
+   "hq": "Kraków",
+   "why": "Silent Hill 2 remake, horror",
+   "try": [
+    "blooberteam",
+    "bloober-team",
+    "bloober"
+   ]
+  },
+  {
+   "name": "Remedy Entertainment",
+   "group": "Games",
+   "hq": "Espoo, Finland",
+   "why": "Alan Wake and Control, horror and design",
+   "try": [
+    "remedyentertainment",
+    "remedy-entertainment",
+    "remedy"
+   ]
+  },
+  {
+   "name": "Frictional Games",
+   "group": "Games",
+   "hq": "Helsingborg, Sweden",
+   "why": "Amnesia and SOMA, horror",
+   "try": [
+    "frictionalgames",
+    "frictional-games",
+    "frictional"
+   ]
+  },
+  {
+   "name": "CD Projekt Red",
+   "group": "Games",
+   "hq": "Warsaw",
+   "why": "Cyberpunk and The Witcher",
+   "aliases": [
+    "CD PROJEKT RED",
+    "CD Projekt"
+   ],
+   "try": [
+    "cdprojektred",
+    "cd-projekt-red",
+    "cd",
+    "cdprojekt"
+   ]
+  },
+  {
+   "name": "Hello Games",
+   "group": "Games",
+   "hq": "Guildford, UK",
+   "why": "No Man's Sky",
+   "try": [
+    "hellogames",
+    "hello-games",
+    "hello"
+   ]
+  },
+  {
+   "name": "Mojang Studios",
+   "group": "Games",
+   "hq": "Stockholm",
+   "why": "Minecraft",
+   "try": [
+    "mojangstudios",
+    "mojang-studios",
+    "mojang"
+   ]
+  },
+  {
+   "name": "Niantic",
+   "group": "Games",
+   "hq": "San Francisco",
+   "why": "Pokémon GO",
+   "try": [
+    "niantic",
+    "nianticlabs"
+   ]
+  },
+  {
+   "name": "Scopely",
+   "group": "Games",
+   "hq": "Culver City",
+   "why": "Monopoly Go and Pokémon GO",
+   "try": [
+    "scopely"
+   ]
+  },
+  {
+   "name": "Gearbox Software",
+   "group": "Games",
+   "hq": "Frisco, TX",
+   "why": "Borderlands",
+   "try": [
+    "gearboxsoftware",
+    "gearbox-software",
+    "gearbox"
+   ]
+  },
+  {
+   "name": "Crystal Dynamics",
+   "group": "Games",
+   "hq": "San Mateo",
+   "why": "Tomb Raider",
+   "try": [
+    "crystaldynamics",
+    "crystal-dynamics",
+    "crystal"
+   ]
+  },
+  {
+   "name": "Turtle Rock Studios",
+   "group": "Games",
+   "hq": "Lake Forest, CA",
+   "why": "Left 4 Dead and Back 4 Blood",
+   "try": [
+    "turtlerockstudios",
+    "turtle-rock-studios",
+    "turtle"
+   ]
+  },
+  {
+   "name": "Hi-Rez Studios",
+   "group": "Games",
+   "hq": "Atlanta",
+   "why": "Smite",
+   "try": [
+    "hirezstudios",
+    "hirez-studios",
+    "hirez"
+   ]
+  },
+  {
+   "name": "Cloud Imperium Games",
+   "group": "Games",
+   "hq": "Los Angeles / Manchester",
+   "why": "Star Citizen, very heavy UI work",
+   "try": [
+    "cloudimperiumgames",
+    "cloud-imperium-games",
+    "cloud"
+   ]
+  },
+  {
+   "name": "Wizards of the Coast",
+   "group": "Games",
+   "hq": "Renton, WA",
+   "why": "Magic and D&D, huge graphic design team",
+   "try": [
+    "wizardsofthecoast",
+    "wizards-of-the-coast",
+    "wizards"
+   ]
+  },
+  {
+   "name": "Bandai Namco",
+   "group": "Games",
+   "hq": "Irvine, CA",
+   "why": "Tekken and Elden Ring publishing",
+   "try": [
+    "bandainamco",
+    "bandai-namco",
+    "bandai",
+    "bandainamcoentertainmentamerica"
+   ]
+  },
+  {
+   "name": "Square Enix",
+   "group": "Games",
+   "hq": "Los Angeles / Tokyo",
+   "why": "Final Fantasy",
+   "try": [
+    "squareenix",
+    "square-enix",
+    "square"
+   ]
+  },
+  {
+   "name": "Capcom",
+   "group": "Games",
+   "hq": "San Francisco / Osaka",
+   "why": "Resident Evil, horror",
+   "try": [
+    "capcom"
+   ]
+  },
+  {
+   "name": "Konami",
+   "group": "Games",
+   "hq": "Tokyo / El Segundo",
+   "why": "Silent Hill, horror",
+   "try": [
+    "konami"
+   ]
+  },
+  {
+   "name": "Beat Games",
+   "group": "Games",
+   "hq": "Prague",
+   "why": "Beat Saber, a music game",
+   "try": [
+    "beatgames",
+    "beat-games",
+    "beat"
+   ]
+  },
+  {
+   "name": "Harmonix",
+   "group": "Games",
+   "hq": "Boston",
+   "why": "Rock Band and Fortnite Festival",
+   "try": [
+    "harmonix"
+   ]
+  },
+  {
+   "name": "Figma",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "The design tool itself",
+   "pattern": "Yearly, opens in fall",
+   "careers": "https://www.figma.com/careers/early-career/",
+   "board": {
+    "ats": "greenhouse",
+    "token": "figma"
+   }
+  },
+  {
+   "name": "Rive",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "Interactive motion design tool, mostly remote",
+   "pattern": "Occasional",
+   "careers": "https://rive.app/careers",
+   "try": [
+    "rive",
+    "rive-app",
+    "riveapp"
+   ]
+  },
+  {
+   "name": "Runway",
+   "group": "Creative tools & AI",
+   "hq": "New York",
+   "why": "AI video and motion",
+   "pattern": "Frequent, senior",
+   "try": [
+    "runway",
+    "runwayml"
+   ]
+  },
+  {
+   "name": "Adobe",
+   "group": "Creative tools & AI",
+   "hq": "San Jose",
+   "why": "Photoshop, After Effects and Firefly",
+   "try": [
+    "adobe"
+   ],
+   "workday": [
+    {
+     "tenant": "adobe",
+     "sites": [
+      "external_experienced",
+      "external_university"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Framer",
+   "group": "Creative tools & AI",
+   "hq": "Amsterdam",
+   "why": "Website builder for designers",
+   "try": [
+    "framer"
+   ]
+  },
+  {
+   "name": "Webflow",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "Visual web development",
+   "try": [
+    "webflow"
+   ]
+  },
+  {
+   "name": "Spline",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "3D design in the browser",
+   "try": [
+    "spline",
+    "splinetool"
+   ]
+  },
+  {
+   "name": "Canva",
+   "group": "Creative tools & AI",
+   "hq": "Sydney / Austin",
+   "why": "Design for everyone, big brand team",
+   "try": [
+    "canva"
+   ]
+  },
+  {
+   "name": "Procreate",
+   "group": "Creative tools & AI",
+   "hq": "Hobart, Australia",
+   "why": "Drawing app with a cult following",
+   "aliases": [
+    "Savage Interactive"
+   ],
+   "try": [
+    "procreate",
+    "savageinteractive"
+   ]
+  },
+  {
+   "name": "Linear",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "The most design-led productivity tool",
+   "try": [
+    "linear"
+   ]
+  },
+  {
+   "name": "The Browser Company",
+   "group": "Creative tools & AI",
+   "hq": "New York",
+   "why": "Arc and Dia, very playful product design",
+   "try": [
+    "thebrowsercompany",
+    "the-browser-company",
+    "the"
+   ]
+  },
+  {
+   "name": "Pitch",
+   "group": "Creative tools & AI",
+   "hq": "Berlin",
+   "why": "Presentation tool with great craft",
+   "try": [
+    "pitch"
+   ]
+  },
+  {
+   "name": "Miro",
+   "group": "Creative tools & AI",
+   "hq": "Amsterdam / San Francisco",
+   "why": "Whiteboard tool",
+   "try": [
+    "miro"
+   ]
+  },
+  {
+   "name": "Notion",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "Workspace with a strong illustration style",
+   "try": [
+    "notion"
+   ]
+  },
+  {
+   "name": "Vercel",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "Web platform with a sharp design team",
+   "try": [
+    "vercel"
+   ]
+  },
+  {
+   "name": "Cosmos",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "Visual inspiration app for designers",
+   "try": [
+    "cosmos",
+    "cosmos-so"
+   ]
+  },
+  {
+   "name": "Are.na",
+   "group": "Creative tools & AI",
+   "hq": "New York",
+   "why": "Research and moodboard tool beloved by designers",
+   "try": [
+    "arena"
+   ]
+  },
+  {
+   "name": "Pinterest",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "Visual discovery",
+   "try": [
+    "pinterest"
+   ]
+  },
+  {
+   "name": "Squarespace",
+   "group": "Creative tools & AI",
+   "hq": "New York",
+   "why": "Website builder with a strong brand",
+   "try": [
+    "squarespace"
+   ]
+  },
+  {
+   "name": "Maxon",
+   "group": "Creative tools & AI",
+   "hq": "Bad Homburg / Los Angeles",
+   "why": "Cinema 4D and Redshift",
+   "try": [
+    "maxon",
+    "maxoncomputer"
+   ]
+  },
+  {
+   "name": "SideFX",
+   "group": "Creative tools & AI",
+   "hq": "Toronto",
+   "why": "Houdini",
+   "try": [
+    "sidefx"
+   ]
+  },
+  {
+   "name": "Midjourney",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "AI image generation",
+   "try": [
+    "midjourney"
+   ]
+  },
+  {
+   "name": "Pika",
+   "group": "Creative tools & AI",
+   "hq": "Palo Alto",
+   "why": "AI video",
+   "try": [
+    "pika",
+    "pikalabs"
+   ]
+  },
+  {
+   "name": "Luma AI",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "AI 3D and video",
+   "try": [
+    "lumaai",
+    "luma-ai",
+    "luma",
+    "lumalabs"
+   ]
+  },
+  {
+   "name": "Krea",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "AI creative tool with real-time generation",
+   "try": [
+    "krea",
+    "krea-ai"
+   ]
+  },
+  {
+   "name": "Ideogram",
+   "group": "Creative tools & AI",
+   "hq": "Toronto",
+   "why": "AI image generation with strong typography",
+   "try": [
+    "ideogram"
+   ]
+  },
+  {
+   "name": "Vizcom",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "AI sketch-to-render for product designers",
+   "try": [
+    "vizcom"
+   ]
+  },
+  {
+   "name": "Jitter",
+   "group": "Creative tools & AI",
+   "hq": "Paris",
+   "why": "Motion design tool for UI",
+   "try": [
+    "jitter",
+    "jitter-video"
+   ]
+  },
+  {
+   "name": "LottieFiles",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "Lottie animations for apps and web",
+   "try": [
+    "lottiefiles"
+   ]
+  },
+  {
+   "name": "Duolingo",
+   "group": "Creative tools & AI",
+   "hq": "Pittsburgh",
+   "why": "Product and brand design known for its character work",
+   "board": {
+    "ats": "greenhouse",
+    "token": "duolingo"
+   }
+  },
+  {
+   "name": "Panic",
+   "group": "Creative tools & AI",
+   "hq": "Portland",
+   "why": "Playdate and Nova, the most charming design in tech",
+   "try": [
+    "panic",
+    "panicinc"
+   ]
+  },
+  {
+   "name": "Analogue",
+   "group": "Creative tools & AI",
+   "hq": "Seattle",
+   "why": "Premium retro game hardware",
+   "try": [
+    "analogue"
+   ]
+  },
+  {
+   "name": "Nothing",
+   "group": "Creative tools & AI",
+   "hq": "London",
+   "why": "Phones and audio with a bold design language",
+   "aliases": [
+    "Nothing Technology"
+   ],
+   "try": [
+    "nothing",
+    "nothingtechnology"
+   ]
+  },
+  {
+   "name": "Elgato",
+   "group": "Creative tools & AI",
+   "hq": "Munich / Fremont",
+   "why": "Stream Deck and creator gear, part of Corsair",
+   "aliases": [
+    "Corsair"
+   ],
+   "try": [
+    "elgato",
+    "corsair"
+   ]
+  },
+  {
+   "name": "Raycast",
+   "group": "Creative tools & AI",
+   "hq": "London / remote",
+   "why": "Launcher app with crafted UI",
+   "try": [
+    "raycast"
+   ]
+  },
+  {
+   "name": "Buck",
+   "group": "Motion & design studios",
+   "hq": "Los Angeles / New York",
+   "why": "Top motion design studio",
+   "pattern": "Recurring rounds",
+   "try": [
+    "buck",
+    "buckco",
+    "buck-design"
+   ]
+  },
+  {
+   "name": "Active Theory",
+   "group": "Motion & design studios",
+   "hq": "Los Angeles",
+   "why": "Experimental web and 3D work",
+   "pattern": "Occasional",
+   "try": [
+    "activetheory",
+    "active-theory",
+    "active"
+   ]
+  },
+  {
+   "name": "Instrument",
+   "group": "Motion & design studios",
+   "hq": "Portland",
+   "why": "Digital agency with strong craft",
+   "pattern": "Occasional",
+   "try": [
+    "instrument",
+    "instrumentagency"
+   ]
+  },
+  {
+   "name": "Gunner",
+   "group": "Motion & design studios",
+   "hq": "Detroit / Los Angeles",
+   "why": "Motion and animation studio",
+   "try": [
+    "gunner",
+    "gunnerstudio"
+   ]
+  },
+  {
+   "name": "Oddfellows",
+   "group": "Motion & design studios",
+   "hq": "Portland / San Francisco",
+   "why": "Motion studio with strong illustration",
+   "try": [
+    "oddfellows",
+    "oddfellowsstudio"
+   ]
+  },
+  {
+   "name": "Giant Ant",
+   "group": "Motion & design studios",
+   "hq": "Vancouver",
+   "why": "Animation studio with craft-first work",
+   "try": [
+    "giantant",
+    "giant-ant",
+    "giant"
+   ]
+  },
+  {
+   "name": "ManvsMachine",
+   "group": "Motion & design studios",
+   "hq": "London / Los Angeles",
+   "why": "Motion and 3D studio for big brands",
+   "try": [
+    "manvsmachine"
+   ]
+  },
+  {
+   "name": "Ordinary Folk",
+   "group": "Motion & design studios",
+   "hq": "Remote",
+   "why": "Small motion studio with a playful style",
+   "try": [
+    "ordinaryfolk",
+    "ordinary-folk",
+    "ordinary"
+   ]
+  },
+  {
+   "name": "Psyop",
+   "group": "Motion & design studios",
+   "hq": "Los Angeles / New York",
+   "why": "Animation and VFX studio",
+   "try": [
+    "psyop"
+   ]
+  },
+  {
+   "name": "Imaginary Forces",
+   "group": "Motion & design studios",
+   "hq": "Los Angeles / New York",
+   "why": "Title sequences, including horror shows",
+   "try": [
+    "imaginaryforces",
+    "imaginary-forces",
+    "imaginary"
+   ]
+  },
+  {
+   "name": "Elastic",
+   "group": "Motion & design studios",
+   "hq": "Los Angeles",
+   "why": "Main titles studio",
+   "try": [
+    "elastic",
+    "elastictv"
+   ]
+  },
+  {
+   "name": "Territory Studio",
+   "group": "Motion & design studios",
+   "hq": "London / San Francisco",
+   "why": "Screen graphics for film and games",
+   "try": [
+    "territorystudio",
+    "territory-studio",
+    "territory"
+   ]
+  },
+  {
+   "name": "Tendril",
+   "group": "Motion & design studios",
+   "hq": "Toronto",
+   "why": "Design and animation studio",
+   "try": [
+    "tendril"
+   ]
+  },
+  {
+   "name": "Collins",
+   "group": "Motion & design studios",
+   "hq": "New York / San Francisco",
+   "why": "Brand design studio with serious craft",
+   "try": [
+    "collins",
+    "wearecollins"
+   ]
+  },
+  {
+   "name": "Pentagram",
+   "group": "Motion & design studios",
+   "hq": "New York / London",
+   "why": "The most famous design partnership",
+   "try": [
+    "pentagram"
+   ]
+  },
+  {
+   "name": "Wieden+Kennedy",
+   "group": "Motion & design studios",
+   "hq": "Portland",
+   "why": "Agency behind Nike's best work",
+   "aliases": [
+    "Wieden Kennedy",
+    "W+K"
+   ],
+   "try": [
+    "wiedenkennedy"
+   ]
+  },
+  {
+   "name": "Mother",
+   "group": "Motion & design studios",
+   "hq": "London / Los Angeles",
+   "why": "Agency with a weird, bold voice",
+   "try": [
+    "mother",
+    "mothernewyork"
+   ]
+  },
+  {
+   "name": "Gretel",
+   "group": "Motion & design studios",
+   "hq": "New York",
+   "why": "Brand studio for media and culture",
+   "try": [
+    "gretel",
+    "gretelny"
+   ]
+  },
+  {
+   "name": "Koto",
+   "group": "Motion & design studios",
+   "hq": "London / Los Angeles",
+   "why": "Brand studio, very current",
+   "try": [
+    "koto",
+    "kotostudio"
+   ]
+  },
+  {
+   "name": "DixonBaxi",
+   "group": "Motion & design studios",
+   "hq": "London",
+   "why": "Brand studio for media and sport",
+   "try": [
+    "dixonbaxi"
+   ]
+  },
+  {
+   "name": "Locomotive",
+   "group": "Motion & design studios",
+   "hq": "Montreal",
+   "why": "Award-winning web studio",
+   "try": [
+    "locomotive",
+    "locomotivemtl"
+   ]
+  },
+  {
+   "name": "Work & Co",
+   "group": "Motion & design studios",
+   "hq": "Brooklyn",
+   "why": "Digital product agency, now part of Accenture",
+   "try": [
+    "workandco",
+    "work-and-co",
+    "work",
+    "workco"
+   ]
+  },
+  {
+   "name": "Huge",
+   "group": "Motion & design studios",
+   "hq": "Brooklyn",
+   "why": "Digital agency, Eli Brumbaugh's path",
+   "try": [
+    "huge",
+    "hugeinc"
+   ]
+  },
+  {
+   "name": "R/GA",
+   "group": "Motion & design studios",
+   "hq": "New York",
+   "why": "Digital agency",
+   "try": [
+    "rga"
+   ]
+  },
+  {
+   "name": "AREA 17",
+   "group": "Motion & design studios",
+   "hq": "Paris / New York",
+   "why": "Web studio for culture and arts",
+   "try": [
+    "area17",
+    "area-17",
+    "area"
+   ]
+  },
+  {
+   "name": "DEPT",
+   "group": "Motion & design studios",
+   "hq": "Amsterdam / remote",
+   "why": "Agency that absorbed Basic and Hello Monday",
+   "try": [
+    "dept",
+    "deptagency"
+   ]
+  },
+  {
+   "name": "Lusion",
+   "group": "Motion & design studios",
+   "hq": "Bristol, UK",
+   "why": "WebGL studio",
+   "try": [
+    "lusion"
+   ]
+  },
+  {
+   "name": "MSCHF",
+   "group": "Motion & design studios",
+   "hq": "Brooklyn",
+   "why": "Art collective with stunts and drops",
+   "try": [
+    "mschf"
+   ]
+  },
+  {
+   "name": "VML",
+   "group": "Motion & design studios",
+   "hq": "Kansas City",
+   "why": "Global agency that started in KC",
+   "try": [
+    "vml"
+   ]
+  },
+  {
+   "name": "Barkley",
+   "group": "Motion & design studios",
+   "hq": "Kansas City",
+   "why": "Independent KC agency",
+   "try": [
+    "barkley",
+    "barkleyus"
+   ]
+  },
+  {
+   "name": "Hallmark",
+   "group": "Motion & design studios",
+   "hq": "Kansas City",
+   "why": "Huge in-house art department in KC",
+   "try": [
+    "hallmark",
+    "hallmarkcards"
+   ],
+   "workday": [
+    {
+     "tenant": "hallmark",
+     "sites": [
+      "Hallmark_Careers",
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Propaganda3",
+   "group": "Motion & design studios",
+   "hq": "Kansas City",
+   "why": "Where you work now",
+   "try": [
+    "propaganda3"
+   ]
+  },
+  {
+   "name": "Liquid Death",
+   "group": "Brands, film & horror",
+   "hq": "Los Angeles",
+   "why": "Metal-styled, anti-corporate brand, LA-based",
+   "pattern": "Occasional",
+   "careers": "https://liquiddeath.com/pages/careers",
+   "try": [
+    "liquiddeath",
+    "liquid-death",
+    "liquid"
+   ]
+  },
+  {
+   "name": "A24",
+   "group": "Brands, film & horror",
+   "hq": "New York",
+   "why": "Horror and indie film with the best marketing design",
+   "try": [
+    "a24",
+    "a24films"
+   ]
+  },
+  {
+   "name": "Blumhouse",
+   "group": "Brands, film & horror",
+   "hq": "Los Angeles",
+   "why": "Horror film and games",
+   "try": [
+    "blumhouse",
+    "blumhouseproductions"
+   ]
+  },
+  {
+   "name": "Shudder",
+   "group": "Brands, film & horror",
+   "hq": "New York",
+   "why": "Horror streaming, part of AMC Networks",
+   "aliases": [
+    "AMC Networks"
+   ],
+   "try": [
+    "shudder",
+    "amcnetworks"
+   ],
+   "workday": [
+    {
+     "tenant": "amcnetworks",
+     "sites": [
+      "AMCNetworks",
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Laika",
+   "group": "Brands, film & horror",
+   "hq": "Portland",
+   "why": "Stop-motion studio behind Coraline",
+   "try": [
+    "laika",
+    "laikastudios"
+   ]
+  },
+  {
+   "name": "Netflix",
+   "group": "Brands, film & horror",
+   "hq": "Los Gatos / Los Angeles",
+   "why": "Show key art and product design",
+   "try": [
+    "netflix"
+   ]
+  },
+  {
+   "name": "Crunchyroll",
+   "group": "Brands, film & horror",
+   "hq": "San Francisco / Los Angeles",
+   "why": "Anime streaming",
+   "try": [
+    "crunchyroll"
+   ]
+  },
+  {
+   "name": "Adult Swim",
+   "group": "Brands, film & horror",
+   "hq": "Atlanta",
+   "why": "Weird, design-forward TV",
+   "try": [
+    "adultswim",
+    "adult-swim",
+    "adult"
+   ]
+  },
+  {
+   "name": "Red Bull Media House",
+   "group": "Brands, film & horror",
+   "hq": "Santa Monica",
+   "why": "Music, sports and events content",
+   "try": [
+    "redbullmediahouse",
+    "red-bull-media-house",
+    "red",
+    "redbull"
+   ]
+  },
+  {
+   "name": "Vans",
+   "group": "Brands, film & horror",
+   "hq": "Costa Mesa",
+   "why": "Skate and music culture brand",
+   "try": [
+    "vans"
+   ],
+   "workday": [
+    {
+     "tenant": "vfc",
+     "sites": [
+      "vfc_careers"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nike",
+   "group": "Brands, film & horror",
+   "hq": "Beaverton, OR",
+   "why": "Brand and digital design at scale",
+   "try": [
+    "nike"
+   ],
+   "workday": [
+    {
+     "tenant": "nike",
+     "sites": [
+      "nke"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Patagonia",
+   "group": "Brands, film & horror",
+   "hq": "Ventura, CA",
+   "why": "Anti-corporate in its own way",
+   "try": [
+    "patagonia"
+   ],
+   "workday": [
+    {
+     "tenant": "patagonia",
+     "sites": [
+      "External"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Supreme",
+   "group": "Brands, film & horror",
+   "hq": "New York",
+   "why": "Streetwear with cult graphic design",
+   "try": [
+    "supreme"
+   ]
+  },
+  {
+   "name": "Death Wish Coffee",
+   "group": "Brands, film & horror",
+   "hq": "Saratoga Springs, NY",
+   "why": "Skull-branded coffee with metal fans",
+   "try": [
+    "deathwishcoffee",
+    "death-wish-coffee",
+    "death"
+   ]
+  },
+  {
+   "name": "Monster Energy",
+   "group": "Brands, film & horror",
+   "hq": "Corona, CA",
+   "why": "Big in metal festivals and gaming",
+   "try": [
+    "monsterenergy",
+    "monster-energy",
+    "monster"
+   ],
+   "workday": [
+    {
+     "tenant": "monsterenergy",
+     "sites": [
+      "External"
+     ]
+    }
+   ]
+  }
+ ]
 }

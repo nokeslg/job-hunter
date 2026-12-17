@@ -58,10 +58,19 @@ h1{font:700 clamp(26px,3vw,34px)/1.05 var(--font-display);letter-spacing:-.02em;
 
 .empty{padding:48px 20px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
 
-.watch{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin:0 0 16px}
-.co{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
-.co b{display:block;font-weight:600}
-.co span{font-size:13px;color:var(--muted)}
+.watch{margin:16px 0}
+.watch h2{font:600 17px/1.2 var(--font-display);margin:28px 0 10px}
+.watch h2 .n{font-size:13px;color:var(--muted);font-weight:500;margin-left:6px}
+.wl{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.wl li{display:flex;flex-wrap:wrap;gap:10px 16px;justify-content:space-between;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 14px}
+.wl-main{flex:1 1 300px}
+.wl-main .muted{font-size:13px}
+.wl-why{font-size:14px;margin-top:2px}
+.wl-meta{font-size:13px;margin-top:6px}
+.wl-src{font-size:12px;margin-top:4px}
+.wl-links{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start;flex:0 1 auto}
+.wl-links .btn{height:32px;font-size:13px}
+.link.hot{color:var(--accent);font-weight:600;padding:0;font-size:13px;text-decoration:none}
 
 .foot{margin:40px 0 60px;display:grid;gap:12px;border-top:1px solid var(--line);padding-top:20px}
 .foot summary{cursor:pointer;font-weight:500;min-height:32px}
