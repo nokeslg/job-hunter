@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:02:48.149Z",
+ "generated": "2026-12-17T00:23:09.943Z",
  "sample": false,
  "sources": [
   {
@@ -9,24 +9,9 @@
    "error": "skipped: no ADZUNA keys set"
   },
   {
-   "name": "Spotify careers",
-   "ok": true,
-   "count": 0
-  },
-  {
    "name": "remotive",
    "ok": true,
    "count": 12
-  },
-  {
-   "name": "Discord careers",
-   "ok": true,
-   "count": 25
-  },
-  {
-   "name": "Duolingo careers",
-   "ok": true,
-   "count": 60
   },
   {
    "name": "weworkremotely",
@@ -34,14 +19,9 @@
    "count": 48
   },
   {
-   "name": "Figma careers",
+   "name": "himalayas",
    "ok": true,
-   "count": 154
-  },
-  {
-   "name": "Stripe careers",
-   "ok": true,
-   "count": 737
+   "count": 100
   },
   {
    "name": "jobicy",
@@ -60,81 +40,2865 @@
    "count": 68
   },
   {
-   "name": "himalayas",
+   "name": "watchlist careers",
    "ok": true,
-   "count": 100
+   "count": 3265,
+   "note": "78 boards read, 1 failed, 168 with no public board found"
   }
  ],
  "watchlist": [
   {
-   "name": "Figma",
-   "ats": "greenhouse",
-   "token": "figma",
-   "tags": [
-    "design tools"
+   "name": "Neural DSP",
+   "group": "Music software & gear",
+   "hq": "Helsinki",
+   "why": "Amp plugins you use; amp UI is the dream",
+   "pattern": "Rare; watch",
+   "careers": "https://careers.neuraldsp.com/jobs"
+  },
+  {
+   "name": "Toontrack",
+   "group": "Music software & gear",
+   "hq": "Umeå, Sweden",
+   "why": "Superior Drummer and EZdrummer, which you use",
+   "pattern": "Rare; watch and reach out"
+  },
+  {
+   "name": "Native Instruments",
+   "group": "Music software & gear",
+   "hq": "Berlin",
+   "why": "Plugin and instrument maker with a real design team",
+   "pattern": "Occasional",
+   "careers": "https://www.native-instruments.com/en/careers/departments-roles/",
+   "aliases": [
+    "Soundwide"
    ]
   },
   {
-   "name": "Duolingo",
-   "ats": "greenhouse",
-   "token": "duolingo",
-   "tags": [
-    "consumer",
-    "brand"
+   "name": "iZotope",
+   "group": "Music software & gear",
+   "hq": "Boston",
+   "why": "Mixing and mastering plugins, now part of Native Instruments",
+   "pattern": "Occasional"
+  },
+  {
+   "name": "Ableton",
+   "group": "Music software & gear",
+   "hq": "Berlin",
+   "why": "Most design-respected DAW",
+   "pattern": "Occasional",
+   "careers": "https://ableton.com/en/jobs"
+  },
+  {
+   "name": "Arturia",
+   "group": "Music software & gear",
+   "hq": "Grenoble, France",
+   "why": "Instruments and plugins with heavy UI work",
+   "pattern": "Occasional"
+  },
+  {
+   "name": "Teenage Engineering",
+   "group": "Music software & gear",
+   "hq": "Stockholm",
+   "why": "Iconic product and graphic design",
+   "pattern": "Occasional; Swedish work permit needed",
+   "aliases": [
+    "teenage engineering ab"
+   ]
+  },
+  {
+   "name": "Universal Audio",
+   "group": "Music software & gear",
+   "hq": "Scotts Valley, CA",
+   "why": "Plugins and interfaces",
+   "pattern": "Senior"
+  },
+  {
+   "name": "Splice",
+   "group": "Music software & gear",
+   "hq": "New York",
+   "why": "Samples and plugins, music-first culture",
+   "pattern": "Frequent"
+  },
+  {
+   "name": "Output",
+   "group": "Music software & gear",
+   "hq": "Los Angeles",
+   "why": "Plugin maker with a strong visual brand",
+   "pattern": "Rare"
+  },
+  {
+   "name": "Darkglass",
+   "group": "Music software & gear",
+   "hq": "Helsinki",
+   "why": "Heavy bass gear with a dark aesthetic",
+   "pattern": "Open call by email",
+   "careers": "https://www.darkglass.com/careers"
+  },
+  {
+   "name": "Artiphon",
+   "group": "Music software & gear",
+   "hq": "Nashville",
+   "why": "Music-tech startup, Nashville or remote US",
+   "pattern": "Occasional"
+  },
+  {
+   "name": "Yousician",
+   "group": "Music software & gear",
+   "hq": "Helsinki",
+   "why": "Music-learning app",
+   "pattern": "Rare"
+  },
+  {
+   "name": "Spitfire Audio",
+   "group": "Music software & gear",
+   "hq": "London",
+   "why": "Orchestral sample libraries with beautiful plugin UI"
+  },
+  {
+   "name": "Waves Audio",
+   "group": "Music software & gear",
+   "hq": "Tel Aviv / Knoxville",
+   "why": "One of the biggest plugin catalogs",
+   "aliases": [
+    "Waves"
+   ]
+  },
+  {
+   "name": "FabFilter",
+   "group": "Music software & gear",
+   "hq": "Amsterdam",
+   "why": "The cleanest plugin UI in audio, and you own their plugins"
+  },
+  {
+   "name": "Soundtoys",
+   "group": "Music software & gear",
+   "hq": "Burlington, VT",
+   "why": "Decapitator and friends, playful hardware-style UI"
+  },
+  {
+   "name": "Plugin Alliance",
+   "group": "Music software & gear",
+   "hq": "Berlin / Santa Monica",
+   "why": "Big plugin marketplace with lots of skeuomorphic UI"
+  },
+  {
+   "name": "Slate Digital",
+   "group": "Music software & gear",
+   "hq": "Los Angeles",
+   "why": "Plugins and Steven Slate Drums"
+  },
+  {
+   "name": "Kilohearts",
+   "group": "Music software & gear",
+   "hq": "Gothenburg, Sweden",
+   "why": "Modular plugins with a bold flat look"
+  },
+  {
+   "name": "Baby Audio",
+   "group": "Music software & gear",
+   "hq": "Remote",
+   "why": "Small plugin brand with very designed UI"
+  },
+  {
+   "name": "Polyverse Music",
+   "group": "Music software & gear",
+   "hq": "Remote",
+   "why": "Plugins co-made with Infected Mushroom, wild UI"
+  },
+  {
+   "name": "Sonible",
+   "group": "Music software & gear",
+   "hq": "Graz, Austria",
+   "why": "AI-assisted mixing plugins"
+  },
+  {
+   "name": "Eventide",
+   "group": "Music software & gear",
+   "hq": "Little Falls, NJ",
+   "why": "Effects pedals and plugins"
+  },
+  {
+   "name": "Antares",
+   "group": "Music software & gear",
+   "hq": "Scotts Valley, CA",
+   "why": "Auto-Tune"
+  },
+  {
+   "name": "Celemony",
+   "group": "Music software & gear",
+   "hq": "Munich",
+   "why": "Melodyne"
+  },
+  {
+   "name": "Serato",
+   "group": "Music software & gear",
+   "hq": "Auckland",
+   "why": "DJ software"
+  },
+  {
+   "name": "Image-Line",
+   "group": "Music software & gear",
+   "hq": "Ghent, Belgium",
+   "why": "FL Studio"
+  },
+  {
+   "name": "Bitwig",
+   "group": "Music software & gear",
+   "hq": "Berlin",
+   "why": "Modern DAW with a strong design voice"
+  },
+  {
+   "name": "PreSonus",
+   "group": "Music software & gear",
+   "hq": "Baton Rouge, LA",
+   "why": "Studio One and interfaces, now under Fender"
+  },
+  {
+   "name": "Steinberg",
+   "group": "Music software & gear",
+   "hq": "Hamburg",
+   "why": "Cubase and Nuendo"
+  },
+  {
+   "name": "Avid",
+   "group": "Music software & gear",
+   "hq": "Burlington, MA",
+   "why": "Pro Tools"
+  },
+  {
+   "name": "Focusrite",
+   "group": "Music software & gear",
+   "hq": "High Wycombe, UK",
+   "why": "Scarlett interfaces and Novation synths"
+  },
+  {
+   "name": "Positive Grid",
+   "group": "Music software & gear",
+   "hq": "Taipei / Los Angeles",
+   "why": "Spark amps and BIAS amp-modeling software"
+  },
+  {
+   "name": "IK Multimedia",
+   "group": "Music software & gear",
+   "hq": "Modena, Italy",
+   "why": "AmpliTube and TONEX amp modeling"
+  },
+  {
+   "name": "Fractal Audio",
+   "group": "Music software & gear",
+   "hq": "New Hampshire",
+   "why": "Axe-Fx, the modeler you own"
+  },
+  {
+   "name": "Kemper",
+   "group": "Music software & gear",
+   "hq": "Recklinghausen, Germany",
+   "why": "Profiling amps"
+  },
+  {
+   "name": "Line 6",
+   "group": "Music software & gear",
+   "hq": "Calabasas, CA",
+   "why": "Helix modelers"
+  },
+  {
+   "name": "Strymon",
+   "group": "Music software & gear",
+   "hq": "Westlake Village, CA",
+   "why": "Boutique pedals with great product design"
+  },
+  {
+   "name": "Chase Bliss",
+   "group": "Music software & gear",
+   "hq": "Minneapolis",
+   "why": "Pedals with famously designed manuals and art"
+  },
+  {
+   "name": "EarthQuaker Devices",
+   "group": "Music software & gear",
+   "hq": "Akron, OH",
+   "why": "Pedals with hand-drawn art"
+  },
+  {
+   "name": "Walrus Audio",
+   "group": "Music software & gear",
+   "hq": "Oklahoma City",
+   "why": "Pedals with illustrated enclosures, near you"
+  },
+  {
+   "name": "Moog",
+   "group": "Music software & gear",
+   "hq": "Asheville, NC",
+   "why": "Synth icon, now part of inMusic"
+  },
+  {
+   "name": "Elektron",
+   "group": "Music software & gear",
+   "hq": "Gothenburg, Sweden",
+   "why": "Grooveboxes with a strict design system"
+  },
+  {
+   "name": "Korg",
+   "group": "Music software & gear",
+   "hq": "Tokyo / Melville, NY",
+   "why": "Synths and apps"
+  },
+  {
+   "name": "Roland",
+   "group": "Music software & gear",
+   "hq": "Hamamatsu / Los Angeles",
+   "why": "Synths, drum machines and V-Drums"
+  },
+  {
+   "name": "inMusic",
+   "group": "Music software & gear",
+   "hq": "Cumberland, RI",
+   "why": "Akai, Moog, Denon DJ and more"
+  },
+  {
+   "name": "Reverb",
+   "group": "Music software & gear",
+   "hq": "Chicago",
+   "why": "Gear marketplace, product design team"
+  },
+  {
+   "name": "Sweetwater",
+   "group": "Music software & gear",
+   "hq": "Fort Wayne, IN",
+   "why": "Gear retailer with a big creative team"
+  },
+  {
+   "name": "Sunhouse",
+   "group": "Drums & instruments",
+   "hq": "New York",
+   "why": "Sensory Percussion drum triggers",
+   "aliases": [
+    "Sensory Percussion"
+   ]
+  },
+  {
+   "name": "Musora",
+   "group": "Drums & instruments",
+   "hq": "Vancouver",
+   "why": "Drumeo, the drum lesson platform",
+   "aliases": [
+    "Drumeo"
+   ]
+  },
+  {
+   "name": "GetGood Drums",
+   "group": "Drums & instruments",
+   "hq": "Remote",
+   "why": "Metal drum libraries made by players"
+  },
+  {
+   "name": "Zildjian",
+   "group": "Drums & instruments",
+   "hq": "Norwell, MA",
+   "why": "Cymbals with a 400-year-old brand"
+  },
+  {
+   "name": "Sabian",
+   "group": "Drums & instruments",
+   "hq": "Meductic, Canada",
+   "why": "Cymbals"
+  },
+  {
+   "name": "Vic Firth",
+   "group": "Drums & instruments",
+   "hq": "Norwell, MA",
+   "why": "Sticks, part of Zildjian"
+  },
+  {
+   "name": "Pearl Drums",
+   "group": "Drums & instruments",
+   "hq": "Nashville",
+   "why": "Drums"
+  },
+  {
+   "name": "Drum Workshop",
+   "group": "Drums & instruments",
+   "hq": "Oxnard, CA",
+   "why": "DW drums, now under Roland",
+   "aliases": [
+    "DW Drums",
+    "DW"
+   ]
+  },
+  {
+   "name": "D'Addario",
+   "group": "Drums & instruments",
+   "hq": "Farmingdale, NY",
+   "why": "Evans, Promark and strings"
+  },
+  {
+   "name": "Fender",
+   "group": "Drums & instruments",
+   "hq": "Scottsdale, AZ",
+   "why": "Fender Play and Tone apps",
+   "pattern": "Occasional, senior"
+  },
+  {
+   "name": "Gibson",
+   "group": "Drums & instruments",
+   "hq": "Nashville",
+   "why": "Guitars, plus Gibson App and Epiphone"
+  },
+  {
+   "name": "Taylor Guitars",
+   "group": "Drums & instruments",
+   "hq": "El Cajon, CA",
+   "why": "Digital designer role requires guitar playing",
+   "pattern": "Occasional"
+  },
+  {
+   "name": "Ernie Ball",
+   "group": "Drums & instruments",
+   "hq": "San Luis Obispo, CA",
+   "why": "Strings and Music Man guitars"
+  },
+  {
+   "name": "PRS Guitars",
+   "group": "Drums & instruments",
+   "hq": "Stevensville, MD",
+   "why": "Guitars"
+  },
+  {
+   "name": "Spotify",
+   "group": "Music platforms & AI audio",
+   "hq": "Stockholm / New York",
+   "why": "Music at scale",
+   "pattern": "Frequent, internships yearly"
+  },
+  {
+   "name": "SoundCloud",
+   "group": "Music platforms & AI audio",
+   "hq": "Berlin / New York",
+   "why": "Underground and creator music culture",
+   "pattern": "Frequent"
+  },
+  {
+   "name": "Suno",
+   "group": "Music platforms & AI audio",
+   "hq": "Cambridge, MA",
+   "why": "AI music generation",
+   "pattern": "Frequent, senior"
+  },
+  {
+   "name": "ElevenLabs",
+   "group": "Music platforms & AI audio",
+   "hq": "New York / London",
+   "why": "AI audio with a creative studio",
+   "pattern": "Occasional"
+  },
+  {
+   "name": "Moises",
+   "group": "Music platforms & AI audio",
+   "hq": "Salt Lake City",
+   "why": "AI tools for musicians",
+   "pattern": "Occasional, senior"
+  },
+  {
+   "name": "Bandcamp",
+   "group": "Music platforms & AI audio",
+   "hq": "Oakland",
+   "why": "Artist-first music store",
+   "pattern": "Rare"
+  },
+  {
+   "name": "Epidemic Sound",
+   "group": "Music platforms & AI audio",
+   "hq": "Stockholm",
+   "why": "Music licensing for creators"
+  },
+  {
+   "name": "Artlist",
+   "group": "Music platforms & AI audio",
+   "hq": "Tel Aviv / New York",
+   "why": "Music and footage for creators"
+  },
+  {
+   "name": "Musixmatch",
+   "group": "Music platforms & AI audio",
+   "hq": "Bologna",
+   "why": "Lyrics platform"
+  },
+  {
+   "name": "TIDAL",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "Hi-fi streaming, part of Block",
+   "aliases": [
+    "Tidal"
+   ]
+  },
+  {
+   "name": "Audiomack",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "Streaming built around hip-hop and new artists"
+  },
+  {
+   "name": "DistroKid",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "Music distribution for independent artists"
+  },
+  {
+   "name": "LANDR",
+   "group": "Music platforms & AI audio",
+   "hq": "Montreal",
+   "why": "Mastering and tools for musicians"
+  },
+  {
+   "name": "UnitedMasters",
+   "group": "Music platforms & AI audio",
+   "hq": "Brooklyn",
+   "why": "Distribution and brand deals for artists"
+  },
+  {
+   "name": "Bandsintown",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "Concert discovery"
+  },
+  {
+   "name": "BandLab",
+   "group": "Music platforms & AI audio",
+   "hq": "Singapore / New York",
+   "why": "Free DAW and social music app"
+  },
+  {
+   "name": "Ultimate Guitar",
+   "group": "Music platforms & AI audio",
+   "hq": "Remote",
+   "why": "Tabs and the Tonebridge app"
+  },
+  {
+   "name": "Genius",
+   "group": "Music platforms & AI audio",
+   "hq": "Brooklyn",
+   "why": "Lyrics and music media"
+  },
+  {
+   "name": "Patreon",
+   "group": "Music platforms & AI audio",
+   "hq": "San Francisco",
+   "why": "Creator memberships, big with musicians"
+  },
+  {
+   "name": "Sonos",
+   "group": "Music platforms & AI audio",
+   "hq": "Santa Barbara",
+   "why": "Speakers and software design team"
+  },
+  {
+   "name": "SiriusXM",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "Pandora and SiriusXM apps"
+  },
+  {
+   "name": "Udio",
+   "group": "Music platforms & AI audio",
+   "hq": "New York",
+   "why": "AI music generation"
+  },
+  {
+   "name": "Kobalt",
+   "group": "Music platforms & AI audio",
+   "hq": "London / New York",
+   "why": "Music publishing tech"
+  },
+  {
+   "name": "Sofar Sounds",
+   "group": "Music platforms & AI audio",
+   "hq": "London / New York",
+   "why": "Secret shows in small spaces"
+  },
+  {
+   "name": "Twitch",
+   "group": "Music platforms & AI audio",
+   "hq": "San Francisco",
+   "why": "Live streaming, big music and gaming scene"
+  },
+  {
+   "name": "Universal Music Group",
+   "group": "Labels, merch & live music",
+   "hq": "Santa Monica",
+   "why": "Biggest label group, big creative teams",
+   "aliases": [
+    "Universal Music",
+    "UMG"
+   ]
+  },
+  {
+   "name": "Warner Music Group",
+   "group": "Labels, merch & live music",
+   "hq": "New York",
+   "why": "Atlantic, Roadrunner and more",
+   "aliases": [
+    "Warner Music",
+    "WMG"
+   ]
+  },
+  {
+   "name": "Sony Music",
+   "group": "Labels, merch & live music",
+   "hq": "New York",
+   "why": "Columbia, Epic, RCA"
+  },
+  {
+   "name": "Live Nation",
+   "group": "Labels, merch & live music",
+   "hq": "Beverly Hills",
+   "why": "Concerts and Ticketmaster"
+  },
+  {
+   "name": "DICE",
+   "group": "Labels, merch & live music",
+   "hq": "London / New York",
+   "why": "Ticketing app with a strong brand"
+  },
+  {
+   "name": "Sumerian Records",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Metalcore and prog label"
+  },
+  {
+   "name": "Fearless Records",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Post-hardcore label, now under Concord"
+  },
+  {
+   "name": "Rise Records",
+   "group": "Labels, merch & live music",
+   "hq": "Portland",
+   "why": "Metalcore label, now under BMG"
+  },
+  {
+   "name": "Pure Noise Records",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Punk and metalcore label"
+  },
+  {
+   "name": "Epitaph Records",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Punk label with a heavy roster"
+  },
+  {
+   "name": "UNFD",
+   "group": "Labels, merch & live music",
+   "hq": "Melbourne",
+   "why": "Heavy label with a strong visual identity"
+  },
+  {
+   "name": "SharpTone Records",
+   "group": "Labels, merch & live music",
+   "hq": "Nashville",
+   "why": "Metalcore label under Nuclear Blast"
+  },
+  {
+   "name": "Nuclear Blast",
+   "group": "Labels, merch & live music",
+   "hq": "Donzdorf, Germany",
+   "why": "Metal label"
+  },
+  {
+   "name": "Metal Blade Records",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Metal label"
+  },
+  {
+   "name": "Century Media",
+   "group": "Labels, merch & live music",
+   "hq": "Dortmund / Los Angeles",
+   "why": "Metal label under Sony"
+  },
+  {
+   "name": "Relapse Records",
+   "group": "Labels, merch & live music",
+   "hq": "Philadelphia",
+   "why": "Extreme music label with cult artwork"
+  },
+  {
+   "name": "Sacred Bones Records",
+   "group": "Labels, merch & live music",
+   "hq": "Brooklyn",
+   "why": "Label with the most consistent visual identity in indie music"
+  },
+  {
+   "name": "Concord",
+   "group": "Labels, merch & live music",
+   "hq": "Nashville",
+   "why": "Label group that owns Fearless and more"
+  },
+  {
+   "name": "BMG",
+   "group": "Labels, merch & live music",
+   "hq": "Berlin / New York",
+   "why": "Label and publisher that owns Rise"
+  },
+  {
+   "name": "Kings Road Merch",
+   "group": "Labels, merch & live music",
+   "hq": "Los Angeles",
+   "why": "Band merch design and fulfillment"
+  },
+  {
+   "name": "Cinder Block",
+   "group": "Labels, merch & live music",
+   "hq": "Fort Worth / Los Angeles",
+   "why": "Band merch for heavy music"
+  },
+  {
+   "name": "Waxwork Records",
+   "group": "Labels, merch & live music",
+   "hq": "Michigan",
+   "why": "Horror soundtrack vinyl, your two passions"
+  },
+  {
+   "name": "Mondo",
+   "group": "Labels, merch & live music",
+   "hq": "Austin",
+   "why": "Horror posters and soundtrack vinyl",
+   "aliases": [
+    "Mondo Tees"
+   ]
+  },
+  {
+   "name": "Riot Games",
+   "group": "Games",
+   "hq": "Los Angeles",
+   "why": "Game UI plus a big motion team",
+   "pattern": "Internships open each fall",
+   "aliases": [
+    "Riot"
+   ]
+  },
+  {
+   "name": "Epic Games",
+   "group": "Games",
+   "hq": "Cary, NC",
+   "why": "Fortnite and Unreal; Harmonix makes music games here",
+   "pattern": "Occasional",
+   "aliases": [
+    "Epic"
    ]
   },
   {
    "name": "Discord",
-   "ats": "greenhouse",
-   "token": "discord",
-   "tags": [
-    "gaming",
-    "community"
+   "group": "Games",
+   "hq": "San Francisco",
+   "why": "Gaming and community culture",
+   "pattern": "Frequent"
+  },
+  {
+   "name": "Blizzard Entertainment",
+   "group": "Games",
+   "hq": "Irvine, CA",
+   "why": "Diablo, Overwatch and WoW",
+   "aliases": [
+    "Blizzard",
+    "Activision Blizzard"
    ]
   },
   {
-   "name": "Stripe",
-   "ats": "greenhouse",
-   "token": "stripe",
-   "tags": [
-    "fintech"
+   "name": "Bethesda Softworks",
+   "group": "Games",
+   "hq": "Rockville, MD",
+   "why": "Fallout, Elder Scrolls, Doom",
+   "aliases": [
+    "Bethesda",
+    "ZeniMax",
+    "ZeniMax Media"
    ]
   },
   {
-   "name": "Spotify",
-   "ats": "lever",
-   "token": "spotify",
-   "tags": [
-    "music"
+   "name": "id Software",
+   "group": "Games",
+   "hq": "Richardson, TX",
+   "why": "Doom, the most metal game studio there is"
+  },
+  {
+   "name": "Arkane Studios",
+   "group": "Games",
+   "hq": "Lyon / Austin",
+   "why": "Dishonored, immersive sims"
+  },
+  {
+   "name": "Bungie",
+   "group": "Games",
+   "hq": "Bellevue, WA",
+   "why": "Destiny and Marathon, known for its UI and graphic design"
+  },
+  {
+   "name": "Valve",
+   "group": "Games",
+   "hq": "Bellevue, WA",
+   "why": "Steam and Half-Life"
+  },
+  {
+   "name": "Naughty Dog",
+   "group": "Games",
+   "hq": "Santa Monica",
+   "why": "The Last of Us"
+  },
+  {
+   "name": "Insomniac Games",
+   "group": "Games",
+   "hq": "Burbank",
+   "why": "Spider-Man and Ratchet"
+  },
+  {
+   "name": "Santa Monica Studio",
+   "group": "Games",
+   "hq": "Los Angeles",
+   "why": "God of War"
+  },
+  {
+   "name": "Sony Interactive Entertainment",
+   "group": "Games",
+   "hq": "San Mateo",
+   "why": "PlayStation, home of many studios",
+   "aliases": [
+    "PlayStation",
+    "Sony Interactive"
    ]
+  },
+  {
+   "name": "Sucker Punch Productions",
+   "group": "Games",
+   "hq": "Bellevue, WA",
+   "why": "Ghost of Tsushima and Ghost of Yōtei"
+  },
+  {
+   "name": "Nintendo of America",
+   "group": "Games",
+   "hq": "Redmond, WA",
+   "why": "Nintendo"
+  },
+  {
+   "name": "Xbox",
+   "group": "Games",
+   "hq": "Redmond, WA",
+   "why": "Xbox and Microsoft's studios"
+  },
+  {
+   "name": "Halo Studios",
+   "group": "Games",
+   "hq": "Redmond, WA",
+   "why": "Halo"
+  },
+  {
+   "name": "Respawn Entertainment",
+   "group": "Games",
+   "hq": "Los Angeles",
+   "why": "Apex Legends"
+  },
+  {
+   "name": "Electronic Arts",
+   "group": "Games",
+   "hq": "Redwood City",
+   "why": "EA, Maxis and Motive",
+   "aliases": [
+    "EA"
+   ]
+  },
+  {
+   "name": "Ubisoft",
+   "group": "Games",
+   "hq": "Paris / Montreal",
+   "why": "Assassin's Creed, Rainbow Six"
+  },
+  {
+   "name": "Rockstar Games",
+   "group": "Games",
+   "hq": "New York",
+   "why": "GTA"
+  },
+  {
+   "name": "Roblox",
+   "group": "Games",
+   "hq": "San Mateo",
+   "why": "Platform with a lot of UI and creator tools"
+  },
+  {
+   "name": "Unity",
+   "group": "Games",
+   "hq": "San Francisco",
+   "why": "Game engine with a big design team"
+  },
+  {
+   "name": "Supercell",
+   "group": "Games",
+   "hq": "Helsinki",
+   "why": "Clash and Brawl Stars, famous for art"
+  },
+  {
+   "name": "Devolver Digital",
+   "group": "Games",
+   "hq": "Austin",
+   "why": "Indie publisher with the best marketing in games"
+  },
+  {
+   "name": "Annapurna Interactive",
+   "group": "Games",
+   "hq": "Los Angeles",
+   "why": "Art-house indie games"
+  },
+  {
+   "name": "Raw Fury",
+   "group": "Games",
+   "hq": "Stockholm",
+   "why": "Indie publisher with strong art direction"
+  },
+  {
+   "name": "thatgamecompany",
+   "group": "Games",
+   "hq": "Santa Monica",
+   "why": "Journey and Sky"
+  },
+  {
+   "name": "Supergiant Games",
+   "group": "Games",
+   "hq": "San Francisco",
+   "why": "Hades, the gold standard for game UI and art"
+  },
+  {
+   "name": "Double Fine",
+   "group": "Games",
+   "hq": "San Francisco",
+   "why": "Psychonauts"
+  },
+  {
+   "name": "Obsidian Entertainment",
+   "group": "Games",
+   "hq": "Irvine, CA",
+   "why": "Fallout New Vegas, Avowed"
+  },
+  {
+   "name": "Behaviour Interactive",
+   "group": "Games",
+   "hq": "Montreal",
+   "why": "Dead by Daylight, horror"
+  },
+  {
+   "name": "Red Barrels",
+   "group": "Games",
+   "hq": "Montreal",
+   "why": "Outlast, horror"
+  },
+  {
+   "name": "Supermassive Games",
+   "group": "Games",
+   "hq": "Guildford, UK",
+   "why": "Until Dawn, horror"
+  },
+  {
+   "name": "Bloober Team",
+   "group": "Games",
+   "hq": "Kraków",
+   "why": "Silent Hill 2 remake, horror"
+  },
+  {
+   "name": "Remedy Entertainment",
+   "group": "Games",
+   "hq": "Espoo, Finland",
+   "why": "Alan Wake and Control, horror and design"
+  },
+  {
+   "name": "Frictional Games",
+   "group": "Games",
+   "hq": "Helsingborg, Sweden",
+   "why": "Amnesia and SOMA, horror"
+  },
+  {
+   "name": "CD Projekt Red",
+   "group": "Games",
+   "hq": "Warsaw",
+   "why": "Cyberpunk and The Witcher",
+   "aliases": [
+    "CD PROJEKT RED",
+    "CD Projekt"
+   ]
+  },
+  {
+   "name": "Hello Games",
+   "group": "Games",
+   "hq": "Guildford, UK",
+   "why": "No Man's Sky"
+  },
+  {
+   "name": "Mojang Studios",
+   "group": "Games",
+   "hq": "Stockholm",
+   "why": "Minecraft"
+  },
+  {
+   "name": "Niantic",
+   "group": "Games",
+   "hq": "San Francisco",
+   "why": "Pokémon GO"
+  },
+  {
+   "name": "Scopely",
+   "group": "Games",
+   "hq": "Culver City",
+   "why": "Monopoly Go and Pokémon GO"
+  },
+  {
+   "name": "Gearbox Software",
+   "group": "Games",
+   "hq": "Frisco, TX",
+   "why": "Borderlands"
+  },
+  {
+   "name": "Crystal Dynamics",
+   "group": "Games",
+   "hq": "San Mateo",
+   "why": "Tomb Raider"
+  },
+  {
+   "name": "Turtle Rock Studios",
+   "group": "Games",
+   "hq": "Lake Forest, CA",
+   "why": "Left 4 Dead and Back 4 Blood"
+  },
+  {
+   "name": "Hi-Rez Studios",
+   "group": "Games",
+   "hq": "Atlanta",
+   "why": "Smite"
+  },
+  {
+   "name": "Cloud Imperium Games",
+   "group": "Games",
+   "hq": "Los Angeles / Manchester",
+   "why": "Star Citizen, very heavy UI work"
+  },
+  {
+   "name": "Wizards of the Coast",
+   "group": "Games",
+   "hq": "Renton, WA",
+   "why": "Magic and D&D, huge graphic design team"
+  },
+  {
+   "name": "Bandai Namco",
+   "group": "Games",
+   "hq": "Irvine, CA",
+   "why": "Tekken and Elden Ring publishing"
+  },
+  {
+   "name": "Square Enix",
+   "group": "Games",
+   "hq": "Los Angeles / Tokyo",
+   "why": "Final Fantasy"
+  },
+  {
+   "name": "Capcom",
+   "group": "Games",
+   "hq": "San Francisco / Osaka",
+   "why": "Resident Evil, horror"
+  },
+  {
+   "name": "Konami",
+   "group": "Games",
+   "hq": "Tokyo / El Segundo",
+   "why": "Silent Hill, horror"
+  },
+  {
+   "name": "Beat Games",
+   "group": "Games",
+   "hq": "Prague",
+   "why": "Beat Saber, a music game"
+  },
+  {
+   "name": "Harmonix",
+   "group": "Games",
+   "hq": "Boston",
+   "why": "Rock Band and Fortnite Festival"
+  },
+  {
+   "name": "Figma",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "The design tool itself",
+   "pattern": "Yearly, opens in fall",
+   "careers": "https://www.figma.com/careers/early-career/"
+  },
+  {
+   "name": "Rive",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "Interactive motion design tool, mostly remote",
+   "pattern": "Occasional",
+   "careers": "https://rive.app/careers"
+  },
+  {
+   "name": "Runway",
+   "group": "Creative tools & AI",
+   "hq": "New York",
+   "why": "AI video and motion",
+   "pattern": "Frequent, senior"
+  },
+  {
+   "name": "Adobe",
+   "group": "Creative tools & AI",
+   "hq": "San Jose",
+   "why": "Photoshop, After Effects and Firefly"
+  },
+  {
+   "name": "Framer",
+   "group": "Creative tools & AI",
+   "hq": "Amsterdam",
+   "why": "Website builder for designers"
+  },
+  {
+   "name": "Webflow",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "Visual web development"
+  },
+  {
+   "name": "Spline",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "3D design in the browser"
+  },
+  {
+   "name": "Canva",
+   "group": "Creative tools & AI",
+   "hq": "Sydney / Austin",
+   "why": "Design for everyone, big brand team"
+  },
+  {
+   "name": "Procreate",
+   "group": "Creative tools & AI",
+   "hq": "Hobart, Australia",
+   "why": "Drawing app with a cult following",
+   "aliases": [
+    "Savage Interactive"
+   ]
+  },
+  {
+   "name": "Linear",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "The most design-led productivity tool"
+  },
+  {
+   "name": "The Browser Company",
+   "group": "Creative tools & AI",
+   "hq": "New York",
+   "why": "Arc and Dia, very playful product design"
+  },
+  {
+   "name": "Pitch",
+   "group": "Creative tools & AI",
+   "hq": "Berlin",
+   "why": "Presentation tool with great craft"
+  },
+  {
+   "name": "Miro",
+   "group": "Creative tools & AI",
+   "hq": "Amsterdam / San Francisco",
+   "why": "Whiteboard tool"
+  },
+  {
+   "name": "Notion",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "Workspace with a strong illustration style"
+  },
+  {
+   "name": "Vercel",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "Web platform with a sharp design team"
+  },
+  {
+   "name": "Cosmos",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "Visual inspiration app for designers"
+  },
+  {
+   "name": "Are.na",
+   "group": "Creative tools & AI",
+   "hq": "New York",
+   "why": "Research and moodboard tool beloved by designers"
+  },
+  {
+   "name": "Pinterest",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "Visual discovery"
+  },
+  {
+   "name": "Squarespace",
+   "group": "Creative tools & AI",
+   "hq": "New York",
+   "why": "Website builder with a strong brand"
+  },
+  {
+   "name": "Maxon",
+   "group": "Creative tools & AI",
+   "hq": "Bad Homburg / Los Angeles",
+   "why": "Cinema 4D and Redshift"
+  },
+  {
+   "name": "SideFX",
+   "group": "Creative tools & AI",
+   "hq": "Toronto",
+   "why": "Houdini"
+  },
+  {
+   "name": "Midjourney",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "AI image generation"
+  },
+  {
+   "name": "Pika",
+   "group": "Creative tools & AI",
+   "hq": "Palo Alto",
+   "why": "AI video"
+  },
+  {
+   "name": "Luma AI",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "AI 3D and video"
+  },
+  {
+   "name": "Krea",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "AI creative tool with real-time generation"
+  },
+  {
+   "name": "Ideogram",
+   "group": "Creative tools & AI",
+   "hq": "Toronto",
+   "why": "AI image generation with strong typography"
+  },
+  {
+   "name": "Vizcom",
+   "group": "Creative tools & AI",
+   "hq": "San Francisco",
+   "why": "AI sketch-to-render for product designers"
+  },
+  {
+   "name": "Jitter",
+   "group": "Creative tools & AI",
+   "hq": "Paris",
+   "why": "Motion design tool for UI"
+  },
+  {
+   "name": "LottieFiles",
+   "group": "Creative tools & AI",
+   "hq": "Remote",
+   "why": "Lottie animations for apps and web"
+  },
+  {
+   "name": "Duolingo",
+   "group": "Creative tools & AI",
+   "hq": "Pittsburgh",
+   "why": "Product and brand design known for its character work"
+  },
+  {
+   "name": "Panic",
+   "group": "Creative tools & AI",
+   "hq": "Portland",
+   "why": "Playdate and Nova, the most charming design in tech"
+  },
+  {
+   "name": "Analogue",
+   "group": "Creative tools & AI",
+   "hq": "Seattle",
+   "why": "Premium retro game hardware"
+  },
+  {
+   "name": "Nothing",
+   "group": "Creative tools & AI",
+   "hq": "London",
+   "why": "Phones and audio with a bold design language",
+   "aliases": [
+    "Nothing Technology"
+   ]
+  },
+  {
+   "name": "Elgato",
+   "group": "Creative tools & AI",
+   "hq": "Munich / Fremont",
+   "why": "Stream Deck and creator gear, part of Corsair",
+   "aliases": [
+    "Corsair"
+   ]
+  },
+  {
+   "name": "Raycast",
+   "group": "Creative tools & AI",
+   "hq": "London / remote",
+   "why": "Launcher app with crafted UI"
+  },
+  {
+   "name": "Buck",
+   "group": "Motion & design studios",
+   "hq": "Los Angeles / New York",
+   "why": "Top motion design studio",
+   "pattern": "Recurring rounds"
+  },
+  {
+   "name": "Active Theory",
+   "group": "Motion & design studios",
+   "hq": "Los Angeles",
+   "why": "Experimental web and 3D work",
+   "pattern": "Occasional"
+  },
+  {
+   "name": "Instrument",
+   "group": "Motion & design studios",
+   "hq": "Portland",
+   "why": "Digital agency with strong craft",
+   "pattern": "Occasional"
+  },
+  {
+   "name": "Gunner",
+   "group": "Motion & design studios",
+   "hq": "Detroit / Los Angeles",
+   "why": "Motion and animation studio"
+  },
+  {
+   "name": "Oddfellows",
+   "group": "Motion & design studios",
+   "hq": "Portland / San Francisco",
+   "why": "Motion studio with strong illustration"
+  },
+  {
+   "name": "Giant Ant",
+   "group": "Motion & design studios",
+   "hq": "Vancouver",
+   "why": "Animation studio with craft-first work"
+  },
+  {
+   "name": "ManvsMachine",
+   "group": "Motion & design studios",
+   "hq": "London / Los Angeles",
+   "why": "Motion and 3D studio for big brands"
+  },
+  {
+   "name": "Ordinary Folk",
+   "group": "Motion & design studios",
+   "hq": "Remote",
+   "why": "Small motion studio with a playful style"
+  },
+  {
+   "name": "Psyop",
+   "group": "Motion & design studios",
+   "hq": "Los Angeles / New York",
+   "why": "Animation and VFX studio"
+  },
+  {
+   "name": "Imaginary Forces",
+   "group": "Motion & design studios",
+   "hq": "Los Angeles / New York",
+   "why": "Title sequences, including horror shows"
+  },
+  {
+   "name": "Elastic",
+   "group": "Motion & design studios",
+   "hq": "Los Angeles",
+   "why": "Main titles studio"
+  },
+  {
+   "name": "Territory Studio",
+   "group": "Motion & design studios",
+   "hq": "London / San Francisco",
+   "why": "Screen graphics for film and games"
+  },
+  {
+   "name": "Tendril",
+   "group": "Motion & design studios",
+   "hq": "Toronto",
+   "why": "Design and animation studio"
+  },
+  {
+   "name": "Collins",
+   "group": "Motion & design studios",
+   "hq": "New York / San Francisco",
+   "why": "Brand design studio with serious craft"
+  },
+  {
+   "name": "Pentagram",
+   "group": "Motion & design studios",
+   "hq": "New York / London",
+   "why": "The most famous design partnership"
+  },
+  {
+   "name": "Wieden+Kennedy",
+   "group": "Motion & design studios",
+   "hq": "Portland",
+   "why": "Agency behind Nike's best work",
+   "aliases": [
+    "Wieden Kennedy",
+    "W+K"
+   ]
+  },
+  {
+   "name": "Mother",
+   "group": "Motion & design studios",
+   "hq": "London / Los Angeles",
+   "why": "Agency with a weird, bold voice"
+  },
+  {
+   "name": "Gretel",
+   "group": "Motion & design studios",
+   "hq": "New York",
+   "why": "Brand studio for media and culture"
+  },
+  {
+   "name": "Koto",
+   "group": "Motion & design studios",
+   "hq": "London / Los Angeles",
+   "why": "Brand studio, very current"
+  },
+  {
+   "name": "DixonBaxi",
+   "group": "Motion & design studios",
+   "hq": "London",
+   "why": "Brand studio for media and sport"
+  },
+  {
+   "name": "Locomotive",
+   "group": "Motion & design studios",
+   "hq": "Montreal",
+   "why": "Award-winning web studio"
+  },
+  {
+   "name": "Work & Co",
+   "group": "Motion & design studios",
+   "hq": "Brooklyn",
+   "why": "Digital product agency, now part of Accenture"
+  },
+  {
+   "name": "Huge",
+   "group": "Motion & design studios",
+   "hq": "Brooklyn",
+   "why": "Digital agency, Eli Brumbaugh's path"
+  },
+  {
+   "name": "R/GA",
+   "group": "Motion & design studios",
+   "hq": "New York",
+   "why": "Digital agency"
+  },
+  {
+   "name": "AREA 17",
+   "group": "Motion & design studios",
+   "hq": "Paris / New York",
+   "why": "Web studio for culture and arts"
+  },
+  {
+   "name": "DEPT",
+   "group": "Motion & design studios",
+   "hq": "Amsterdam / remote",
+   "why": "Agency that absorbed Basic and Hello Monday"
+  },
+  {
+   "name": "Lusion",
+   "group": "Motion & design studios",
+   "hq": "Bristol, UK",
+   "why": "WebGL studio"
+  },
+  {
+   "name": "MSCHF",
+   "group": "Motion & design studios",
+   "hq": "Brooklyn",
+   "why": "Art collective with stunts and drops"
+  },
+  {
+   "name": "VML",
+   "group": "Motion & design studios",
+   "hq": "Kansas City",
+   "why": "Global agency that started in KC"
+  },
+  {
+   "name": "Barkley",
+   "group": "Motion & design studios",
+   "hq": "Kansas City",
+   "why": "Independent KC agency"
+  },
+  {
+   "name": "Hallmark",
+   "group": "Motion & design studios",
+   "hq": "Kansas City",
+   "why": "Huge in-house art department in KC"
+  },
+  {
+   "name": "Propaganda3",
+   "group": "Motion & design studios",
+   "hq": "Kansas City",
+   "why": "Where you work now"
+  },
+  {
+   "name": "Liquid Death",
+   "group": "Brands, film & horror",
+   "hq": "Los Angeles",
+   "why": "Metal-styled, anti-corporate brand, LA-based",
+   "pattern": "Occasional",
+   "careers": "https://liquiddeath.com/pages/careers"
+  },
+  {
+   "name": "A24",
+   "group": "Brands, film & horror",
+   "hq": "New York",
+   "why": "Horror and indie film with the best marketing design"
+  },
+  {
+   "name": "Blumhouse",
+   "group": "Brands, film & horror",
+   "hq": "Los Angeles",
+   "why": "Horror film and games"
+  },
+  {
+   "name": "Shudder",
+   "group": "Brands, film & horror",
+   "hq": "New York",
+   "why": "Horror streaming, part of AMC Networks",
+   "aliases": [
+    "AMC Networks"
+   ]
+  },
+  {
+   "name": "Laika",
+   "group": "Brands, film & horror",
+   "hq": "Portland",
+   "why": "Stop-motion studio behind Coraline"
+  },
+  {
+   "name": "Netflix",
+   "group": "Brands, film & horror",
+   "hq": "Los Gatos / Los Angeles",
+   "why": "Show key art and product design"
+  },
+  {
+   "name": "Crunchyroll",
+   "group": "Brands, film & horror",
+   "hq": "San Francisco / Los Angeles",
+   "why": "Anime streaming"
+  },
+  {
+   "name": "Adult Swim",
+   "group": "Brands, film & horror",
+   "hq": "Atlanta",
+   "why": "Weird, design-forward TV"
+  },
+  {
+   "name": "Red Bull Media House",
+   "group": "Brands, film & horror",
+   "hq": "Santa Monica",
+   "why": "Music, sports and events content"
+  },
+  {
+   "name": "Vans",
+   "group": "Brands, film & horror",
+   "hq": "Costa Mesa",
+   "why": "Skate and music culture brand"
+  },
+  {
+   "name": "Nike",
+   "group": "Brands, film & horror",
+   "hq": "Beaverton, OR",
+   "why": "Brand and digital design at scale"
+  },
+  {
+   "name": "Patagonia",
+   "group": "Brands, film & horror",
+   "hq": "Ventura, CA",
+   "why": "Anti-corporate in its own way"
+  },
+  {
+   "name": "Supreme",
+   "group": "Brands, film & horror",
+   "hq": "New York",
+   "why": "Streetwear with cult graphic design"
+  },
+  {
+   "name": "Death Wish Coffee",
+   "group": "Brands, film & horror",
+   "hq": "Saratoga Springs, NY",
+   "why": "Skull-branded coffee with metal fans"
+  },
+  {
+   "name": "Monster Energy",
+   "group": "Brands, film & horror",
+   "hq": "Corona, CA",
+   "why": "Big in metal festivals and gaming"
   }
  ],
+ "boards": {
+  "Splice": {
+   "ats": "greenhouse",
+   "token": "splice",
+   "url": "https://boards.greenhouse.io/splice",
+   "checked": "2026-12-17",
+   "count": 3
+  },
+  "Universal Audio": {
+   "ats": "greenhouse",
+   "token": "universalaudio",
+   "url": "https://boards.greenhouse.io/universalaudio",
+   "checked": "2026-12-17",
+   "count": 0
+  },
+  "Output": {
+   "ats": "ashby",
+   "token": "output",
+   "url": "https://jobs.ashbyhq.com/output",
+   "checked": "2026-12-17",
+   "count": 8
+  },
+  "Yousician": {
+   "ats": "greenhouse",
+   "token": "yousician",
+   "url": "https://boards.greenhouse.io/yousician",
+   "checked": "2026-12-17",
+   "count": 1
+  },
+  "Ableton": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "iZotope": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Toontrack": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Artiphon": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Spitfire Audio": {
+   "ats": "workable",
+   "token": "spitfireaudio",
+   "url": "https://apply.workable.com/spitfireaudio/",
+   "checked": "2026-12-17",
+   "count": 0
+  },
+  "Soundtoys": {
+   "ats": "workable",
+   "token": "soundtoys",
+   "url": "https://apply.workable.com/soundtoys/",
+   "checked": "2026-12-17",
+   "count": 0
+  },
+  "Arturia": {
+   "ats": "recruitee",
+   "token": "arturia",
+   "url": "https://arturia.recruitee.com/",
+   "checked": "2026-12-17",
+   "count": 1
+  },
+  "Neural DSP": {
+   "ats": "workable",
+   "token": "neural-dsp",
+   "url": "https://apply.workable.com/neural-dsp/",
+   "checked": "2026-12-17",
+   "count": 0
+  },
+  "FabFilter": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Darkglass": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Sonible": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Antares": {
+   "ats": "ashby",
+   "token": "antares",
+   "url": "https://jobs.ashbyhq.com/antares",
+   "checked": "2026-12-17",
+   "count": 89
+  },
+  "Teenage Engineering": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Kilohearts": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Eventide": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Celemony": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Serato": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Baby Audio": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Bitwig": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "PreSonus": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Steinberg": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Image-Line": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Native Instruments": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Polyverse Music": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Avid": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Focusrite": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Fractal Audio": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Line 6": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Strymon": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "IK Multimedia": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Slate Digital": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Waves Audio": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Plugin Alliance": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Elektron": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Walrus Audio": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "EarthQuaker Devices": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Moog": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Kemper": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Positive Grid": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Sweetwater": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "inMusic": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Musora": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Reverb": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Sabian": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Sunhouse": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Fender": {
+   "ats": "greenhouse",
+   "token": "fender",
+   "url": "https://boards.greenhouse.io/fender",
+   "checked": "2026-12-17",
+   "count": 18
+  },
+  "Zildjian": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "D'Addario": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "GetGood Drums": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Vic Firth": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Spotify": {
+   "ats": "lever",
+   "token": "spotify",
+   "url": "https://jobs.lever.co/spotify",
+   "checked": "2026-12-17",
+   "count": 0
+  },
+  "SoundCloud": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Suno": {
+   "ats": "ashby",
+   "token": "suno",
+   "url": "https://jobs.ashbyhq.com/suno",
+   "checked": "2026-12-17",
+   "count": 43
+  },
+  "ElevenLabs": {
+   "ats": "ashby",
+   "token": "elevenlabs",
+   "url": "https://jobs.ashbyhq.com/elevenlabs",
+   "checked": "2026-12-17",
+   "count": 90
+  },
+  "Chase Bliss": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Gibson": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Bandcamp": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "PRS Guitars": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Musixmatch": {
+   "ats": "lever",
+   "token": "musixmatch",
+   "url": "https://jobs.lever.co/musixmatch",
+   "checked": "2026-12-17",
+   "count": 7
+  },
+  "Epidemic Sound": {
+   "ats": "ashby",
+   "token": "epidemic-sound",
+   "url": "https://jobs.ashbyhq.com/epidemic-sound",
+   "checked": "2026-12-17",
+   "count": 31
+  },
+  "Roland": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "DistroKid": {
+   "ats": "greenhouse",
+   "token": "distrokid",
+   "url": "https://boards.greenhouse.io/distrokid",
+   "checked": "2026-12-17",
+   "count": 3
+  },
+  "Taylor Guitars": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Artlist": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Pearl Drums": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Audiomack": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Ernie Ball": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Drum Workshop": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Patreon": {
+   "ats": "ashby",
+   "token": "patreon",
+   "url": "https://jobs.ashbyhq.com/patreon",
+   "checked": "2026-12-17",
+   "count": 15
+  },
+  "UnitedMasters": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Moises": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "TIDAL": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "LANDR": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Udio": {
+   "ats": "greenhouse",
+   "token": "udio",
+   "url": "https://boards.greenhouse.io/udio",
+   "checked": "2026-12-17",
+   "count": 5
+  },
+  "Sofar Sounds": {
+   "ats": "lever",
+   "token": "sofarsounds",
+   "url": "https://jobs.lever.co/sofarsounds",
+   "checked": "2026-12-17",
+   "count": 10
+  },
+  "Twitch": {
+   "ats": "greenhouse",
+   "token": "twitch",
+   "url": "https://boards.greenhouse.io/twitch",
+   "checked": "2026-12-17",
+   "count": 40
+  },
+  "Bandsintown": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Korg": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Universal Music Group": {
+   "ats": "smartrecruiters",
+   "token": "universalmusicgroup",
+   "url": "https://careers.smartrecruiters.com/universalmusicgroup",
+   "checked": "2026-12-17",
+   "count": 0
+  },
+  "Ultimate Guitar": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "BandLab": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "SiriusXM": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Genius": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Kobalt": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "DICE": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Sonos": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Fearless Records": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Rise Records": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "UNFD": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Live Nation": {
+   "ats": "smartrecruiters",
+   "token": "livenationentertainment",
+   "url": "https://careers.smartrecruiters.com/livenationentertainment",
+   "checked": "2026-12-17",
+   "count": 1
+  },
+  "Warner Music Group": {
+   "ats": "lever",
+   "token": "wmg",
+   "url": "https://jobs.lever.co/wmg",
+   "checked": "2026-12-17",
+   "count": 33
+  },
+  "Sony Music": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Sumerian Records": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "SharpTone Records": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Pure Noise Records": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Nuclear Blast": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Concord": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Century Media": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Riot Games": {
+   "ats": "greenhouse",
+   "token": "riotgames",
+   "url": "https://boards.greenhouse.io/riotgames",
+   "checked": "2026-12-17",
+   "count": 187
+  },
+  "Epic Games": {
+   "ats": "greenhouse",
+   "token": "epicgames",
+   "url": "https://boards.greenhouse.io/epicgames",
+   "checked": "2026-12-17",
+   "count": 103
+  },
+  "Discord": {
+   "ats": "greenhouse",
+   "token": "discord",
+   "url": "https://boards.greenhouse.io/discord",
+   "checked": "2026-12-17",
+   "count": 25
+  },
+  "Relapse Records": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "BMG": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Cinder Block": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Sacred Bones Records": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Metal Blade Records": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Epitaph Records": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Bungie": {
+   "ats": "greenhouse",
+   "token": "bungie",
+   "url": "https://boards.greenhouse.io/bungie",
+   "checked": "2026-12-17",
+   "count": 2
+  },
+  "Naughty Dog": {
+   "ats": "greenhouse",
+   "token": "naughtydog",
+   "url": "https://boards.greenhouse.io/naughtydog",
+   "checked": "2026-12-17",
+   "count": 10
+  },
+  "Mondo": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Bethesda Softworks": {
+   "ats": "greenhouse",
+   "token": "bethesda",
+   "url": "https://boards.greenhouse.io/bethesda",
+   "checked": "2026-12-17",
+   "count": 2
+  },
+  "Waxwork Records": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Valve": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Insomniac Games": {
+   "ats": "greenhouse",
+   "token": "insomniac",
+   "url": "https://boards.greenhouse.io/insomniac",
+   "checked": "2026-12-17",
+   "count": 1
+  },
+  "Blizzard Entertainment": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "id Software": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Santa Monica Studio": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Xbox": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Rockstar Games": {
+   "ats": "greenhouse",
+   "token": "rockstargames",
+   "url": "https://boards.greenhouse.io/rockstargames",
+   "checked": "2026-12-17",
+   "count": 19
+  },
+  "Roblox": {
+   "ats": "greenhouse",
+   "token": "roblox",
+   "url": "https://boards.greenhouse.io/roblox",
+   "checked": "2026-12-17",
+   "count": 255
+  },
+  "Sony Interactive Entertainment": {
+   "ats": "greenhouse",
+   "token": "sonyinteractiveentertainmentglobal",
+   "url": "https://boards.greenhouse.io/sonyinteractiveentertainmentglobal",
+   "checked": "2026-12-17",
+   "count": 181
+  },
+  "Supercell": {
+   "ats": "ashby",
+   "token": "supercell",
+   "url": "https://jobs.ashbyhq.com/supercell",
+   "checked": "2026-12-17",
+   "count": 30
+  },
+  "Nintendo of America": {
+   "ats": "greenhouse",
+   "token": "nintendo",
+   "url": "https://boards.greenhouse.io/nintendo",
+   "checked": "2026-12-17",
+   "count": 57
+  },
+  "Halo Studios": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Kings Road Merch": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "thatgamecompany": {
+   "ats": "ashby",
+   "token": "thatgamecompany",
+   "url": "https://jobs.ashbyhq.com/thatgamecompany",
+   "checked": "2026-12-17",
+   "count": 40
+  },
+  "Arkane Studios": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Ubisoft": {
+   "ats": "smartrecruiters",
+   "token": "ubisoft2",
+   "url": "https://careers.smartrecruiters.com/ubisoft2",
+   "checked": "2026-12-17",
+   "count": 100
+  },
+  "Respawn Entertainment": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Sucker Punch Productions": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Devolver Digital": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Annapurna Interactive": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Unity": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Double Fine": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Raw Fury": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Obsidian Entertainment": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Red Barrels": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Behaviour Interactive": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Remedy Entertainment": {
+   "ats": "greenhouse",
+   "token": "remedy",
+   "url": "https://boards.greenhouse.io/remedy",
+   "checked": "2026-12-17",
+   "count": 15
+  },
+  "CD Projekt Red": {
+   "ats": "smartrecruiters",
+   "token": "cdprojektred",
+   "url": "https://careers.smartrecruiters.com/cdprojektred",
+   "checked": "2026-12-17",
+   "count": 42
+  },
+  "Supergiant Games": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Electronic Arts": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Turtle Rock Studios": {
+   "ats": "greenhouse",
+   "token": "turtlerockstudios",
+   "url": "https://boards.greenhouse.io/turtlerockstudios",
+   "checked": "2026-12-17",
+   "count": 2
+  },
+  "Crystal Dynamics": {
+   "ats": "greenhouse",
+   "token": "crystaldynamics",
+   "url": "https://boards.greenhouse.io/crystaldynamics",
+   "checked": "2026-12-17",
+   "count": 7
+  },
+  "Bloober Team": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Scopely": {
+   "ats": "greenhouse",
+   "token": "scopely",
+   "url": "https://boards.greenhouse.io/scopely",
+   "checked": "2026-12-17",
+   "count": 151
+  },
+  "Supermassive Games": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Bandai Namco": {
+   "ats": "greenhouse",
+   "token": "bandainamco",
+   "url": "https://boards.greenhouse.io/bandainamco",
+   "checked": "2026-12-17",
+   "count": 1
+  },
+  "Capcom": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Frictional Games": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Mojang Studios": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Hello Games": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Figma": {
+   "ats": "greenhouse",
+   "token": "figma",
+   "url": "https://boards.greenhouse.io/figma",
+   "checked": "2026-12-17",
+   "count": 154
+  },
+  "Niantic": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Hi-Rez Studios": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Runway": {
+   "ats": "ashby",
+   "token": "runway",
+   "url": "https://jobs.ashbyhq.com/runway",
+   "checked": "2026-12-17",
+   "count": 3
+  },
+  "Harmonix": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Konami": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Cloud Imperium Games": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Webflow": {
+   "ats": "greenhouse",
+   "token": "webflow",
+   "url": "https://boards.greenhouse.io/webflow",
+   "checked": "2026-12-17",
+   "count": 0
+  },
+  "Procreate": {
+   "ats": "lever",
+   "token": "procreate",
+   "url": "https://jobs.lever.co/procreate",
+   "checked": "2026-12-17",
+   "count": 9
+  },
+  "Linear": {
+   "ats": "ashby",
+   "token": "linear",
+   "url": "https://jobs.ashbyhq.com/linear",
+   "checked": "2026-12-17",
+   "count": 32
+  },
+  "Wizards of the Coast": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Gearbox Software": {
+   "ats": "greenhouse",
+   "token": "gearbox",
+   "url": "https://boards.greenhouse.io/gearbox",
+   "checked": "2026-12-17",
+   "count": 0
+  },
+  "Framer": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Square Enix": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Vercel": {
+   "ats": "greenhouse",
+   "token": "vercel",
+   "url": "https://boards.greenhouse.io/vercel",
+   "checked": "2026-12-17",
+   "count": 78
+  },
+  "Miro": {
+   "ats": "ashby",
+   "token": "miro",
+   "url": "https://jobs.ashbyhq.com/miro",
+   "checked": "2026-12-17",
+   "count": 11
+  },
+  "Notion": {
+   "ats": "ashby",
+   "token": "notion",
+   "url": "https://jobs.ashbyhq.com/notion",
+   "checked": "2026-12-17",
+   "count": 170
+  },
+  "Are.na": {
+   "ats": "ashby",
+   "token": "arena",
+   "url": "https://jobs.ashbyhq.com/arena",
+   "checked": "2026-12-17",
+   "count": 21
+  },
+  "Pinterest": {
+   "ats": "greenhouse",
+   "token": "pinterest",
+   "url": "https://boards.greenhouse.io/pinterest",
+   "checked": "2026-12-17",
+   "count": 132
+  },
+  "Pitch": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Squarespace": {
+   "ats": "greenhouse",
+   "token": "squarespace",
+   "url": "https://boards.greenhouse.io/squarespace",
+   "checked": "2026-12-17",
+   "count": 24
+  },
+  "Midjourney": {
+   "ats": "ashby",
+   "token": "midjourney",
+   "url": "https://jobs.ashbyhq.com/midjourney",
+   "checked": "2026-12-17",
+   "count": 10
+  },
+  "Canva": {
+   "ats": "smartrecruiters",
+   "token": "canva",
+   "url": "https://careers.smartrecruiters.com/canva",
+   "checked": "2026-12-17",
+   "count": 36
+  },
+  "Pika": {
+   "ats": "ashby",
+   "token": "pika",
+   "url": "https://jobs.ashbyhq.com/pika",
+   "checked": "2026-12-17",
+   "count": 11
+  },
+  "Krea": {
+   "ats": "ashby",
+   "token": "krea",
+   "url": "https://jobs.ashbyhq.com/krea",
+   "checked": "2026-12-17",
+   "count": 16
+  },
+  "Spline": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Ideogram": {
+   "ats": "ashby",
+   "token": "ideogram",
+   "url": "https://jobs.ashbyhq.com/ideogram",
+   "checked": "2026-12-17",
+   "count": 2
+  },
+  "Vizcom": {
+   "ats": "ashby",
+   "token": "vizcom",
+   "url": "https://jobs.ashbyhq.com/vizcom",
+   "checked": "2026-12-17",
+   "count": 9
+  },
+  "Beat Games": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Adobe": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Duolingo": {
+   "ats": "greenhouse",
+   "token": "duolingo",
+   "url": "https://boards.greenhouse.io/duolingo",
+   "checked": "2026-12-17",
+   "count": 60
+  },
+  "SideFX": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Cosmos": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Rive": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Jitter": {
+   "ats": "ashby",
+   "token": "jitter-video",
+   "url": "https://jobs.ashbyhq.com/jitter-video",
+   "checked": "2026-12-17",
+   "count": 3
+  },
+  "Analogue": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Active Theory": {
+   "ats": "lever",
+   "token": "activetheory",
+   "url": "https://jobs.lever.co/activetheory",
+   "checked": "2026-12-17",
+   "count": 4
+  },
+  "LottieFiles": {
+   "ats": "smartrecruiters",
+   "token": "lottiefiles",
+   "url": "https://careers.smartrecruiters.com/lottiefiles",
+   "checked": "2026-12-17",
+   "count": 1
+  },
+  "The Browser Company": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Maxon": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Raycast": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "ManvsMachine": {
+   "ats": "greenhouse",
+   "token": "manvsmachine",
+   "url": "https://boards.greenhouse.io/manvsmachine",
+   "checked": "2026-12-17",
+   "count": 1
+  },
+  "Elgato": {
+   "ats": "smartrecruiters",
+   "token": "elgato",
+   "url": "https://careers.smartrecruiters.com/elgato",
+   "checked": "2026-12-17",
+   "count": 4
+  },
+  "Instrument": {
+   "ats": "lever",
+   "token": "instrument",
+   "url": "https://jobs.lever.co/instrument",
+   "checked": "2026-12-17",
+   "count": 2
+  },
+  "Nothing": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Elastic": {
+   "ats": "greenhouse",
+   "token": "elastic",
+   "url": "https://boards.greenhouse.io/elastic",
+   "checked": "2026-12-17",
+   "count": 310
+  },
+  "Luma AI": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Panic": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Psyop": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Oddfellows": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Buck": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Gunner": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Pentagram": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Tendril": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Wieden+Kennedy": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Giant Ant": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Mother": {
+   "ats": "lever",
+   "token": "mothernewyork",
+   "url": "https://jobs.lever.co/mothernewyork",
+   "checked": "2026-12-17",
+   "count": 1
+  },
+  "Imaginary Forces": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Ordinary Folk": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "DixonBaxi": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Collins": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "DEPT": {
+   "ats": "greenhouse",
+   "token": "dept",
+   "url": "https://boards.greenhouse.io/dept",
+   "checked": "2026-12-17",
+   "count": 196
+  },
+  "Huge": {
+   "ats": "greenhouse",
+   "token": "hugeinc",
+   "url": "https://boards.greenhouse.io/hugeinc",
+   "checked": "2026-12-17",
+   "count": 15
+  },
+  "R/GA": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "MSCHF": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Lusion": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Territory Studio": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Gretel": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Liquid Death": {
+   "ats": "greenhouse",
+   "token": "liquiddeath",
+   "url": "https://boards.greenhouse.io/liquiddeath",
+   "checked": "2026-12-17",
+   "count": 2
+  },
+  "Koto": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "VML": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Laika": {
+   "ats": "greenhouse",
+   "token": "laika",
+   "url": "https://boards.greenhouse.io/laika",
+   "checked": "2026-12-17",
+   "count": 1
+  },
+  "Locomotive": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Crunchyroll": {
+   "ats": "greenhouse",
+   "token": "crunchyroll",
+   "url": "https://boards.greenhouse.io/crunchyroll",
+   "checked": "2026-12-17",
+   "count": 90
+  },
+  "Netflix": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Barkley": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Propaganda3": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Work & Co": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Blumhouse": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Supreme": {
+   "ats": "greenhouse",
+   "token": "supreme",
+   "url": "https://boards.greenhouse.io/supreme",
+   "checked": "2026-12-17",
+   "count": 2
+  },
+  "Adult Swim": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "AREA 17": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Monster Energy": {
+   "ats": "greenhouse",
+   "token": "monsterenergy",
+   "url": "https://boards.greenhouse.io/monsterenergy",
+   "checked": "2026-12-17",
+   "count": 146
+  },
+  "Nike": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Shudder": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Patagonia": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Hallmark": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Vans": {
+   "ats": "workday",
+   "host": "vfc.wd5.myworkdayjobs.com",
+   "tenant": "vfc",
+   "site": "vfc_careers",
+   "url": "https://vfc.wd5.myworkdayjobs.com/vfc_careers",
+   "checked": "2026-12-17",
+   "error": "HTTP 429"
+  },
+  "Red Bull Media House": {
+   "ats": "smartrecruiters",
+   "token": "redbull",
+   "url": "https://careers.smartrecruiters.com/redbull",
+   "checked": "2026-12-17",
+   "count": 81
+  },
+  "Death Wish Coffee": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "A24": {
+   "none": true,
+   "checked": "2026-12-17"
+  }
+ },
  "jobs": [
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal",
-   "title": "Product Designer, Terminal",
-   "company": "Stripe",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-13",
+   "company": "Crunchyroll",
+   "watch": "Crunchyroll",
+   "id": "gh-crunchyroll-8487430",
+   "title": "Junior Graphic Designer, Crunchyroll Ecommerce",
+   "location": "Los Angeles, California, United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-16",
    "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "url": "https://boards.greenhouse.io/crunchyroll/jobs/8487430?gh_jid=8487430",
    "tracks": [
-    "uiux"
+    "visual"
    ],
-   "level": "mid",
+   "level": "junior",
    "where": "remote",
    "watchlist": true,
-   "score": 90,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-12-14"
+   "score": 100,
+   "why": "Motion & visual · early-career title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
-   "id": "gh-figma-6282422004",
-   "title": "Product Designer, FigJam",
    "company": "Figma",
    "watch": "Figma",
+   "id": "gh-figma-6282422004",
+   "title": "Product Designer, FigJam",
    "location": "San Francisco, CA • New York, NY • United States",
    "remote": false,
    "type": "",
@@ -147,9 +2911,307 @@
    "level": "mid",
    "where": "remote",
    "watchlist": true,
-   "score": 90,
+   "score": 95,
    "why": "UI/UX & product · remote · on your watchlist",
    "firstSeen": "2026-12-11"
+  },
+  {
+   "company": "Monster Energy",
+   "watch": "Monster Energy",
+   "id": "gh-monsterenergy-4488924009",
+   "title": "Motion Graphics Designer ",
+   "location": "USA - Corona, CA",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-04",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/monsterenergy/jobs/4488924009",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 90,
+   "why": "Motion & visual · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-5102a68b-2742-4937-b91d-a1b1010252bd",
+   "title": "Mechanical Design Engineer II (PCS)",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-18",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/5102a68b-2742-4937-b91d-a1b1010252bd",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "mid",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 90,
+   "why": "Design engineering & AI · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-abcb98af-e7c5-45b3-8b56-d40a78a59553",
+   "title": "Mechanical Design Engineer II - Reactivity Controls",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-18",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/abcb98af-e7c5-45b3-8b56-d40a78a59553",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "mid",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 90,
+   "why": "Design engineering & AI · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-9e8329cf-9453-450b-8719-05f45157c5c0",
+   "title": "Turbomachinery Design Engineer II ",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-18",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/9e8329cf-9453-450b-8719-05f45157c5c0",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "mid",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 90,
+   "why": "Design engineering & AI · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-38087f67-5a2b-4c93-93a3-af5633f4b577",
+   "title": "Mechanical Design Engineer II - Space",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-17",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/38087f67-5a2b-4c93-93a3-af5633f4b577",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "mid",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 90,
+   "why": "Design engineering & AI · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Figma",
+   "watch": "Figma",
+   "id": "gh-figma-6251104004",
+   "title": "Product Designer, Growth",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-16",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6251104004?gh_jid=6251104004",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 85,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-11-16"
+  },
+  {
+   "company": "Roblox",
+   "watch": "Roblox",
+   "id": "gh-roblox-8240434",
+   "title": "Product Designer, Marketing Systems",
+   "location": "San Mateo, CA, United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-04",
+   "salary": "",
+   "url": "https://careers.roblox.com/jobs/8240434?gh_jid=8240434",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 85,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Figma",
+   "watch": "Figma",
+   "id": "gh-figma-6231027004",
+   "title": "Product Designer, Core Experience",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-26",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6231027004?gh_jid=6231027004",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 85,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-10-26"
+  },
+  {
+   "company": "Roblox",
+   "watch": "Roblox",
+   "id": "gh-roblox-8304526",
+   "title": "Product Designer, Creator Services",
+   "location": "San Mateo, CA, United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-24",
+   "salary": "",
+   "url": "https://careers.roblox.com/jobs/8304526?gh_jid=8304526",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 85,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Pika",
+   "watch": "Pika",
+   "id": "ashby-pika-cc4dffe4-2cad-4287-a28b-b875ee35b541",
+   "title": "Product Designer (AI Native)",
+   "location": "US remote",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-10-03",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/pika/cc4dffe4-2cad-4287-a28b-b875ee35b541",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 85,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Active Theory",
+   "watch": "Active Theory",
+   "id": "lever-activetheory-bac456c8-71b8-4119-9161-951a6390ab10",
+   "title": "Motion Designer",
+   "location": "The Americas",
+   "remote": true,
+   "type": "Full-time",
+   "posted": "2026-09-18",
+   "salary": "",
+   "url": "https://jobs.lever.co/activetheory/bac456c8-71b8-4119-9161-951a6390ab10",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 85,
+   "why": "Motion & visual · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Linear",
+   "watch": "Linear",
+   "id": "ashby-linear-eac7f181-d658-4943-9430-51bae2bcd110",
+   "title": "Mobile Product Designer",
+   "location": "North America",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-08-03",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/linear/eac7f181-d658-4943-9430-51bae2bcd110",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 85,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Figma",
+   "watch": "Figma",
+   "id": "gh-figma-6126976004",
+   "title": "Product Designer, CMS",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-07-29",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6126976004?gh_jid=6126976004",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 85,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2026-07-29"
+  },
+  {
+   "company": "Figma",
+   "watch": "Figma",
+   "id": "gh-figma-5711913004",
+   "title": "Product Designer, AI Models",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2025-11-21",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/5711913004?gh_jid=5711913004",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": true,
+   "score": 85,
+   "why": "UI/UX & product · remote · on your watchlist",
+   "firstSeen": "2025-11-21"
   },
   {
    "id": "jobicy-162056",
@@ -172,6 +3234,26 @@
    "firstSeen": "2026-12-15"
   },
   {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal",
+   "title": "Product Designer, Terminal",
+   "company": "Stripe",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-13",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 80,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-14"
+  },
+  {
    "id": "himalayas-https://himalayas.app/companies/authorclimb/jobs/product-designer",
    "title": "Product Designer",
    "company": "AuthorClimb",
@@ -190,6 +3272,27 @@
    "score": 80,
    "why": "UI/UX & product · remote",
    "firstSeen": "2026-12-13"
+  },
+  {
+   "company": "Riot Games",
+   "watch": "Riot Games",
+   "id": "gh-riotgames-8403098",
+   "title": "Motion Graphics Artist (Contract)  - Unpublished R&D Product ",
+   "location": "Guangzhou, China",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-11",
+   "salary": "",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8403098?gh_jid=8403098",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 80,
+   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "himalayas-https://himalayas.app/companies/pavago/jobs/graphic-designer-1716680562",
@@ -212,88 +3315,67 @@
    "firstSeen": "2026-12-08"
   },
   {
-   "id": "gh-figma-6251104004",
-   "title": "Product Designer, Growth",
-   "company": "Figma",
-   "watch": "Figma",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-16",
+   "company": "Vizcom",
+   "watch": "Vizcom",
+   "id": "ashby-vizcom-476a3300-f0e8-4ad2-b722-72c33c8fa564",
+   "title": "Brand Designer ",
+   "location": "San Francisco",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-12-08",
    "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6251104004?gh_jid=6251104004",
+   "url": "https://jobs.ashbyhq.com/vizcom/476a3300-f0e8-4ad2-b722-72c33c8fa564",
    "tracks": [
-    "uiux"
+    "visual"
    ],
    "level": "mid",
-   "where": "remote",
+   "where": "relocate",
    "watchlist": true,
    "score": 80,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-11-16"
+   "why": "Motion & visual · relocation city · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
-   "id": "gh-figma-6231027004",
-   "title": "Product Designer, Core Experience",
-   "company": "Figma",
-   "watch": "Figma",
-   "location": "San Francisco, CA • New York, NY • United States",
+   "company": "Notion",
+   "watch": "Notion",
+   "id": "ashby-notion-881d1ece-c6a4-476d-b18d-d699627195e5",
+   "title": "Design Engineer, Notion.com",
+   "location": "New York, New York",
    "remote": false,
-   "type": "",
-   "posted": "2026-10-26",
+   "type": "FullTime",
+   "posted": "2026-11-23",
    "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6231027004?gh_jid=6231027004",
+   "url": "https://jobs.ashbyhq.com/notion/881d1ece-c6a4-476d-b18d-d699627195e5",
    "tracks": [
-    "uiux"
+    "eng"
    ],
    "level": "mid",
-   "where": "remote",
+   "where": "relocate",
    "watchlist": true,
    "score": 80,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-10-26"
+   "why": "Design engineering & AI · relocation city · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
-   "id": "gh-figma-6126976004",
-   "title": "Product Designer, CMS",
-   "company": "Figma",
-   "watch": "Figma",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-07-29",
+   "company": "Ideogram",
+   "watch": "Ideogram",
+   "id": "ashby-ideogram-e05672a2-2839-4725-9f55-1f605a0f166b",
+   "title": "Design Engineer, Brand & Marketing",
+   "location": "Canada (Eastern Time)",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-12-07",
    "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6126976004?gh_jid=6126976004",
+   "url": "https://jobs.ashbyhq.com/Ideogram/e05672a2-2839-4725-9f55-1f605a0f166b",
    "tracks": [
-    "uiux"
+    "eng"
    ],
    "level": "mid",
-   "where": "remote",
+   "where": "abroad",
    "watchlist": true,
-   "score": 80,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2026-07-29"
-  },
-  {
-   "id": "gh-figma-5711913004",
-   "title": "Product Designer, AI Models",
-   "company": "Figma",
-   "watch": "Figma",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2025-11-21",
-   "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/5711913004?gh_jid=5711913004",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": true,
-   "score": 80,
-   "why": "UI/UX & product · remote · on your watchlist",
-   "firstSeen": "2025-11-21"
+   "score": 75,
+   "why": "Design engineering & AI · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1",
@@ -316,26 +3398,6 @@
    "firstSeen": "2026-12-06"
   },
   {
-   "id": "remoteok-1138569",
-   "title": "Product Designer - Remote",
-   "company": "TermGrid",
-   "location": "US Only",
-   "remote": true,
-   "type": "",
-   "posted": "2026-12-04",
-   "salary": "",
-   "url": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "score": 75,
-   "why": "UI/UX & product · remote",
-   "firstSeen": "2026-12-04"
-  },
-  {
    "id": "himalayas-https://himalayas.app/companies/inmarket/jobs/brand-designer",
    "title": "Brand Designer",
    "company": "InMarket",
@@ -354,6 +3416,26 @@
    "score": 75,
    "why": "Motion & visual · remote",
    "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "remoteok-1138569",
+   "title": "Product Designer - Remote",
+   "company": "TermGrid",
+   "location": "US Only",
+   "remote": true,
+   "type": "",
+   "posted": "2026-12-04",
+   "salary": "",
+   "url": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "score": 75,
+   "why": "UI/UX & product · remote",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
@@ -456,6 +3538,48 @@
    "firstSeen": "2026-12-08"
   },
   {
+   "company": "Figma",
+   "watch": "Figma",
+   "id": "gh-figma-6266114004",
+   "title": "Motion Designer - Figma Weave (Tel Aviv, Israel) ",
+   "location": "Tel Aviv, Israel",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-01",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6266114004?gh_jid=6266114004",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 75,
+   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-5494713008",
+   "title": "3D Animator - Marvel Strike Force",
+   "location": "MX - Mexico City, Mexico",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-30",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5494713008?gh_jid=5494713008",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 75,
+   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/affirm-content-designer-ii",
    "title": "Content Designer II",
    "company": "Affirm",
@@ -515,6 +3639,111 @@
    "score": 75,
    "why": "UI/UX & product + Motion & visual · remote",
    "firstSeen": "2026-12-08"
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000163399669",
+   "title": "Technical Animator",
+   "location": "Sofia, Sofia City Province, bg",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-24",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163399669",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 75,
+   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000163397914",
+   "title": "3D Animator",
+   "location": "Sofia, Sofia City Province, bg",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-24",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163397914",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 75,
+   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-8413757",
+   "title": "UI Designer",
+   "location": "Budapest",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-24",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8413757",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 75,
+   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-8413802",
+   "title": "UX Designer (mid-level)",
+   "location": "Zagreb, Budapest, Split",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-24",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8413802",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 75,
+   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-8405602",
+   "title": "Conversational UX Designer (d/f/m)",
+   "location": "Hamburg, Berlin",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-20",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8405602",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 75,
+   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/tebra-product-designer",
@@ -577,6 +3806,132 @@
    "firstSeen": "2026-12-08"
   },
   {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000161913684",
+   "title": "UX Designer – Rainbow Six Siege",
+   "location": "Saguenay, QC, ca",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-16",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000161913684",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "us",
+   "watchlist": true,
+   "score": 75,
+   "why": "UI/UX & product · other US city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Krea",
+   "watch": "Krea",
+   "id": "ashby-krea-a18b2fa2-e435-478f-9554-ed2e418987d6",
+   "title": "Motion Designer",
+   "location": "San Francisco",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-09-29",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/krea/a18b2fa2-e435-478f-9554-ed2e418987d6",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 75,
+   "why": "Motion & visual · relocation city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Notion",
+   "watch": "Notion",
+   "id": "ashby-notion-59f2246d-9cb5-4e97-879e-46c902dc276a",
+   "title": "Brand Designer, Creative Studio",
+   "location": "New York, New York",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-09-03",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/notion/59f2246d-9cb5-4e97-879e-46c902dc276a",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 75,
+   "why": "Motion & visual · relocation city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Red Bull Media House",
+   "watch": "Red Bull Media House",
+   "id": "sr-redbull-744000161357894",
+   "title": "VCARB F1 Team - Composite Design Engineer",
+   "location": "Milton Keynes, England, gb",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-12",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/redbull/744000161357894",
+   "tracks": [
+    "eng"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 70,
+   "why": "Design engineering & AI · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Figma",
+   "watch": "Figma",
+   "id": "gh-figma-6247174004",
+   "title": "Product Designer - Figma Weave (Tel Aviv, Israel)",
+   "location": "Tel Aviv, Israel",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-10",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6247174004?gh_jid=6247174004",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 70,
+   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Red Bull Media House",
+   "watch": "Red Bull Media House",
+   "id": "sr-redbull-744000159878600",
+   "title": "Graphic Designer - Team Rottensteiner",
+   "location": "Salzburg, Salzburg, at",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-05",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/redbull/744000159878600",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 70,
+   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "himalayas-https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
    "title": "Product Designer",
    "company": "Silicon Valley Insight",
@@ -617,10 +3972,244 @@
    "firstSeen": "2026-10-21"
   },
   {
-   "id": "gh-figma-6283245004",
-   "title": "Director, Product Management - Design Systems",
+   "company": "Supercell",
+   "watch": "Supercell",
+   "id": "ashby-supercell-f853f4ca-8b7c-40e4-908a-cc03a246a451",
+   "title": "Founding UI/UX Artist, Unannounced Game",
+   "location": "London",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-10-14",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/supercell/f853f4ca-8b7c-40e4-908a-cc03a246a451",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 70,
+   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-8267357",
+   "title": "AI Motion Designer & Creative Technologist",
+   "location": "Budapest",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-09",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8267357",
+   "tracks": [
+    "visual",
+    "eng"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 70,
+   "why": "Motion & visual + Design engineering & AI · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-4981766008",
+   "title": "UX Designer - New Geolocation-Based Mobile Game | UXデザイナー - 新位置情報モバイルゲーム",
+   "location": "JP - Tokyo, Japan",
+   "remote": false,
+   "type": "",
+   "posted": "2025-11-10",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/4981766008?gh_jid=4981766008",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 70,
+   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-6332902",
+   "title": "Creative Designers, Open Application",
+   "location": "Toronto; Ontario",
+   "remote": false,
+   "type": "",
+   "posted": "2024-10-16",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/6332902",
+   "tracks": [
+    "visual"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 70,
+   "why": "Motion & visual · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Procreate",
+   "watch": "Procreate",
+   "id": "lever-procreate-a46b054d-bf22-4a35-9d8b-83d717cd56aa",
+   "title": "Product Designer",
+   "location": "Hobart",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2021-01-25",
+   "salary": "",
+   "url": "https://jobs.lever.co/procreate/a46b054d-bf22-4a35-9d8b-83d717cd56aa",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 70,
+   "why": "UI/UX & product · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Elastic",
+   "watch": "Elastic",
+   "id": "gh-elastic-8488753",
+   "title": "Senior Product Design Manager",
+   "location": "United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-16",
+   "salary": "",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8488753&gh_jid=8488753",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 60,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Sony Interactive Entertainment",
+   "watch": "Sony Interactive Entertainment",
+   "id": "gh-sonyinteractiveentertainmentglobal-6290628004",
+   "title": "Staff UX Designer, Design System",
+   "location": "United States, San Mateo, CA",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-15",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6290628004",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 60,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Rockstar Games",
+   "watch": "Rockstar Games",
+   "id": "gh-rockstargames-8229627003",
+   "title": "Senior Product Designer",
+   "location": "Manhattan, New York, United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-14",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/rockstargames/jobs/8229627003",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 60,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-5500245008",
+   "title": "Principal UX Designer - MONOPOLY GO!",
+   "location": "CA - Canada; US - United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-10",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5500245008?gh_jid=5500245008",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 60,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Udio",
+   "watch": "Udio",
+   "id": "gh-udio-5071142008",
+   "title": "Senior Product Designer",
+   "location": "New York City (Preferred) / Open to Remote",
+   "remote": true,
+   "type": "",
+   "posted": "2026-01-16",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/udio/jobs/5071142008",
+   "tracks": [
+    "uiux",
+    "music"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 60,
+   "why": "UI/UX & product · senior title · remote · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-0be8c543-89e4-46eb-be5d-25e4a1ff4d79",
+   "title": "Tooling Design Engineer II-Senior",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-12-09",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/0be8c543-89e4-46eb-be5d-25e4a1ff4d79",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 55,
+   "why": "Design engineering & AI · senior title · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "company": "Figma",
    "watch": "Figma",
+   "id": "gh-figma-6283245004",
+   "title": "Director, Product Management - Design Systems",
    "location": "San Francisco, CA • New York, NY • United States",
    "remote": false,
    "type": "",
@@ -633,9 +4222,585 @@
    "level": "senior",
    "where": "remote",
    "watchlist": true,
-   "score": 50,
+   "score": 55,
    "why": "UI/UX & product · senior title · remote · on your watchlist",
    "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation",
+   "title": "Staff Motion Designer, Design Innovation",
+   "company": "Pinterest",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-08",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "watch": "Pinterest",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 55,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer",
+   "title": "Sr. UX Engineer",
+   "company": "Pinterest",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-06",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "watch": "Pinterest",
+   "tracks": [
+    "eng"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 55,
+   "why": "Design engineering & AI · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-5500836008",
+   "title": "Lead UI Designer",
+   "location": "US - Culver City, California, United States; US - United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-04",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5500836008?gh_jid=5500836008",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 55,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-5501436008",
+   "title": "Principal UX Designer",
+   "location": "US - Culver City, California, United States; US - United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-04",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5501436008?gh_jid=5501436008",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 55,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
+   "title": "Sr. Product Designer - Measurement, Data, & AI",
+   "company": "Pinterest",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "type": "Full-Time",
+   "posted": "2026-12-02",
+   "salary": "",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "watch": "Pinterest",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 55,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "company": "Riot Games",
+   "watch": "Riot Games",
+   "id": "gh-riotgames-8400949",
+   "title": "Marketing Creative Director III",
+   "location": "Los Angeles, USA",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-02",
+   "salary": "",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8400949?gh_jid=8400949",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 55,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Epic Games",
+   "watch": "Epic Games",
+   "id": "gh-epicgames-6242257004",
+   "title": "Principal Animator",
+   "location": "Cary,North Carolina,United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-19",
+   "salary": "",
+   "url": "https://epicgames.com/careers/jobs/6242257004?gh_jid=6242257004",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 55,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-126e9cd3-7424-485a-993d-e621e9ab60d3",
+   "title": "Staff Mechanical Design Engineer (PCS)",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-18",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/126e9cd3-7424-485a-993d-e621e9ab60d3",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 55,
+   "why": "Design engineering & AI · senior title · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-94737f92-590a-4293-a76f-6eb395501265",
+   "title": "Senior Mechanical Design Engineer - Reactivity Controls",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-18",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/94737f92-590a-4293-a76f-6eb395501265",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 55,
+   "why": "Design engineering & AI · senior title · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-44c93b08-7adf-4212-b416-7b44f36daeec",
+   "title": "Staff Turbomachinery Design Engineer ",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-18",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/44c93b08-7adf-4212-b416-7b44f36daeec",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 55,
+   "why": "Design engineering & AI · senior title · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-dc929d30-2730-4637-9b41-330f7ec4f76d",
+   "title": "Senior Turbomachinery Design Engineer ",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-18",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/dc929d30-2730-4637-9b41-330f7ec4f76d",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 55,
+   "why": "Design engineering & AI · senior title · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-5b09cbb9-45c6-431d-aa79-b7073ac483d2",
+   "title": "Senior Piping Stress Design Engineer (PCS)",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-18",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/5b09cbb9-45c6-431d-aa79-b7073ac483d2",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 55,
+   "why": "Design engineering & AI · senior title · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-3b45beac-b8bd-4ba6-b3e2-792c785b0e63",
+   "title": "Staff Piping Stress Design Engineer (PCS)",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-18",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/3b45beac-b8bd-4ba6-b3e2-792c785b0e63",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 55,
+   "why": "Design engineering & AI · senior title · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-a0576cda-a24f-4788-9cd4-cdd74098f96f",
+   "title": "Senior Mechanical Design Engineer - Space",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-16",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/a0576cda-a24f-4788-9cd4-cdd74098f96f",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 50,
+   "why": "Design engineering & AI · senior title · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Figma",
+   "watch": "Figma",
+   "id": "gh-figma-6251950004",
+   "title": "Director, Product Design - Systems & Infrastructure ",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-16",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-11-16"
+  },
+  {
+   "company": "Antares",
+   "watch": "Antares",
+   "id": "ashby-antares-50bccf80-ff98-4607-9eb0-96b3ab0ee6fa",
+   "title": "Senior Mechanical Design Engineer (PCS)",
+   "location": "Los Angeles",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-11-10",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/Antares/50bccf80-ff98-4607-9eb0-96b3ab0ee6fa",
+   "tracks": [
+    "eng",
+    "music"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 50,
+   "why": "Design engineering & AI · senior title · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Epic Games",
+   "watch": "Epic Games",
+   "id": "gh-epicgames-6239490004",
+   "title": "Art Director",
+   "location": "Cary,North Carolina,United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-03",
+   "salary": "",
+   "url": "https://epicgames.com/careers/jobs/6239490004?gh_jid=6239490004",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Figma",
+   "watch": "Figma",
+   "id": "gh-figma-6235282004",
+   "title": "Manager, Software Engineering - AI Design Systems",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-29",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-10-29"
+  },
+  {
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-5453173008",
+   "title": "Associate Art Director ",
+   "location": "US - United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-21",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5453173008?gh_jid=5453173008",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Huge",
+   "watch": "Huge",
+   "id": "gh-hugeinc-8268882",
+   "title": "Creative Director",
+   "location": "United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-12",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/hugeinc/jobs/8268882",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Naughty Dog",
+   "watch": "Naughty Dog",
+   "id": "gh-naughtydog-6205556004",
+   "title": "Senior Gameplay Animator - IGC/ Gameplay (Contingent)",
+   "location": "United States, Santa Monica, CA",
+   "remote": false,
+   "type": "",
+   "posted": "2026-09-22",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/naughtydog/jobs/6205556004",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Figma",
+   "watch": "Figma",
+   "id": "gh-figma-6201114004",
+   "title": "Director, Product Design - AI & Context",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-09-22",
+   "salary": "",
+   "url": "https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-09-22"
+  },
+  {
+   "company": "Roblox",
+   "watch": "Roblox",
+   "id": "gh-roblox-8167425",
+   "title": "Creative Director",
+   "location": "San Mateo, CA, United States",
+   "remote": false,
+   "type": "",
+   "posted": "2026-09-09",
+   "salary": "",
+   "url": "https://careers.roblox.com/jobs/8167425?gh_jid=8167425",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Patreon",
+   "watch": "Patreon",
+   "id": "ashby-patreon-27c0dac8-8f97-4090-b2e5-9ad6219621d8",
+   "title": "Product Design Manager",
+   "location": "New York",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-08-27",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/patreon/27c0dac8-8f97-4090-b2e5-9ad6219621d8",
+   "tracks": [
+    "uiux",
+    "music"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 50,
+   "why": "UI/UX & product · senior title · relocation city · on your watchlist · music industry",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-8015740",
+   "title": "Associate Director, Art Director",
+   "location": "NY, US, US, IL, US - Remote",
+   "remote": true,
+   "type": "",
+   "posted": "2026-06-18",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8015740",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Active Theory",
+   "watch": "Active Theory",
+   "id": "lever-activetheory-cfdf325c-0f91-4540-9238-6ebcb9d99d8b",
+   "title": "Executive Creative Director",
+   "location": "The Americas",
+   "remote": true,
+   "type": "Full-time",
+   "posted": "2026-05-14",
+   "salary": "",
+   "url": "https://jobs.lever.co/activetheory/cfdf325c-0f91-4540-9238-6ebcb9d99d8b",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "Motion & visual · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Linear",
+   "watch": "Linear",
+   "id": "ashby-linear-a264869e-f058-487c-ab7f-9b77dffa427c",
+   "title": "Senior / Staff Product Designer",
+   "location": "North America",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-04-23",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/linear/a264869e-f058-487c-ab7f-9b77dffa427c",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": true,
+   "score": 50,
+   "why": "UI/UX & product · senior title · remote · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "jobicy-169356",
@@ -778,6 +4943,26 @@
    "firstSeen": "2026-12-13"
   },
   {
+   "id": "himalayas-https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems",
+   "title": "Senior Product Designer, Design Systems",
+   "company": "360 Privacy",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-12-11",
+   "salary": "",
+   "url": "https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "remote",
+   "watchlist": false,
+   "score": 45,
+   "why": "UI/UX & product · senior title · remote",
+   "firstSeen": "2026-12-12"
+  },
+  {
    "id": "jobicy-168470",
    "title": "Director, Product Design - E-commerce",
    "company": "Babylist",
@@ -818,24 +5003,25 @@
    "firstSeen": "2026-12-12"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems",
-   "title": "Senior Product Designer, Design Systems",
-   "company": "360 Privacy",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-8477792",
+   "title": "Senior Motion Designer (6m FTC)",
+   "location": "Toronto",
+   "remote": false,
+   "type": "",
    "posted": "2026-12-11",
    "salary": "",
-   "url": "https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems?utm_source=api",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8477792",
    "tracks": [
-    "uiux"
+    "visual"
    ],
    "level": "senior",
-   "where": "remote",
-   "watchlist": false,
+   "where": "abroad",
+   "watchlist": true,
    "score": 45,
-   "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-12"
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer",
@@ -878,94 +5064,10 @@
    "firstSeen": "2026-12-12"
   },
   {
-   "id": "gh-figma-6251950004",
-   "title": "Director, Product Design - Systems & Infrastructure ",
-   "company": "Figma",
-   "watch": "Figma",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-11-16",
-   "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-11-16"
-  },
-  {
-   "id": "gh-figma-6235282004",
-   "title": "Manager, Software Engineering - AI Design Systems",
-   "company": "Figma",
-   "watch": "Figma",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-10-29",
-   "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-10-29"
-  },
-  {
-   "id": "gh-figma-6201114004",
-   "title": "Director, Product Design - AI & Context",
-   "company": "Figma",
-   "watch": "Figma",
-   "location": "San Francisco, CA • New York, NY • United States",
-   "remote": false,
-   "type": "",
-   "posted": "2026-09-22",
-   "salary": "",
-   "url": "https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-09-22"
-  },
-  {
-   "id": "gh-stripe-8031782",
-   "title": "Staff Product Designer, Risk",
-   "company": "Stripe",
-   "watch": "Stripe",
-   "location": "US Remote",
-   "remote": true,
-   "type": "",
-   "posted": "2026-07-08",
-   "salary": "",
-   "url": "https://stripe.com/jobs/search?gh_jid=8031782",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": true,
-   "score": 45,
-   "why": "UI/UX & product · senior title · remote · on your watchlist",
-   "firstSeen": "2026-07-08"
-  },
-  {
-   "id": "gh-duolingo-8979122002",
-   "title": "Director of Product Design",
    "company": "Duolingo",
    "watch": "Duolingo",
+   "id": "gh-duolingo-8979122002",
+   "title": "Director of Product Design",
    "location": "New York, NY; Pittsburgh, PA",
    "remote": false,
    "type": "",
@@ -978,9 +5080,93 @@
    "level": "senior",
    "where": "relocate",
    "watchlist": true,
-   "score": 40,
+   "score": 45,
    "why": "UI/UX & product · senior title · relocation city · on your watchlist",
    "firstSeen": "2026-12-10"
+  },
+  {
+   "company": "Squarespace",
+   "watch": "Squarespace",
+   "id": "gh-squarespace-8429741",
+   "title": "Associate Creative Director- Copy",
+   "location": "New York City",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-04",
+   "salary": "",
+   "url": "http://www.squarespace.com/about/careers?gh_jid=8429741",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 45,
+   "why": "Motion & visual · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000164837404",
+   "title": "Senior Technical Animator - [Rainbow Six Siege]",
+   "location": "Montreal, QC, ca",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-12-02",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000164837404",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "us",
+   "watchlist": true,
+   "score": 45,
+   "why": "Motion & visual · senior title · other US city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000163482809",
+   "title": "Senior Technical Animator - [Splinter Cell]",
+   "location": "Toronto, ON, ca",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-24",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163482809",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "us",
+   "watchlist": true,
+   "score": 45,
+   "why": "Motion & visual · senior title · other US city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Squarespace",
+   "watch": "Squarespace",
+   "id": "gh-squarespace-8356156",
+   "title": "Senior Brand Designer",
+   "location": "New York City",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-18",
+   "salary": "",
+   "url": "http://www.squarespace.com/about/careers?gh_jid=8356156",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 45,
+   "why": "Motion & visual · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing",
@@ -1003,24 +5189,46 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation",
-   "title": "Staff Motion Designer, Design Innovation",
-   "company": "Pinterest",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-08",
+   "company": "Supercell",
+   "watch": "Supercell",
+   "id": "ashby-supercell-93977a0f-ea2d-4a3f-9973-189b5ac322ca",
+   "title": "Senior Animator - Unannounced Game ",
+   "location": "Shanghai",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-12-09",
    "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "url": "https://jobs.ashbyhq.com/supercell/93977a0f-ea2d-4a3f-9973-189b5ac322ca",
    "tracks": [
     "visual"
    ],
    "level": "senior",
-   "where": "remote",
-   "watchlist": false,
+   "where": "abroad",
+   "watchlist": true,
    "score": 40,
-   "why": "Motion & visual · senior title · remote",
-   "firstSeen": "2026-12-08"
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Riot Games",
+   "watch": "Riot Games",
+   "id": "gh-riotgames-8415146",
+   "title": "Senior User Experience Designer - Unpublished R&D Product",
+   "location": "Shanghai, China",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-08",
+   "salary": "",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8415146?gh_jid=8415146",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 40,
+   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth",
@@ -1040,26 +5248,6 @@
    "watchlist": false,
    "score": 40,
    "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-06"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer",
-   "title": "Sr. UX Engineer",
-   "company": "Pinterest",
-   "location": "Anywhere in the World",
-   "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-06",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "tracks": [
-    "eng"
-   ],
-   "level": "senior",
-   "where": "remote",
-   "watchlist": false,
-   "score": 40,
-   "why": "Design engineering & AI · senior title · remote",
    "firstSeen": "2026-12-06"
   },
   {
@@ -1163,15 +5351,15 @@
    "firstSeen": "2026-12-04"
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
-   "title": "Sr. Product Designer - Measurement, Data, & AI",
-   "company": "Pinterest",
-   "location": "Anywhere in the World",
+   "id": "himalayas-https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems",
+   "title": "Staff Product Designer, Design Systems",
+   "company": "Luxury Presence",
+   "location": "United States",
    "remote": true,
-   "type": "Full-Time",
-   "posted": "2026-12-02",
-   "salary": "",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "type": "Full Time",
+   "posted": "2026-12-03",
+   "salary": "$210k–225k",
+   "url": "https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems?utm_source=api",
    "tracks": [
     "uiux"
    ],
@@ -1180,7 +5368,28 @@
    "watchlist": false,
    "score": 40,
    "why": "UI/UX & product · senior title · remote",
-   "firstSeen": "2026-12-02"
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-8438206",
+   "title": "Principal, Product Design",
+   "location": "Gran Buenos Aires, Argentina; Capital Federal, Buenos Aires, Argentina",
+   "remote": false,
+   "type": "",
+   "posted": "2026-12-03",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8438206",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 40,
+   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads",
@@ -1203,23 +5412,66 @@
    "firstSeen": "2026-12-15"
   },
   {
-   "id": "remoteok-1138411",
-   "title": "Staff Product Designer, Design Systems",
-   "company": "Luxury Presence",
-   "location": "US Only",
-   "remote": true,
-   "type": "",
-   "posted": "2026-12-01",
-   "salary": "$210k–225k",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411",
+   "company": "CD Projekt Red",
+   "watch": "CD Projekt Red",
+   "id": "sr-cdprojektred-744000164770925",
+   "title": "Senior 3D Motion Designer",
+   "location": "Warsaw, Masovian Voivodeship, pl",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-12-02",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/cdprojektred/744000164770925",
    "tracks": [
-    "uiux"
+    "visual"
    ],
    "level": "senior",
-   "where": "remote",
-   "watchlist": false,
+   "where": "abroad",
+   "watchlist": true,
    "score": 40,
-   "why": "UI/UX & product · senior title · remote",
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "CD Projekt Red",
+   "watch": "CD Projekt Red",
+   "id": "sr-cdprojektred-744000164772149",
+   "title": "Senior 2D Motion Designer",
+   "location": "Warsaw, Masovian Voivodeship, pl",
+   "remote": true,
+   "type": "Full-time",
+   "posted": "2026-12-02",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/cdprojektred/744000164772149",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 40,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "CD Projekt Red",
+   "watch": "CD Projekt Red",
+   "id": "sr-cdprojektred-744000164502039",
+   "title": "Senior Graphic Designer",
+   "location": "Warsaw, Masovian Voivodeship, pl",
+   "remote": true,
+   "type": "Full-time",
+   "posted": "2026-12-01",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/cdprojektred/744000164502039",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 40,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
    "firstSeen": "2026-12-17"
   },
   {
@@ -1264,6 +5516,27 @@
    "firstSeen": "2026-12-08"
   },
   {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000163694469",
+   "title": "Senior Technical Animator [Rainbow Six]",
+   "location": "Newcastle upon Tyne, England, gb",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-25",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163694469",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 40,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/carrot-manager-product-design",
    "title": "Manager, Product Design",
    "company": "Carrot",
@@ -1302,6 +5575,27 @@
    "score": 40,
    "why": "UI/UX & product · senior title · remote",
    "firstSeen": "2026-11-21"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-8405417",
+   "title": "Senior UX Researcher (d/f/m)",
+   "location": "Hamburg, Berlin",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-20",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8405417",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 40,
+   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "himalayas-https://himalayas.app/companies/ondo-finance/jobs/senior-product-designer-design-systems",
@@ -1344,10 +5638,10 @@
    "firstSeen": "2026-12-08"
   },
   {
-   "id": "gh-duolingo-8943317002",
-   "title": "Associate Creative Director",
    "company": "Duolingo",
    "watch": "Duolingo",
+   "id": "gh-duolingo-8943317002",
+   "title": "Associate Creative Director",
    "location": "New York, NY",
    "remote": false,
    "type": "",
@@ -1360,15 +5654,36 @@
    "level": "senior",
    "where": "relocate",
    "watchlist": true,
-   "score": 35,
+   "score": 40,
    "why": "Motion & visual · senior title · relocation city · on your watchlist",
    "firstSeen": "2026-11-13"
   },
   {
-   "id": "gh-discord-8933480002",
-   "title": "Senior Staff Brand Designer",
+   "company": "Turtle Rock Studios",
+   "watch": "Turtle Rock Studios",
+   "id": "gh-turtlerockstudios-4752042005",
+   "title": "Lead UX Designer",
+   "location": "Irvine, CA",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-09",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/turtlerockstudios/jobs/4752042005",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "us",
+   "watchlist": true,
+   "score": 40,
+   "why": "UI/UX & product · senior title · other US city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "company": "Discord",
    "watch": "Discord",
+   "id": "gh-discord-8933480002",
+   "title": "Senior Staff Brand Designer",
    "location": "San Francisco Bay Area",
    "remote": false,
    "type": "",
@@ -1381,9 +5696,219 @@
    "level": "senior",
    "where": "relocate",
    "watchlist": true,
-   "score": 35,
+   "score": 40,
    "why": "Motion & visual · senior title · relocation city · on your watchlist",
    "firstSeen": "2026-11-06"
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000156420839",
+   "title": "Senior Gameplay Animator - [Rainbow Six Siege]",
+   "location": "Montreal, QC, ca",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-10-19",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000156420839",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "us",
+   "watchlist": true,
+   "score": 40,
+   "why": "Motion & visual · senior title · other US city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000155799600",
+   "title": "Senior Technical Animator - [March of Giants]",
+   "location": "Montreal, QC, ca",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-10-15",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000155799600",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "us",
+   "watchlist": true,
+   "score": 40,
+   "why": "Motion & visual · senior title · other US city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000155311205",
+   "title": "Senior Gameplay Animator - [March of Giants]",
+   "location": "Montreal, QC, ca",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-10-13",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000155311205",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "us",
+   "watchlist": true,
+   "score": 40,
+   "why": "Motion & visual · senior title · other US city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Duolingo",
+   "watch": "Duolingo",
+   "id": "gh-duolingo-8729596002",
+   "title": "Staff Product Designer, Monetization",
+   "location": "New York, NY; Pittsburgh, PA",
+   "remote": false,
+   "type": "",
+   "posted": "2026-08-25",
+   "salary": "",
+   "url": "https://careers.duolingo.com/jobs/8729596002?gh_jid=8729596002",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 40,
+   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-08-25"
+  },
+  {
+   "company": "Discord",
+   "watch": "Discord",
+   "id": "gh-discord-8731898002",
+   "title": "Senior Product Designer, Consumer Revenue",
+   "location": "San Francisco Bay Area",
+   "remote": false,
+   "type": "",
+   "posted": "2026-08-20",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8731898002",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 40,
+   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-08-20"
+  },
+  {
+   "company": "Active Theory",
+   "watch": "Active Theory",
+   "id": "lever-activetheory-0cd0087b-3992-4ada-ac2c-c5e6a07df796",
+   "title": "Associate Creative Director",
+   "location": "Global (US timezone)",
+   "remote": true,
+   "type": "Full-time",
+   "posted": "2026-05-19",
+   "salary": "",
+   "url": "https://jobs.lever.co/activetheory/0cd0087b-3992-4ada-ac2c-c5e6a07df796",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "us",
+   "watchlist": true,
+   "score": 40,
+   "why": "Motion & visual · senior title · other US city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Duolingo",
+   "watch": "Duolingo",
+   "id": "gh-duolingo-8489189002",
+   "title": "Senior Product Designer",
+   "location": "New York, NY; Pittsburgh, PA",
+   "remote": false,
+   "type": "",
+   "posted": "2026-04-01",
+   "salary": "",
+   "url": "https://careers.duolingo.com/jobs/8489189002?gh_jid=8489189002",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 40,
+   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-04-01"
+  },
+  {
+   "company": "Vercel",
+   "watch": "Vercel",
+   "id": "gh-vercel-5579560004",
+   "title": "Senior Brand Designer",
+   "location": "Hybrid - San Francisco, New York City",
+   "remote": false,
+   "type": "",
+   "posted": "2025-07-08",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/vercel/jobs/5579560004",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "relocate",
+   "watchlist": true,
+   "score": 40,
+   "why": "Motion & visual · senior title · relocation city · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-5428967008",
+   "title": "Senior Motion Designer",
+   "location": "ES - Barcelona, Spain",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-13",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5428967008?gh_jid=5428967008",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-8372056",
+   "title": "Mid/Senior Motion Designer",
+   "location": "Budapest",
+   "remote": false,
+   "type": "",
+   "posted": "2026-11-10",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8372056",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "himalayas-https://himalayas.app/companies/abridge/jobs/member-of-design-staff-product-design",
@@ -1406,6 +5931,174 @@
    "firstSeen": "2026-12-08"
   },
   {
+   "company": "CD Projekt Red",
+   "watch": "CD Projekt Red",
+   "id": "sr-cdprojektred-744000159199039",
+   "title": "Brand Art Director",
+   "location": "Warsaw, Masovian Voivodeship, pl",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-11-02",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/cdprojektred/744000159199039",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000158794833",
+   "title": "Art Director [Art Team]",
+   "location": "Chengdu, Sichuan, cn",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-10-30",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000158794833",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000158551049",
+   "title": "Lead Animator",
+   "location": "Chengdu, Sichuan, cn",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-10-29",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000158551049",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Jitter",
+   "watch": "Jitter",
+   "id": "ashby-jitter-video-4dd4f04b-4bfb-430f-975c-bee64e30adef",
+   "title": "Senior Product Designer",
+   "location": "Paris",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-10-29",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/jitter-video/4dd4f04b-4bfb-430f-975c-bee64e30adef",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Pinterest",
+   "watch": "Pinterest",
+   "id": "gh-pinterest-8268340",
+   "title": "Lead Art Director",
+   "location": "London, UK",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-22",
+   "salary": "",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268340",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Supercell",
+   "watch": "Supercell",
+   "id": "ashby-supercell-54dd1d43-0075-496a-8948-a5f9375f5960",
+   "title": "Senior UX/UI Artist, Clash Royale",
+   "location": "Helsinki",
+   "remote": false,
+   "type": "FullTime",
+   "posted": "2026-10-19",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/supercell/54dd1d43-0075-496a-8948-a5f9375f5960",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Ubisoft",
+   "watch": "Ubisoft",
+   "id": "sr-ubisoft2-744000156341980",
+   "title": "Senior Gameplay Animator [Tom Clancy's The Division 3]",
+   "location": "Malmö, Skåne County, se",
+   "remote": false,
+   "type": "Full-time",
+   "posted": "2026-10-19",
+   "salary": "",
+   "url": "https://jobs.smartrecruiters.com/ubisoft2/744000156341980",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-8249168",
+   "title": "Art Director (Brand Creative)",
+   "location": "Budapest",
+   "remote": false,
+   "type": "",
+   "posted": "2026-10-02",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8249168",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer",
    "title": "Senior UX Designer",
    "company": "Seat Geek",
@@ -1426,46 +6119,46 @@
    "firstSeen": "2026-09-30"
   },
   {
-   "id": "gh-duolingo-8729596002",
-   "title": "Staff Product Designer, Monetization",
-   "company": "Duolingo",
-   "watch": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
+   "company": "Riot Games",
+   "watch": "Riot Games",
+   "id": "gh-riotgames-8187637",
+   "title": "Senior UX Designer  –  Unpublished R&D Product",
+   "location": "Sydney, Australia",
    "remote": false,
    "type": "",
-   "posted": "2026-08-25",
+   "posted": "2026-09-14",
    "salary": "",
-   "url": "https://careers.duolingo.com/jobs/8729596002?gh_jid=8729596002",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8187637?gh_jid=8187637",
    "tracks": [
     "uiux"
    ],
    "level": "senior",
-   "where": "relocate",
+   "where": "abroad",
    "watchlist": true,
    "score": 35,
-   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-08-25"
+   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
-   "id": "gh-discord-8731898002",
-   "title": "Senior Product Designer, Consumer Revenue",
-   "company": "Discord",
-   "watch": "Discord",
-   "location": "San Francisco Bay Area",
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-5407171008",
+   "title": "Art Director",
+   "location": "CH - Shanghai, China",
    "remote": false,
    "type": "",
-   "posted": "2026-08-20",
+   "posted": "2026-09-04",
    "salary": "",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8731898002",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5407171008?gh_jid=5407171008",
    "tracks": [
-    "uiux"
+    "visual"
    ],
    "level": "senior",
-   "where": "relocate",
+   "where": "abroad",
    "watchlist": true,
    "score": 35,
-   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-08-20"
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "remoteok-1135305",
@@ -1508,25 +6201,67 @@
    "firstSeen": "2026-07-17"
   },
   {
-   "id": "gh-duolingo-8489189002",
-   "title": "Senior Product Designer",
-   "company": "Duolingo",
-   "watch": "Duolingo",
-   "location": "New York, NY; Pittsburgh, PA",
+   "company": "Scopely",
+   "watch": "Scopely",
+   "id": "gh-scopely-5238547008",
+   "title": "Senior UX Designer - Monster Hunter Now | シニアUXデザイナ - モンスターハンターナウ",
+   "location": "JP - Tokyo, Japan",
    "remote": false,
    "type": "",
-   "posted": "2026-04-01",
+   "posted": "2026-06-26",
    "salary": "",
-   "url": "https://careers.duolingo.com/jobs/8489189002?gh_jid=8489189002",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5238547008?gh_jid=5238547008",
    "tracks": [
     "uiux"
    ],
    "level": "senior",
-   "where": "relocate",
+   "where": "abroad",
    "watchlist": true,
    "score": 35,
-   "why": "UI/UX & product · senior title · relocation city · on your watchlist",
-   "firstSeen": "2026-04-01"
+   "why": "UI/UX & product · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "DEPT",
+   "watch": "DEPT",
+   "id": "gh-dept-7674350",
+   "title": "Associate Creative Director, Copy ",
+   "location": "London",
+   "remote": false,
+   "type": "",
+   "posted": "2026-04-14",
+   "salary": "",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/7674350",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "company": "Supercell",
+   "watch": "Supercell",
+   "id": "ashby-supercell-f5eddac0-3d89-4224-8301-bde715e2dde2",
+   "title": "Art Director, Clash of Clans",
+   "location": "Helsinki",
+   "remote": true,
+   "type": "FullTime",
+   "posted": "2026-04-10",
+   "salary": "",
+   "url": "https://jobs.ashbyhq.com/supercell/f5eddac0-3d89-4224-8301-bde715e2dde2",
+   "tracks": [
+    "visual"
+   ],
+   "level": "senior",
+   "where": "abroad",
+   "watchlist": true,
+   "score": 35,
+   "why": "Motion & visual · senior title · abroad, likely needs a visa · on your watchlist",
+   "firstSeen": "2026-12-17"
   }
  ]
 }
