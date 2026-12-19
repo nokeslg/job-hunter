@@ -16,6 +16,21 @@ The look is a placeholder: every colour, font and spacing value lives in `site/t
 Free, no key needed: Remotive, Remote OK, Himalayas, Jobicy, We Work Remotely (design), The Muse (Design & UX), plus every company in the watchlist.
 Optional: Adzuna, which adds Kansas City and Lawrence listings from many local boards. Get a free key at developer.adzuna.com and add `ADZUNA_APP_ID` and `ADZUNA_APP_KEY` under Settings → Secrets and variables → Actions.
 
+Optional: JSearch, which brings in LinkedIn, Indeed, Glassdoor and ZipRecruiter listings (through Google for Jobs). Its free Basic plan on RapidAPI allows 200 requests a month, needs no card, and stops at the limit instead of charging. Job Hunter never uses more than that:
+
+- It pulls at most once a day, 3 queries a day (each query is 10 pages, up to 100 jobs, billed as 2 requests), about 180 requests a month.
+- It reads how many requests are left from RapidAPI and spreads them evenly over the days until the quota resets, always holding 8 back.
+- Queries rotate (product designer, UI/UX, junior product designer, Kansas City, remote UX, visual, motion, design engineer), and each asks only for jobs posted since its last turn.
+- Every job it pulls stays on the dashboard for 30 days (`data/jsearch-cache.json`); usage is logged in `data/jsearch-state.json`.
+
+To turn it on:
+1. Sign up at rapidapi.com and open the JSearch API (by OpenWeb Ninja).
+2. On its Pricing tab, subscribe to **Basic**. It should say $0 a month. If it asks for a card, stop: that's not the free plan.
+3. Copy your `X-RapidAPI-Key` from the API's Playground page.
+4. In this repo, go to Settings → Secrets and variables → Actions → New repository secret. Name it `RAPIDAPI_KEY` and paste the key.
+
+The next morning's refresh starts pulling. Without the secret, JSearch is skipped and nothing else changes.
+
 ## Turn it on
 
 1. Put these files in a GitHub repo.

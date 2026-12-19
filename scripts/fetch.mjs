@@ -2,6 +2,7 @@
 // Node 20+, no dependencies.  Usage: node scripts/fetch.mjs [--offline file.json]
 import { readFile, writeFile } from 'node:fs/promises';
 import { classify, dedupe } from './score.mjs';
+import { jsearch } from './jsearch.mjs';
 
 const root = new URL('..', import.meta.url);
 const read = async p => JSON.parse(await readFile(new URL(p, root), 'utf8'));
@@ -63,6 +64,7 @@ const SOURCES = {
     }
     return out;
   },
+  jsearch,
   async adzuna() {
     const { ADZUNA_APP_ID: id, ADZUNA_APP_KEY: key } = process.env;
     if (!id || !key) throw new Error('skipped: no ADZUNA keys set');
@@ -181,7 +183,7 @@ async function collect() {
   const raw = [], sources = [];
   let boards = {};
   const run = async (name, fn) => {
-    try { const jobs = await fn(); raw.push(...jobs); sources.push({ name, ok: true, count: jobs.length }); }
+    try { const res = await fn(); const jobs = Array.isArray(res) ? res : res.jobs; raw.push(...jobs); sources.push({ name, ok: true, count: jobs.length, ...(res.note && { note: res.note }) }); }
     catch (e) { sources.push({ name, ok: false, count: 0, error: String(e.message || e).slice(0, 140) }); }
   };
   await Promise.all([
