@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:45:13.310Z",
+ "generated": "2026-12-23T19:23:49.439Z",
  "sample": false,
  "sources": [
   {
@@ -17,12 +17,7 @@
   {
    "name": "remotive",
    "ok": true,
-   "count": 13
-  },
-  {
-   "name": "weworkremotely",
-   "ok": true,
-   "count": 34
+   "count": 12
   },
   {
    "name": "themuse",
@@ -31,9 +26,9 @@
    "error": "HTTP 404"
   },
   {
-   "name": "himalayas",
+   "name": "weworkremotely",
    "ok": true,
-   "count": 100
+   "count": 35
   },
   {
    "name": "jobicy",
@@ -41,14 +36,19 @@
    "count": 100
   },
   {
+   "name": "himalayas",
+   "ok": true,
+   "count": 100
+  },
+  {
    "name": "remoteok",
    "ok": true,
-   "count": 67
+   "count": 70
   },
   {
    "name": "watchlist careers",
    "ok": true,
-   "count": 2822,
+   "count": 2806,
    "note": "71 boards read, 0 failed, 176 with no public board found"
   }
  ],
@@ -1881,12 +1881,12 @@
    "checked": "2026-12-17",
    "count": 0
   },
-  "Spitfire Audio": {
-   "ats": "workable",
-   "token": "spitfireaudio",
-   "url": "https://apply.workable.com/spitfireaudio/",
+  "ElevenLabs": {
+   "ats": "ashby",
+   "token": "elevenlabs",
+   "url": "https://jobs.ashbyhq.com/elevenlabs",
    "checked": "2026-12-17",
-   "count": 0
+   "count": 74
   },
   "Moises": {
    "none": true,
@@ -1907,10 +1907,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Output": {
-   "ats": "ashby",
-   "token": "outputinc",
-   "url": "https://jobs.ashbyhq.com/outputinc",
+  "Yousician": {
+   "ats": "greenhouse",
+   "token": "yousician",
+   "url": "https://boards.greenhouse.io/yousician",
    "checked": "2026-12-17",
    "count": 1
   },
@@ -1922,12 +1922,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Suno": {
-   "ats": "ashby",
-   "token": "suno",
-   "url": "https://jobs.ashbyhq.com/suno",
+  "Universal Audio": {
+   "ats": "greenhouse",
+   "token": "universalaudio",
+   "url": "https://boards.greenhouse.io/universalaudio",
    "checked": "2026-12-17",
-   "count": 44
+   "count": 0
   },
   "LANDR": {
    "none": true,
@@ -1968,17 +1968,6 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Yousician": {
-   "ats": "greenhouse",
-   "token": "yousician",
-   "url": "https://boards.greenhouse.io/yousician",
-   "checked": "2026-12-17",
-   "count": 1
-  },
-  "Kobalt": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "Fender": {
    "ats": "greenhouse",
    "token": "fender",
@@ -1986,26 +1975,37 @@
    "checked": "2026-12-17",
    "count": 18
   },
-  "Universal Audio": {
-   "ats": "greenhouse",
-   "token": "universalaudio",
-   "url": "https://boards.greenhouse.io/universalaudio",
+  "Kobalt": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Spitfire Audio": {
+   "ats": "workable",
+   "token": "spitfireaudio",
+   "url": "https://apply.workable.com/spitfireaudio/",
    "checked": "2026-12-17",
    "count": 0
+  },
+  "Suno": {
+   "ats": "ashby",
+   "token": "suno",
+   "url": "https://jobs.ashbyhq.com/suno",
+   "checked": "2026-12-17",
+   "count": 44
+  },
+  "Output": {
+   "ats": "ashby",
+   "token": "outputinc",
+   "url": "https://jobs.ashbyhq.com/outputinc",
+   "checked": "2026-12-17",
+   "count": 1
   },
   "Patreon": {
    "ats": "ashby",
    "token": "patreon",
    "url": "https://jobs.ashbyhq.com/patreon",
    "checked": "2026-12-17",
-   "count": 11
-  },
-  "ElevenLabs": {
-   "ats": "ashby",
-   "token": "elevenlabs",
-   "url": "https://jobs.ashbyhq.com/elevenlabs",
-   "checked": "2026-12-17",
-   "count": 79
+   "count": 10
   },
   "Sony Music": {
    "none": true,
@@ -2094,12 +2094,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Epidemic Sound": {
-   "ats": "ashby",
-   "token": "epidemic-sound",
-   "url": "https://jobs.ashbyhq.com/epidemic-sound",
+  "DistroKid": {
+   "ats": "greenhouse",
+   "token": "distrokid",
+   "url": "https://boards.greenhouse.io/distrokid",
    "checked": "2026-12-17",
-   "count": 30
+   "count": 1
   },
   "Twitch": {
    "ats": "greenhouse",
@@ -2108,12 +2108,12 @@
    "checked": "2026-12-17",
    "count": 46
   },
-  "DistroKid": {
-   "ats": "greenhouse",
-   "token": "distrokid",
-   "url": "https://boards.greenhouse.io/distrokid",
+  "Epidemic Sound": {
+   "ats": "ashby",
+   "token": "epidemic-sound",
+   "url": "https://jobs.ashbyhq.com/epidemic-sound",
    "checked": "2026-12-17",
-   "count": 0
+   "count": 30
   },
   "Blizzard Entertainment": {
    "none": true,
@@ -2131,17 +2131,6 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Discord": {
-   "ats": "greenhouse",
-   "token": "discord",
-   "url": "https://boards.greenhouse.io/discord",
-   "checked": "2026-12-17",
-   "count": 24
-  },
-  "Valve": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "Epic Games": {
    "ats": "greenhouse",
    "token": "epicgames",
@@ -2149,12 +2138,23 @@
    "checked": "2026-12-17",
    "count": 105
   },
+  "Valve": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
   "Riot Games": {
    "ats": "greenhouse",
    "token": "riotgames",
    "url": "https://boards.greenhouse.io/riotgames",
    "checked": "2026-12-17",
    "count": 189
+  },
+  "Discord": {
+   "ats": "greenhouse",
+   "token": "discord",
+   "url": "https://boards.greenhouse.io/discord",
+   "checked": "2026-12-17",
+   "count": 27
   },
   "Santa Monica Studio": {
    "none": true,
@@ -2171,12 +2171,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Naughty Dog": {
-   "ats": "greenhouse",
-   "token": "naughtydog",
-   "url": "https://boards.greenhouse.io/naughtydog",
+  "Spotify": {
+   "ats": "lever",
+   "token": "spotify",
+   "url": "https://jobs.lever.co/spotify",
    "checked": "2026-12-17",
-   "count": 1
+   "count": 0
   },
   "Xbox": {
    "none": true,
@@ -2194,6 +2194,13 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "Naughty Dog": {
+   "ats": "greenhouse",
+   "token": "naughtydog",
+   "url": "https://boards.greenhouse.io/naughtydog",
+   "checked": "2026-12-17",
+   "count": 1
+  },
   "Insomniac Games": {
    "ats": "greenhouse",
    "token": "insomniac",
@@ -2206,14 +2213,7 @@
    "token": "sonyinteractiveentertainmentglobal",
    "url": "https://boards.greenhouse.io/sonyinteractiveentertainmentglobal",
    "checked": "2026-12-17",
-   "count": 169
-  },
-  "Universal Music Group": {
-   "ats": "smartrecruiters",
-   "token": "universalmusicgroup",
-   "url": "https://careers.smartrecruiters.com/universalmusicgroup",
-   "checked": "2026-12-17",
-   "count": 0
+   "count": 168
   },
   "Unity": {
    "none": true,
@@ -2238,12 +2238,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "thatgamecompany": {
-   "ats": "ashby",
-   "token": "thatgamecompany",
-   "url": "https://jobs.ashbyhq.com/thatgamecompany",
+  "Rockstar Games": {
+   "ats": "greenhouse",
+   "token": "rockstargames",
+   "url": "https://boards.greenhouse.io/rockstargames",
    "checked": "2026-12-17",
-   "count": 39
+   "count": 18
   },
   "Supergiant Games": {
    "none": true,
@@ -2281,12 +2281,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Rockstar Games": {
+  "Roblox": {
    "ats": "greenhouse",
-   "token": "rockstargames",
-   "url": "https://boards.greenhouse.io/rockstargames",
+   "token": "roblox",
+   "url": "https://boards.greenhouse.io/roblox",
    "checked": "2026-12-17",
-   "count": 18
+   "count": 256
   },
   "Hello Games": {
    "none": true,
@@ -2300,6 +2300,20 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "Universal Music Group": {
+   "ats": "smartrecruiters",
+   "token": "universalmusicgroup",
+   "url": "https://careers.smartrecruiters.com/universalmusicgroup",
+   "checked": "2026-12-17",
+   "count": 0
+  },
+  "thatgamecompany": {
+   "ats": "ashby",
+   "token": "thatgamecompany",
+   "url": "https://jobs.ashbyhq.com/thatgamecompany",
+   "checked": "2026-12-17",
+   "count": 39
+  },
   "Supercell": {
    "ats": "ashby",
    "token": "supercell",
@@ -2307,26 +2321,12 @@
    "checked": "2026-12-17",
    "count": 32
   },
-  "Live Nation": {
-   "ats": "smartrecruiters",
-   "token": "livenationentertainment",
-   "url": "https://careers.smartrecruiters.com/livenationentertainment",
+  "Sofar Sounds": {
+   "ats": "lever",
+   "token": "sofarsounds",
+   "url": "https://jobs.lever.co/sofarsounds",
    "checked": "2026-12-17",
-   "count": 1
-  },
-  "Roblox": {
-   "ats": "greenhouse",
-   "token": "roblox",
-   "url": "https://boards.greenhouse.io/roblox",
-   "checked": "2026-12-17",
-   "count": 257
-  },
-  "Gearbox Software": {
-   "ats": "greenhouse",
-   "token": "gearbox",
-   "url": "https://boards.greenhouse.io/gearbox",
-   "checked": "2026-12-17",
-   "count": 0
+   "count": 10
   },
   "Hi-Rez Studios": {
    "none": true,
@@ -2340,12 +2340,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Scopely": {
-   "ats": "greenhouse",
-   "token": "scopely",
-   "url": "https://boards.greenhouse.io/scopely",
+  "Musixmatch": {
+   "ats": "lever",
+   "token": "musixmatch",
+   "url": "https://jobs.lever.co/musixmatch",
    "checked": "2026-12-17",
-   "count": 158
+   "count": 6
   },
   "Square Enix": {
    "none": true,
@@ -2367,12 +2367,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Crystal Dynamics": {
-   "ats": "greenhouse",
-   "token": "crystaldynamics",
-   "url": "https://boards.greenhouse.io/crystaldynamics",
+  "Live Nation": {
+   "ats": "smartrecruiters",
+   "token": "livenationentertainment",
+   "url": "https://careers.smartrecruiters.com/livenationentertainment",
    "checked": "2026-12-17",
-   "count": 6
+   "count": 1
   },
   "Rive": {
    "none": true,
@@ -2390,37 +2390,37 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Turtle Rock Studios": {
+  "Scopely": {
    "ats": "greenhouse",
-   "token": "turtlerockstudios",
-   "url": "https://boards.greenhouse.io/turtlerockstudios",
+   "token": "scopely",
+   "url": "https://boards.greenhouse.io/scopely",
    "checked": "2026-12-17",
-   "count": 2
+   "count": 157
   },
   "Spline": {
    "none": true,
    "checked": "2026-12-17"
   },
-  "Bandai Namco": {
+  "Gearbox Software": {
    "ats": "greenhouse",
-   "token": "bandainamco",
-   "url": "https://boards.greenhouse.io/bandainamco",
-   "checked": "2026-12-17",
-   "count": 1
-  },
-  "Webflow": {
-   "ats": "greenhouse",
-   "token": "webflow",
-   "url": "https://boards.greenhouse.io/webflow",
+   "token": "gearbox",
+   "url": "https://boards.greenhouse.io/gearbox",
    "checked": "2026-12-17",
    "count": 0
   },
-  "Figma": {
+  "Crystal Dynamics": {
    "ats": "greenhouse",
-   "token": "figma",
-   "url": "https://boards.greenhouse.io/figma",
+   "token": "crystaldynamics",
+   "url": "https://boards.greenhouse.io/crystaldynamics",
    "checked": "2026-12-17",
-   "count": 152
+   "count": 6
+  },
+  "Linear": {
+   "ats": "ashby",
+   "token": "linear",
+   "url": "https://jobs.ashbyhq.com/linear",
+   "checked": "2026-12-17",
+   "count": 30
   },
   "The Browser Company": {
    "none": true,
@@ -2430,26 +2430,26 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Musixmatch": {
-   "ats": "lever",
-   "token": "musixmatch",
-   "url": "https://jobs.lever.co/musixmatch",
+  "Turtle Rock Studios": {
+   "ats": "greenhouse",
+   "token": "turtlerockstudios",
+   "url": "https://boards.greenhouse.io/turtlerockstudios",
    "checked": "2026-12-17",
-   "count": 6
+   "count": 2
   },
-  "Miro": {
-   "ats": "ashby",
-   "token": "miro",
-   "url": "https://jobs.ashbyhq.com/miro",
+  "Webflow": {
+   "ats": "greenhouse",
+   "token": "webflow",
+   "url": "https://boards.greenhouse.io/webflow",
    "checked": "2026-12-17",
-   "count": 11
+   "count": 0
   },
-  "Ubisoft": {
-   "ats": "smartrecruiters",
-   "token": "ubisoft2",
-   "url": "https://careers.smartrecruiters.com/ubisoft2",
+  "Bandai Namco": {
+   "ats": "greenhouse",
+   "token": "bandainamco",
+   "url": "https://boards.greenhouse.io/bandainamco",
    "checked": "2026-12-17",
-   "count": 100
+   "count": 1
   },
   "Cosmos": {
    "none": true,
@@ -2459,19 +2459,19 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Linear": {
-   "ats": "ashby",
-   "token": "linear",
-   "url": "https://jobs.ashbyhq.com/linear",
+  "Warner Music Group": {
+   "ats": "lever",
+   "token": "wmg",
+   "url": "https://jobs.lever.co/wmg",
    "checked": "2026-12-17",
-   "count": 33
+   "count": 34
   },
-  "CD Projekt Red": {
-   "ats": "smartrecruiters",
-   "token": "cdprojektred",
-   "url": "https://careers.smartrecruiters.com/cdprojektred",
+  "Figma": {
+   "ats": "greenhouse",
+   "token": "figma",
+   "url": "https://boards.greenhouse.io/figma",
    "checked": "2026-12-17",
-   "count": 38
+   "count": 152
   },
   "Maxon": {
    "none": true,
@@ -2481,30 +2481,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Midjourney": {
-   "ats": "ashby",
-   "token": "midjourney",
-   "url": "https://jobs.ashbyhq.com/midjourney",
+  "Ubisoft": {
+   "ats": "smartrecruiters",
+   "token": "ubisoft2",
+   "url": "https://careers.smartrecruiters.com/ubisoft2",
    "checked": "2026-12-17",
-   "count": 10
-  },
-  "Pika": {
-   "ats": "ashby",
-   "token": "pika",
-   "url": "https://jobs.ashbyhq.com/pika",
-   "checked": "2026-12-17",
-   "count": 12
-  },
-  "Luma AI": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "Sofar Sounds": {
-   "ats": "lever",
-   "token": "sofarsounds",
-   "url": "https://jobs.lever.co/sofarsounds",
-   "checked": "2026-12-17",
-   "count": 10
+   "count": 100
   },
   "Vercel": {
    "ats": "greenhouse",
@@ -2513,33 +2495,51 @@
    "checked": "2026-12-17",
    "count": 81
   },
+  "Luma AI": {
+   "none": true,
+   "checked": "2026-12-17"
+  },
+  "Miro": {
+   "ats": "ashby",
+   "token": "miro",
+   "url": "https://jobs.ashbyhq.com/miro",
+   "checked": "2026-12-17",
+   "count": 11
+  },
+  "Notion": {
+   "ats": "ashby",
+   "token": "notion",
+   "url": "https://jobs.ashbyhq.com/notion",
+   "checked": "2026-12-17",
+   "count": 174
+  },
   "Squarespace": {
    "ats": "greenhouse",
    "token": "squarespace",
    "url": "https://boards.greenhouse.io/squarespace",
    "checked": "2026-12-17",
-   "count": 27
+   "count": 28
   },
   "Pinterest": {
    "ats": "greenhouse",
    "token": "pinterest",
    "url": "https://boards.greenhouse.io/pinterest",
    "checked": "2026-12-17",
-   "count": 122
+   "count": 130
   },
-  "Ideogram": {
-   "ats": "ashby",
-   "token": "ideogram",
-   "url": "https://jobs.ashbyhq.com/ideogram",
+  "CD Projekt Red": {
+   "ats": "smartrecruiters",
+   "token": "cdprojektred",
+   "url": "https://careers.smartrecruiters.com/cdprojektred",
    "checked": "2026-12-17",
-   "count": 2
+   "count": 38
   },
-  "Krea": {
+  "Midjourney": {
    "ats": "ashby",
-   "token": "krea",
-   "url": "https://jobs.ashbyhq.com/krea",
+   "token": "midjourney",
+   "url": "https://jobs.ashbyhq.com/midjourney",
    "checked": "2026-12-17",
-   "count": 16
+   "count": 10
   },
   "Panic": {
    "none": true,
@@ -2553,12 +2553,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Notion": {
+  "Pika": {
    "ats": "ashby",
-   "token": "notion",
-   "url": "https://jobs.ashbyhq.com/notion",
+   "token": "pika",
+   "url": "https://jobs.ashbyhq.com/pika",
    "checked": "2026-12-17",
-   "count": 176
+   "count": 12
   },
   "Raycast": {
    "none": true,
@@ -2568,19 +2568,19 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Jitter": {
+  "Ideogram": {
    "ats": "ashby",
-   "token": "jitter-video",
-   "url": "https://jobs.ashbyhq.com/jitter-video",
+   "token": "ideogram",
+   "url": "https://jobs.ashbyhq.com/ideogram",
    "checked": "2026-12-17",
-   "count": 3
+   "count": 2
   },
-  "Vizcom": {
+  "Krea": {
    "ats": "ashby",
-   "token": "vizcom",
-   "url": "https://jobs.ashbyhq.com/vizcom",
+   "token": "krea",
+   "url": "https://jobs.ashbyhq.com/krea",
    "checked": "2026-12-17",
-   "count": 9
+   "count": 12
   },
   "Gunner": {
    "none": true,
@@ -2594,12 +2594,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Duolingo": {
-   "ats": "greenhouse",
-   "token": "duolingo",
-   "url": "https://boards.greenhouse.io/duolingo",
+  "Vizcom": {
+   "ats": "ashby",
+   "token": "vizcom",
+   "url": "https://jobs.ashbyhq.com/vizcom",
    "checked": "2026-12-17",
-   "count": 61
+   "count": 9
   },
   "Ordinary Folk": {
    "none": true,
@@ -2637,12 +2637,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "ManvsMachine": {
+  "Duolingo": {
    "ats": "greenhouse",
-   "token": "manvsmachine",
-   "url": "https://boards.greenhouse.io/manvsmachine",
+   "token": "duolingo",
+   "url": "https://boards.greenhouse.io/duolingo",
    "checked": "2026-12-17",
-   "count": 1
+   "count": 61
   },
   "Gretel": {
    "none": true,
@@ -2664,12 +2664,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Huge": {
-   "ats": "greenhouse",
-   "token": "hugeinc",
-   "url": "https://boards.greenhouse.io/hugeinc",
+  "Active Theory": {
+   "ats": "lever",
+   "token": "activetheory",
+   "url": "https://jobs.lever.co/activetheory",
    "checked": "2026-12-17",
-   "count": 14
+   "count": 4
   },
   "R/GA": {
    "none": true,
@@ -2679,12 +2679,12 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Canva": {
-   "ats": "smartrecruiters",
-   "token": "canva",
-   "url": "https://careers.smartrecruiters.com/canva",
+  "Jitter": {
+   "ats": "ashby",
+   "token": "jitter-video",
+   "url": "https://jobs.ashbyhq.com/jitter-video",
    "checked": "2026-12-17",
-   "count": 33
+   "count": 3
   },
   "Lusion": {
    "none": true,
@@ -2710,10 +2710,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "LottieFiles": {
-   "ats": "smartrecruiters",
-   "token": "lottiefiles",
-   "url": "https://careers.smartrecruiters.com/lottiefiles",
+  "ManvsMachine": {
+   "ats": "greenhouse",
+   "token": "manvsmachine",
+   "url": "https://boards.greenhouse.io/manvsmachine",
    "checked": "2026-12-17",
    "count": 1
   },
@@ -2729,23 +2729,23 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Instrument": {
-   "ats": "lever",
-   "token": "instrument",
-   "url": "https://jobs.lever.co/instrument",
+  "Canva": {
+   "ats": "smartrecruiters",
+   "token": "canva",
+   "url": "https://careers.smartrecruiters.com/canva",
    "checked": "2026-12-17",
-   "count": 2
+   "count": 31
   },
   "Netflix": {
    "none": true,
    "checked": "2026-12-17"
   },
-  "Elgato": {
-   "ats": "smartrecruiters",
-   "token": "elgato",
-   "url": "https://careers.smartrecruiters.com/elgato",
+  "Huge": {
+   "ats": "greenhouse",
+   "token": "hugeinc",
+   "url": "https://boards.greenhouse.io/hugeinc",
    "checked": "2026-12-17",
-   "count": 4
+   "count": 15
   },
   "Adult Swim": {
    "none": true,
@@ -2756,12 +2756,12 @@
    "token": "dept",
    "url": "https://boards.greenhouse.io/dept",
    "checked": "2026-12-17",
-   "count": 235
+   "count": 230
   },
-  "Liquid Death": {
+  "Laika": {
    "ats": "greenhouse",
-   "token": "liquiddeath",
-   "url": "https://boards.greenhouse.io/liquiddeath",
+   "token": "laika",
+   "url": "https://boards.greenhouse.io/laika",
    "checked": "2026-12-17",
    "count": 1
   },
@@ -2781,10 +2781,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "Laika": {
+  "Liquid Death": {
    "ats": "greenhouse",
-   "token": "laika",
-   "url": "https://boards.greenhouse.io/laika",
+   "token": "liquiddeath",
+   "url": "https://boards.greenhouse.io/liquiddeath",
    "checked": "2026-12-17",
    "count": 1
   },
@@ -2795,12 +2795,33 @@
    "checked": "2026-12-17",
    "count": 85
   },
-  "Procreate": {
-   "ats": "lever",
-   "token": "procreate",
-   "url": "https://jobs.lever.co/procreate",
+  "LottieFiles": {
+   "ats": "smartrecruiters",
+   "token": "lottiefiles",
+   "url": "https://careers.smartrecruiters.com/lottiefiles",
    "checked": "2026-12-17",
-   "count": 9
+   "count": 1
+  },
+  "Elgato": {
+   "ats": "smartrecruiters",
+   "token": "elgato",
+   "url": "https://careers.smartrecruiters.com/elgato",
+   "checked": "2026-12-17",
+   "count": 4
+  },
+  "Instrument": {
+   "ats": "lever",
+   "token": "instrument",
+   "url": "https://jobs.lever.co/instrument",
+   "checked": "2026-12-17",
+   "count": 2
+  },
+  "Monster Energy": {
+   "ats": "greenhouse",
+   "token": "monsterenergy",
+   "url": "https://boards.greenhouse.io/monsterenergy",
+   "checked": "2026-12-17",
+   "count": 142
   },
   "Vans": {
    "ats": "workable",
@@ -2809,34 +2830,6 @@
    "checked": "2026-12-17",
    "count": 0
   },
-  "Monster Energy": {
-   "ats": "greenhouse",
-   "token": "monsterenergy",
-   "url": "https://boards.greenhouse.io/monsterenergy",
-   "checked": "2026-12-17",
-   "count": 145
-  },
-  "Active Theory": {
-   "ats": "lever",
-   "token": "activetheory",
-   "url": "https://jobs.lever.co/activetheory",
-   "checked": "2026-12-17",
-   "count": 4
-  },
-  "Red Bull Media House": {
-   "ats": "smartrecruiters",
-   "token": "redbull",
-   "url": "https://careers.smartrecruiters.com/redbull",
-   "checked": "2026-12-17",
-   "count": 81
-  },
-  "Warner Music Group": {
-   "ats": "lever",
-   "token": "wmg",
-   "url": "https://jobs.lever.co/wmg",
-   "checked": "2026-12-17",
-   "count": 34
-  },
   "Mother": {
    "ats": "lever",
    "token": "mothernewyork",
@@ -2844,12 +2837,19 @@
    "checked": "2026-12-17",
    "count": 1
   },
-  "Spotify": {
-   "ats": "lever",
-   "token": "spotify",
-   "url": "https://jobs.lever.co/spotify",
+  "Red Bull Media House": {
+   "ats": "smartrecruiters",
+   "token": "redbull",
+   "url": "https://careers.smartrecruiters.com/redbull",
    "checked": "2026-12-17",
-   "count": 0
+   "count": 79
+  },
+  "Procreate": {
+   "ats": "lever",
+   "token": "procreate",
+   "url": "https://jobs.lever.co/procreate",
+   "checked": "2026-12-17",
+   "count": 9
   }
  },
  "jobs": [
@@ -3076,14 +3076,14 @@
   {
    "company": "DEPT",
    "watch": "DEPT",
-   "id": "gh-dept-8506004",
+   "id": "gh-dept-8506005",
    "title": "UI Designer",
-   "location": "Zagreb, Split",
+   "location": "Budapest",
    "remote": false,
    "type": "",
    "posted": "2026-12-21",
    "salary": "",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8506004",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8506005",
    "tracks": [
     "uiux"
    ],
@@ -3093,7 +3093,7 @@
    "stretch": false,
    "score": 95,
    "why": "Product, UI & UX · abroad, likely needs a visa · on your watchlist",
-   "firstSeen": "2026-12-22"
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "jobicy-169785",
@@ -3283,6 +3283,27 @@
    "score": 90,
    "why": "Product, UI & UX · remote",
    "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "himalayas-https://himalayas.app/companies/rxcloud/jobs/ui-ux-designer",
+   "title": "UI/UX Designer",
+   "company": "RxCloud",
+   "location": "United States",
+   "remote": true,
+   "type": "Full Time",
+   "posted": "2026-11-30",
+   "salary": "",
+   "url": "https://himalayas.app/companies/rxcloud/jobs/ui-ux-designer?utm_source=api",
+   "tracks": [
+    "uiux"
+   ],
+   "level": "mid",
+   "where": "remote",
+   "watchlist": false,
+   "stretch": false,
+   "score": 90,
+   "why": "Product, UI & UX · remote",
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "himalayas-https://himalayas.app/companies/dealeron/jobs/ux-designer",
@@ -3478,27 +3499,6 @@
    "score": 85,
    "why": "Product, UI & UX · abroad, likely needs a visa · on your watchlist",
    "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer",
-   "title": "Product Designer",
-   "company": "Silicon Valley Insight",
-   "location": "United States",
-   "remote": true,
-   "type": "Full Time",
-   "posted": "2026-10-24",
-   "salary": "",
-   "url": "https://himalayas.app/companies/silicon-valley-insight/jobs/product-designer?utm_source=api",
-   "tracks": [
-    "uiux"
-   ],
-   "level": "mid",
-   "where": "remote",
-   "watchlist": false,
-   "stretch": false,
-   "score": 85,
-   "why": "Product, UI & UX · remote",
-   "firstSeen": "2026-12-08"
   },
   {
    "company": "Supercell",
